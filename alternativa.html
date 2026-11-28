@@ -1,0 +1,1624 @@
+<!DOCTYPE html>
+<html lang="es" class="no-js">
+<head><meta name="robots" content="noindex,nofollow">
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover">
+<title>Aureon — Vida Integral</title>
+<meta name="description" content="AUREON — Descubre la práctica milenaria que ha transformado la vida de millones de personas. Bienestar integral para cuerpo, mente y emociones.">
+<meta name="theme-color" content="#0F121B">
+<meta property="og:type" content="website">
+<meta property="og:title" content="Aureon — Vida Integral">
+<meta property="og:description" content="AUREON — Descubre la práctica milenaria que ha transformado la vida de millones de personas. Bienestar integral para cuerpo, mente y emociones.">
+<meta property="og:image" content="assets/web/h11.webp">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='16' fill='%230F121B'/%3E%3Ccircle cx='32' cy='32' r='19' fill='none' stroke='%23E2735B' stroke-width='2.4'/%3E%3Ccircle cx='32' cy='32' r='7' fill='%23E2735B'/%3E%3C/svg%3E">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght,SOFT,WONK@9..144,100..900,0..100,0..1&family=Newsreader:opsz,wght@6..72,300..600&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet">
+<script type="importmap">{"imports":{"three":"https://cdn.jsdelivr.net/npm/three@0.170.0/build/three.module.js","lenis":"https://cdn.jsdelivr.net/npm/lenis@1.1.20/dist/lenis.mjs"}}</script>
+<script>document.documentElement.classList.remove('no-js');</script>
+<style>
+:root{--bg:#0F121B;--bg2:#141a24;--ink:#EDE6DA;--ink2:rgba(237,230,218,.76);--ink3:rgba(237,230,218,.52);--line:rgba(237,230,218,.14);--coral:#E2735B;--acc:#6c917d;--r:22px;--fd:'Fraunces',Georgia,serif;--fb:'Newsreader',Georgia,serif;--fm:'JetBrains Mono',ui-monospace,monospace;--dw:430;--ds:100;--dk:0;--hh:78px;--px:5.5vw}
+body[data-profile="aureon"]{--acc:#D4A574;--dw:560;--ds:0;--dk:0}
+body[data-profile="hui"]{--acc:#7d9f8b;--dw:430;--ds:100;--dk:0}
+body[data-profile="indira-y-hui"]{--acc:#a68bc9;--dw:330;--ds:40;--dk:1}
+*,*::before,*::after{box-sizing:border-box;margin:0;padding:0}
+html{background:var(--bg);color:var(--ink);-webkit-text-size-adjust:100%}
+html.lenis,html.lenis body{height:auto}
+.lenis.lenis-smooth{scroll-behavior:auto!important}
+body{font-family:var(--fb);font-size:19px;line-height:1.55;font-optical-sizing:auto;overflow-x:hidden;transition:color .6s}
+::selection{background:var(--coral);color:var(--bg)}
+a{color:inherit}
+button{font:inherit;color:inherit;background:none;border:0;cursor:pointer}
+img,svg{display:block}
+:focus-visible{outline:2px solid var(--coral);outline-offset:4px;border-radius:6px}
+.mono{font-family:var(--fm);font-size:12px;letter-spacing:.16em;text-transform:uppercase;font-weight:500}
+.kicker{color:var(--coral);margin-bottom:18px}
+.disp,h1,h2,h3{font-family:var(--fd);font-weight:var(--dw);font-variation-settings:"SOFT" var(--ds),"WONK" var(--dk),"opsz" 144;line-height:1.02;letter-spacing:-.01em;transition:font-variation-settings .8s,font-weight .8s}
+h1{font-size:clamp(40px,5.6vw,96px);text-transform:uppercase;letter-spacing:.005em;line-height:.98}
+h2{font-size:clamp(36px,4.4vw,70px);margin-bottom:28px}
+h3{font-size:clamp(24px,2vw,32px);line-height:1.12;margin-bottom:12px}
+.accent{color:var(--acc);transition:color .8s}
+p{color:var(--ink2);max-width:62ch}
+p strong{color:var(--ink);font-weight:600}
+.lt{display:inline-block;white-space:pre;font-variation-settings:"SOFT" var(--ds),"WONK" var(--dk),"opsz" 144;font-weight:var(--w,var(--dw))}
+.wd{display:inline-block;white-space:nowrap}
+.btn{display:inline-flex;align-items:center;gap:10px;font-family:var(--fm);font-size:12.5px;letter-spacing:.12em;text-transform:uppercase;font-weight:500;padding:15px 26px;border-radius:999px;border:1px solid var(--ink3);color:var(--ink);text-decoration:none;transition:background .35s,color .35s,border-color .35s,transform .35s;white-space:nowrap}
+.btn:hover{border-color:var(--acc);background:color-mix(in srgb,var(--acc) 18%,transparent)}
+.btn.filled{background:var(--acc);border-color:var(--acc);color:#0F121B}
+.btn.filled:hover{background:var(--ink);border-color:var(--ink)}
+.btn svg{width:16px;height:16px}
+.ctas{display:flex;flex-wrap:wrap;gap:14px;margin-top:36px}
+#gl{position:fixed;inset:0;width:100%;height:100%;z-index:0;pointer-events:none;display:block}
+.bgflat{position:fixed;inset:0;z-index:0;pointer-events:none;background:radial-gradient(120% 80% at 70% 20%,#1a2a2e 0%,transparent 60%),radial-gradient(90% 70% at 10% 90%,#21161a 0%,transparent 60%),var(--bg)}
+.gl .bgflat{display:none}
+main,footer,.top{position:relative;z-index:2}
+.top{position:fixed;top:0;left:0;right:0;height:var(--hh);display:flex;align-items:center;gap:28px;padding:0 var(--px);z-index:20;background:linear-gradient(to bottom,rgba(15,18,27,.92) 0%,rgba(15,18,27,.6) 60%,rgba(15,18,27,0) 100%)}
+.mark{font-family:var(--fd);font-size:22px;letter-spacing:.22em;text-decoration:none;font-weight:600;font-variation-settings:"SOFT" 0,"opsz" 72;margin-right:auto}
+.nav{display:flex;gap:26px}
+.nav a{font-family:var(--fm);font-size:11.5px;letter-spacing:.14em;text-transform:uppercase;text-decoration:none;color:var(--ink2);padding:8px 0;position:relative;transition:color .3s}
+.nav a::after{content:"";position:absolute;left:0;right:0;bottom:2px;height:1px;background:var(--coral);transform:scaleX(0);transform-origin:left;transition:transform .4s}
+.nav a:hover,.nav a.on{color:var(--ink)}
+.nav a:hover::after,.nav a.on::after{transform:scaleX(1)}
+.tools{display:flex;gap:12px;align-items:center}
+.seg{display:flex;border:1px solid var(--line);border-radius:999px;padding:3px;gap:2px}
+.seg button{font-family:var(--fm);font-size:10.5px;letter-spacing:.12em;padding:8px 12px;border-radius:999px;color:var(--ink2);transition:background .4s,color .4s;white-space:nowrap}
+.seg button:hover{color:var(--ink)}
+.seg button[aria-pressed="true"]{background:var(--acc);color:#0F121B}
+.menu-btn{display:none;font-family:var(--fm);font-size:11.5px;letter-spacing:.16em;text-transform:uppercase;border:1px solid var(--line);border-radius:999px;padding:10px 18px}
+.drawer{position:fixed;inset:0;z-index:30;background:rgba(12,15,22,.97);display:flex;flex-direction:column;justify-content:center;gap:34px;padding:var(--hh) 8vw 8vh;opacity:0;visibility:hidden;transition:opacity .4s,visibility .4s}
+.drawer.open{opacity:1;visibility:visible}
+.drawer nav{display:flex;flex-direction:column;gap:6px}
+.drawer nav a{font-family:var(--fd);font-size:34px;text-decoration:none;padding:6px 0;font-variation-settings:"SOFT" var(--ds),"opsz" 72}
+.drawer .tools{flex-wrap:wrap}
+.drawer .x{position:absolute;top:20px;right:6vw;width:44px;height:44px;border:1px solid var(--line);border-radius:999px;display:grid;place-items:center}
+.drawer .x svg{width:16px;height:16px}
+@media (max-width:1180px){.top .nav,.top .tools{display:none}.menu-btn{display:inline-block}}
+section{position:relative}
+.sec{padding:16vh var(--px)}
+.stage{padding:calc(var(--hh) + 6vh) var(--px) 10vh}
+.anchor{border-radius:var(--r);background:center/cover no-repeat;min-height:40px}
+.no-gl .anchor[data-fallback]{aspect-ratio:16/9;margin:28px 0}
+.no-gl .anchor:not([data-fallback]){display:none}
+.stack>*+*{margin-top:28px}
+.num{color:var(--coral)}
+#hero .stage{min-height:100svh;display:grid;align-items:center;grid-template-columns:1fr;gap:4vh}
+.hero-copy .lead{font-size:clamp(18px,1.5vw,22px);margin-top:26px;max-width:40ch}
+.scroll-hint{position:absolute;left:50%;bottom:4svh;transform:translateX(-50%);color:var(--ink3);display:none}
+.reads .read{display:grid;grid-template-columns:44px 1fr;gap:4px}
+.reads .read .num{padding-top:6px}
+.reads .card{border:1px solid var(--line);border-radius:var(--r);padding:26px 28px;background:rgba(15,18,27,.55)}
+.reads .card p{font-size:17px}
+.reads .card p[data-for]{display:none}
+body[data-profile="aureon"] .card p[data-for="aureon"],body[data-profile="hui"] .card p[data-for="hui"],body[data-profile="indira-y-hui"] .card p[data-for="indira-y-hui"]{display:block}
+.ticks{display:none;gap:8px;margin-top:30px}
+.ticks i{display:block;width:26px;height:2px;border-radius:2px;background:var(--line);transition:background .4s,width .4s}
+.ticks i.on{background:var(--coral);width:44px}
+.a-text p{font-size:clamp(17px,1.3vw,20px)}
+.a3 p{font-family:var(--fd);font-size:clamp(19px,1.55vw,25px);line-height:1.3;color:var(--ink);font-variation-settings:"SOFT" var(--ds),"opsz" 48;font-weight:calc(var(--dw) - 80)}
+.a3 p strong{color:var(--acc);font-weight:inherit}
+.track{display:grid;grid-template-columns:repeat(auto-fill,minmax(260px,1fr));gap:40px;position:relative}
+.act h3{margin-top:22px}
+.act p{font-size:17px}
+.act-ic{width:96px;height:96px;position:relative}
+.act-ic svg{width:100%;height:100%;overflow:visible}
+.act-ic .ring{fill:var(--bg);stroke:var(--coral);stroke-width:1.2}
+.act-ic .g{fill:none;stroke:var(--ink);stroke-width:1.5;stroke-linecap:round;stroke-linejoin:round}
+.act-ic .rip{fill:none;stroke:var(--coral);stroke-width:1;opacity:0}
+.act:hover .rip,.act:focus-within .rip{animation:rip 1.1s ease-out infinite}
+.act:hover .rip+.rip{animation-delay:.35s}
+@keyframes rip{0%{opacity:.8;transform:scale(1)}100%{opacity:0;transform:scale(1.7)}}
+.act-ic svg .rip{transform-origin:48px 48px}
+.pulse{display:none}
+.st{display:grid;grid-template-columns:auto 1fr;gap:6px 26px;align-items:start}
+.st-n{grid-row:span 2;font-family:var(--fd);font-size:clamp(90px,9vw,150px);line-height:.8;color:var(--acc);font-variation-settings:"SOFT" var(--ds),"WONK" var(--dk),"opsz" 144;font-weight:calc(var(--dw) - 100);transition:color .8s}
+.st-img{width:180px;aspect-ratio:1}
+.no-gl .st-img{aspect-ratio:1;margin:0 0 14px}
+.st p{font-size:18px}
+.mandala-wrap{width:min(560px,90vw);margin:0 auto 40px}
+.mandala{width:100%;height:auto;overflow:visible}
+.mandala .pt{fill:transparent;stroke:var(--ink3);stroke-width:1.1;transition:fill .5s,stroke .5s}
+.mandala .pt.on{stroke:var(--ink);fill:color-mix(in srgb,var(--acc) 16%,transparent)}
+.mandala .pt.cur,.mandala .pt.hov{stroke:var(--coral);fill:color-mix(in srgb,var(--coral) 30%,transparent)}
+.mandala .hud{fill:none;stroke:var(--coral);stroke-width:.8;opacity:.6}
+.mandala .hud2{fill:none;stroke:var(--ink3);stroke-width:.6}
+.mandala .ctr{opacity:.55}
+.ben-list{list-style:none;columns:1}
+.ben-list li{display:grid;grid-template-columns:42px 1fr;padding:7px 0;border-bottom:1px solid rgba(237,230,218,.07);color:var(--ink2);transition:color .4s,transform .4s;cursor:default;font-size:18px;line-height:1.35}
+.ben-list li .mono{color:var(--ink3);padding-top:4px;transition:color .4s}
+.ben-list li.on{color:var(--ink)}
+.ben-list li.cur,.ben-list li.hov{color:var(--ink);transform:translateX(8px)}
+.ben-list li.cur .mono,.ben-list li.hov .mono{color:var(--coral)}
+#faq{max-width:1240px;margin:0 auto}
+.faq-item{border-top:1px solid var(--line);position:relative}
+.faq-item:last-child{border-bottom:1px solid var(--line)}
+.faq-q{width:100%;display:grid;grid-template-columns:56px 1fr 44px;align-items:center;text-align:left;padding:30px 0;gap:10px}
+.faq-q .q{font-family:var(--fd);font-size:clamp(24px,2.7vw,42px);line-height:1.12;color:var(--ink);font-variation-settings:"SOFT" var(--ds),"WONK" var(--dk),"opsz" 144;font-weight:var(--dw)}
+.faq-ic{width:44px;height:44px;border:1px solid var(--line);border-radius:999px;display:grid;place-items:center;transition:transform .5s,border-color .4s,background .4s}
+.faq-ic svg{width:14px;height:14px}
+.faq-item.open .faq-ic{transform:rotate(45deg);border-color:var(--coral);background:color-mix(in srgb,var(--coral) 20%,transparent)}
+.faq-a{display:grid;grid-template-rows:0fr;transition:grid-template-rows .6s cubic-bezier(.2,.7,.2,1)}
+.faq-a>div{overflow:hidden}
+.faq-a p{padding:0 0 34px 66px;font-size:19px;max-width:70ch}
+.faq-item.open .faq-a{grid-template-rows:1fr}
+.faq-line{position:absolute;left:0;top:-1px;height:1px;width:100%;background:var(--coral);transform:scaleX(0);transform-origin:left;transition:transform 1s cubic-bezier(.2,.7,.2,1)}
+.faq-item.open .faq-line{transform:scaleX(1)}
+.tq blockquote{font-family:var(--fd);font-size:clamp(21px,1.75vw,28px);line-height:1.38;color:var(--ink);font-variation-settings:"SOFT" var(--ds),"opsz" 36;font-weight:calc(var(--dw) - 60)}
+.tq figcaption{margin-top:24px;display:flex;gap:14px;align-items:baseline}
+.tq figcaption b{font-family:var(--fd);font-size:20px;font-weight:var(--dw)}
+.tq figcaption span{color:var(--coral)}
+.words .w{transition:opacity .25s,color .25s}
+.p-slide h2{font-size:clamp(34px,3.8vw,62px)}
+.p-slide .ptxt{color:var(--ink2);font-size:19px;max-width:52ch}
+.p-slide .ptxt em{font-style:normal;color:var(--ink)}
+.p-slide .qi-principles{display:block;font-family:var(--fd);font-size:clamp(24px,2.3vw,38px);line-height:1.35;color:var(--ink);font-variation-settings:"SOFT" var(--ds),"opsz" 72}
+.p-slide .qi-principles .ln{display:block;letter-spacing:var(--ls,0em);opacity:var(--o,1);transition:none}
+.p-slide ul{list-style:none;display:grid;gap:10px;margin-top:6px}
+.p-slide li{display:grid;grid-template-columns:22px 1fr;gap:8px;align-items:start}
+.ico-li{width:14px;height:14px;margin-top:7px;color:var(--coral)}
+.p-meta{display:flex;flex-wrap:wrap;gap:10px;margin:4px 0 22px}
+.p-meta span{font-family:var(--fm);font-size:12px;letter-spacing:.1em;padding:8px 14px;border:1px solid var(--line);border-radius:999px;color:var(--ink)}
+.p-actions{display:flex;flex-wrap:wrap;gap:12px;margin-top:34px}
+.contact{display:grid;gap:5vw}
+.c-form{border:1px solid var(--line);border-radius:var(--r);padding:clamp(24px,3vw,44px);background:rgba(15,18,27,.78)}
+.row2{display:grid;grid-template-columns:1fr 1fr;gap:18px}
+.fg{margin-bottom:20px}
+.fg label{display:block;font-family:var(--fm);font-size:11px;letter-spacing:.14em;text-transform:uppercase;color:var(--ink2);margin-bottom:10px}
+.fg input,.fg textarea{width:100%;font:inherit;font-size:18px;color:var(--ink);background:rgba(237,230,218,.035);border:1px solid var(--line);border-radius:14px;padding:14px 16px;transition:border-color .3s,background .3s;resize:vertical}
+.fg input::placeholder,.fg textarea::placeholder{color:rgba(237,230,218,.38)}
+.fg input:focus,.fg textarea:focus{outline:none;border-color:var(--acc);background:rgba(237,230,218,.06)}
+.c-status{margin-top:16px;font-family:var(--fm);font-size:12px;letter-spacing:.08em;min-height:1.4em}
+.c-status.err{color:#ff9a86}.c-status.ok{color:var(--acc)}
+.c-core{height:220px}
+.foot{padding:12vh var(--px) 7vh;text-align:center;display:flex;flex-direction:column;align-items:center;gap:26px;border-top:1px solid rgba(237,230,218,.06)}
+.foot .ring{width:120px;height:120px}
+.foot .ring circle{fill:none;stroke:var(--coral);stroke-width:1}
+.foot .ring .t{stroke:var(--ink3);stroke-width:.8}
+.foot-prof{display:flex;gap:10px;flex-wrap:wrap;justify-content:center}
+.foot-prof a{font-family:var(--fm);font-size:11px;letter-spacing:.14em;text-decoration:none;padding:10px 16px;border-radius:999px;border:1px solid var(--line);color:var(--ink2);transition:color .3s,border-color .3s}
+.foot-prof a:hover,.foot-prof a[aria-current="true"]{color:var(--ink);border-color:var(--acc)}
+.foot-mail{display:inline-flex;gap:10px;align-items:center;text-decoration:none;font-size:18px}
+.foot-mail svg{width:18px;height:18px;color:var(--coral)}
+.social{display:flex;gap:12px}
+.social a{width:48px;height:48px;border-radius:999px;border:1px solid var(--line);display:grid;place-items:center;transition:border-color .3s,background .3s}
+.social a:hover{border-color:var(--acc);background:color-mix(in srgb,var(--acc) 15%,transparent)}
+.social svg{width:19px;height:19px}
+.copy{font-family:var(--fm);font-size:11px;letter-spacing:.1em;color:var(--ink3)}
+.copy a{color:var(--ink3)}
+.modal{position:fixed;inset:0;z-index:40;display:grid;place-items:center;padding:4vh 4vw;background:rgba(8,10,15,.82);opacity:0;visibility:hidden;transition:opacity .45s,visibility .45s}
+.modal.open{opacity:1;visibility:visible}
+.m-box{position:relative;width:min(920px,100%);border-radius:var(--r);overflow:hidden;border:1px solid var(--line);background:var(--bg2);transform:translateY(20px) scale(.98);transition:transform .6s cubic-bezier(.2,.7,.2,1)}
+.modal.open .m-box{transform:none}
+.m-slides{display:grid;min-height:440px}
+.m-slide{grid-area:1/1;position:relative;padding:48px 44px 40px;display:flex;flex-direction:column;justify-content:flex-end;opacity:0;visibility:hidden;transition:opacity .7s,visibility .7s;background:center/cover no-repeat}
+.m-slide::before{content:"";position:absolute;inset:0;background:linear-gradient(to top,rgba(12,15,22,.96) 20%,rgba(12,15,22,.55) 70%,rgba(12,15,22,.35))}
+.m-slide>*{position:relative}
+.m-slide.on{opacity:1;visibility:visible}
+.m-slide h2{font-size:clamp(30px,3.4vw,50px);margin-bottom:14px}
+.m-slide .ptxt{font-size:18px;color:var(--ink2)}
+.m-slide ul{list-style:none;display:grid;gap:8px}
+.m-slide li{display:grid;grid-template-columns:22px 1fr;gap:8px}
+.m-nav{display:flex;justify-content:space-between;align-items:center;gap:16px;padding:18px 24px;border-top:1px solid var(--line);flex-wrap:wrap}
+.dots{display:flex;gap:8px}
+.dots button{width:10px;height:10px;border-radius:999px;background:var(--line);transition:background .3s,width .3s}
+.dots button[aria-current="true"]{background:var(--coral);width:26px}
+.m-x{position:absolute;top:16px;right:16px;z-index:3;width:44px;height:44px;border-radius:999px;border:1px solid var(--line);background:rgba(12,15,22,.6);display:grid;place-items:center}
+.m-x svg{width:15px;height:15px}
+.loader{position:fixed;inset:0;z-index:60;background:var(--bg);display:grid;place-items:center;transition:opacity .9s .1s,visibility .9s .1s}
+.loader.done{opacity:0;visibility:hidden}
+.loader .lm{font-family:var(--fd);font-size:clamp(30px,4vw,52px);letter-spacing:.3em;padding-left:.3em;font-weight:500;font-variation-settings:"SOFT" 0,"opsz" 144}
+.loader .lc{position:absolute;bottom:7vh;left:50%;transform:translateX(-50%);color:var(--coral);font-family:var(--fm);font-size:13px;letter-spacing:.3em}
+.loader .lb{position:absolute;bottom:calc(7vh - 18px);left:50%;width:160px;height:1px;background:var(--line);transform:translateX(-50%);overflow:hidden}
+.loader .lb i{position:absolute;inset:0;background:var(--coral);transform:scaleX(var(--p,0));transform-origin:left}
+.no-js .loader,.no-gl .loader{display:none}
+.vh{position:absolute!important;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0);white-space:nowrap}
+.no-gl .stage>*+*{margin-top:24px}
+.no-gl #hero .stage{padding-top:calc(var(--hh) + 10vh)}
+.no-gl #hero .anchor{max-width:520px;aspect-ratio:1}
+@media (min-width:860px){
+ .contact{grid-template-columns:5fr 6fr;align-items:start}
+ .no-gl #hero .stage{grid-template-columns:1.1fr 1fr}
+ .no-gl .stage{display:grid;grid-template-columns:1fr 1fr;gap:4vw;align-items:start}
+ .no-gl .stage>*+*{margin-top:0}
+ .no-gl .stage>.wide{grid-column:1/-1}
+ .no-gl .track{grid-column:1/-1}
+}
+@media (max-width:859px){
+ body{font-size:17px}
+ :root{--hh:66px;--px:6vw}
+ .row2{grid-template-columns:1fr}
+ .faq-q{grid-template-columns:40px 1fr 40px;padding:22px 0}
+ .faq-a p{padding-left:0;font-size:17px}
+ .c-core{height:120px}
+}
+
+.gl .pin{height:calc(var(--vh,300) * 1svh)}
+.gl .stage{position:sticky;top:0;height:100svh;overflow:hidden;display:grid;padding:calc(var(--hh) + 3svh) var(--px) 5svh}
+.gl .stack{display:grid}
+.gl .stack>*{grid-area:1/1;margin:0;opacity:0;visibility:hidden;transition:opacity .7s,visibility .7s,transform .8s cubic-bezier(.2,.7,.2,1);transform:translateY(14px)}
+.gl .stack>.on{opacity:1;visibility:visible;transform:none}
+.gl .anchor{background:none!important}
+.gl .scroll-hint{display:block}
+.gl #hero .stage{grid-template-columns:1.05fr 1fr;align-items:center;gap:3vw}
+.gl #hero .anchor{width:min(100%,78svh);aspect-ratio:1;justify-self:end}
+.gl #qigong .stage{grid-template-columns:5fr 6.4fr;align-items:center;gap:5vw}
+.gl #qigong .anchor{width:100%;aspect-ratio:1.7}
+.gl .ticks{display:flex}
+.gl #about .stage{grid-template-rows:auto auto 1fr;justify-items:center;align-content:start;row-gap:3svh}
+.gl #about .sec-head{justify-self:start}
+.gl #about .sec-head h2{margin-bottom:0}
+.gl #about .anchor{width:min(84vw,calc(40svh * 2.333));aspect-ratio:2.333}
+.gl #about .stack{width:100%;align-self:start}
+.gl #about .a1{justify-self:start;max-width:50ch}
+.gl #about .a2{justify-self:end;max-width:50ch}
+.gl #about .a3{justify-self:center;text-align:center;max-width:56ch}
+.gl #about .a3 p{max-width:none}
+.gl #activities .stage{grid-template-rows:auto auto;align-content:center;row-gap:9svh;padding-right:0;padding-left:0}
+.gl #activities .sec-head{padding:0 var(--px)}
+.gl .track{display:flex;gap:0;align-self:center;width:max-content;padding:0 var(--px);will-change:transform}
+.gl .act{width:min(400px,78vw);padding-right:90px;flex:none}
+.gl .act-ic .g,.gl .act-ic .ring{stroke-dasharray:var(--len,400);stroke-dashoffset:calc(var(--len,400) * (1 - var(--d,0)))}
+.gl .act>h3,.gl .act>p{opacity:var(--t,0);transform:translateY(calc((1 - var(--t,0)) * 16px));transition:none}
+.gl .pulse{display:block;position:absolute;left:0;top:0;pointer-events:none;overflow:visible}
+.gl .pulse path{fill:none;stroke:var(--coral);stroke-width:1.4;stroke-linejoin:round}
+.gl .pulse .base{stroke:rgba(237,230,218,.1);stroke-width:1}
+.gl .act-ic{z-index:1}
+.gl #stages .stage{grid-template-columns:1fr 1fr;align-items:center;gap:4vw}
+.gl #stages .anchor.lotus{width:min(100%,74svh);aspect-ratio:1;justify-self:center;grid-row:span 2}
+.gl #stages .sec-head{align-self:end}
+.gl #stages .stack{align-self:start}
+.gl #benefits .stage{grid-template-columns:1fr 1fr;align-items:center;gap:4vw}
+.gl #benefits .mandala-wrap{width:min(100%,80svh);margin:0;justify-self:center;grid-row:span 2}
+.gl #benefits h2{align-self:end;margin-bottom:10px}
+.gl #benefits .ben-list{align-self:start}
+.gl #testimonials .stage{grid-template-columns:1.1fr 1fr;align-items:center;gap:4.5vw}
+.gl #testimonials .anchor{width:100%;aspect-ratio:1.55;grid-row:span 2}
+.gl #testimonials h2{align-self:end;margin-bottom:6px}
+.gl #testimonials .stack{align-self:start}
+.gl #promo .stage{grid-template-columns:1fr 1.05fr;align-items:center;gap:5vw}
+.gl #promo .anchor{width:100%;aspect-ratio:1.6;grid-column:2;grid-row:1}
+.gl #promo .p-col{grid-column:1;grid-row:1}
+.gl .words .w{opacity:.22}
+.gl .words .w.lit{opacity:1}
+@media (max-width:859px){
+ .gl .stage{grid-template-columns:1fr!important;align-content:start;align-items:start!important;gap:3svh!important;padding-top:calc(var(--hh) + 1svh);padding-bottom:3svh}
+ .gl #hero .stage{align-content:space-between}
+ .gl #hero .anchor{order:-1;width:min(88vw,46svh);justify-self:center}
+ .gl #hero h1{font-size:clamp(32px,9.4vw,46px)}
+ .gl #hero .lead{font-size:16.5px;margin-top:14px}
+ .gl #hero .ctas{margin-top:20px}
+ .gl #hero .btn{padding:13px 20px;font-size:11.5px}
+ .gl #hero .scroll-hint{display:none}
+ .gl #qigong .anchor{order:-1;aspect-ratio:1.65}
+ .gl #qigong h2,.gl h2{font-size:clamp(28px,7.6vw,38px);margin-bottom:14px}
+ .gl .reads p{font-size:16px}
+ .gl .reads .read{grid-template-columns:34px 1fr}
+ .gl .ticks{margin-top:16px}
+ .gl #about .stage{grid-template-rows:auto auto 1fr;justify-items:stretch}
+ .gl #about .anchor{width:100%}
+ .gl #about .a1,.gl #about .a2,.gl #about .a3{justify-self:stretch;text-align:left}
+ .gl #about p{font-size:16px}
+ .gl #about .a3 p{font-size:21px}
+ .gl .act{width:80vw;padding-right:44px}
+ .gl .act p{font-size:16px}
+ .gl #stages .anchor.lotus{width:min(86vw,40svh);grid-row:auto;order:-1}
+ .gl .st{grid-template-columns:auto 1fr}
+ .gl .st-n{font-size:72px}
+ .gl .st-img{width:96px}
+ .gl .st p{font-size:16px}
+ .gl #benefits .mandala-wrap{width:min(82vw,40svh);grid-row:auto}
+ .gl #benefits .ben-list{display:grid}
+ .gl #benefits .ben-list li{grid-area:1/1;opacity:0;visibility:hidden;transition:opacity .5s,visibility .5s;border:0;font-family:var(--fd);font-size:24px;line-height:1.2;transform:none!important}
+ .gl #benefits .ben-list li.cur{opacity:1;visibility:visible}
+ .gl #testimonials .anchor{grid-row:auto;aspect-ratio:1.7}
+ .gl .tq blockquote{font-size:18px}
+ .gl #promo .anchor{grid-column:1;grid-row:auto;order:-1;aspect-ratio:1.9}
+ .gl #promo .p-col{grid-column:1;grid-row:auto}
+ .gl .p-slide .ptxt{font-size:16px}
+ .gl .p-slide .qi-principles{font-size:22px}
+ .gl .p-actions{margin-top:18px}
+}
+@media (prefers-reduced-motion:reduce){*{transition-duration:.01s!important;animation:none!important}}
+.gl .hero-copy>*{opacity:0;transform:translateY(26px);transition:opacity 1.1s cubic-bezier(.2,.7,.2,1),transform 1.1s cubic-bezier(.2,.7,.2,1)}
+.gl .ready .hero-copy>*{opacity:1;transform:none}
+.gl .ready .hero-copy>:nth-child(2){transition-delay:.12s}
+.gl .ready .hero-copy>:nth-child(3){transition-delay:.26s}
+.gl .ready .hero-copy>:nth-child(4){transition-delay:.4s}
+.mac{font-family:var(--fb);font-weight:inherit;font-variation-settings:normal}
+.no-gl #benefits .stage,.no-gl #stages .stage,.no-gl #testimonials .stage{display:block}
+.no-gl #benefits .stage>*+*,.no-gl #stages .stage>*+*,.no-gl #testimonials .stage>*+*{margin-top:28px}
+.no-gl #testimonials .anchor{max-width:760px}
+
+</style>
+</head>
+<body data-profile="hui">
+<svg width="0" height="0" style="position:absolute" aria-hidden="true" focusable="false">
+<symbol id="i-plus" viewBox="0 0 16 16"><path d="M8 2v12M2 8h12" fill="none" stroke="currentColor" stroke-width="1.4" stroke-linecap="round"/></symbol>
+<symbol id="i-x" viewBox="0 0 16 16"><path d="M3 3l10 10M13 3L3 13" fill="none" stroke="currentColor" stroke-width="1.4" stroke-linecap="round"/></symbol>
+<symbol id="i-arrow" viewBox="0 0 16 16"><path d="M2 8h11M9 4l4 4-4 4" fill="none" stroke="currentColor" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round"/></symbol>
+<symbol id="i-wa" viewBox="0 0 24 24"><path d="M4.5 19.5l1.2-3.6A8 8 0 1 1 8.4 18.6z" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linejoin="round"/><path d="M9.3 8.6c.3-.6.8-.6 1-.1l.6 1.4c.1.3 0 .6-.2.8l-.4.4c.5 1.1 1.4 2 2.5 2.5l.4-.4c.2-.2.5-.3.8-.2l1.4.6c.5.2.5.7-.1 1-.9.6-2 .6-3-.1a8 8 0 0 1-3.1-3.1c-.6-1-.6-2 0-2.8z" fill="currentColor"/></symbol>
+<symbol id="i-mail" viewBox="0 0 24 24"><rect x="3" y="5.5" width="18" height="13" rx="3" fill="none" stroke="currentColor" stroke-width="1.5"/><path d="M4 7.5l8 6 8-6" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linejoin="round"/></symbol>
+<symbol id="i-ig" viewBox="0 0 24 24"><rect x="3.5" y="3.5" width="17" height="17" rx="5.2" fill="none" stroke="currentColor" stroke-width="1.5"/><circle cx="12" cy="12" r="4" fill="none" stroke="currentColor" stroke-width="1.5"/><circle cx="17.1" cy="6.9" r="1.1" fill="currentColor"/></symbol>
+<symbol id="i-yt" viewBox="0 0 24 24"><rect x="2.5" y="5.5" width="19" height="13" rx="4" fill="none" stroke="currentColor" stroke-width="1.5"/><path d="M10 9.2v5.6l4.8-2.8z" fill="currentColor"/></symbol>
+<symbol id="i-li" viewBox="0 0 14 14"><circle cx="7" cy="7" r="5.2" fill="none" stroke="currentColor" stroke-width="1.1"/><circle cx="7" cy="7" r="1.8" fill="currentColor"/></symbol>
+</svg>
+<div class="bgflat" aria-hidden="true"></div>
+<div class="loader" aria-hidden="true"><div class="lm">AUREON</div><div class="lb"><i></i></div><div class="lc">000</div></div>
+<header class="top">
+ <a class="mark" href="#hero" data-i18n-aria="ui.home" aria-label="AUREON, inicio">AUREON</a>
+ <nav class="nav">
+  <a href="#hero" data-i18n="nav.home">Inicio</a>
+  <a href="#qigong" data-i18n="nav.qigong">Zhineng Qigong</a>
+  <a href="#activities" data-i18n="nav.activities">Actividades</a>
+  <a href="aulaalternativa.html" data-i18n="nav.aula">Aula Virtual</a>
+  <a href="#about" data-i18n="nav.about">Quiénes Somos</a>
+  <a href="#contact" data-i18n="nav.contact">Contacto</a>
+ </nav>
+ <div class="tools">
+  <div class="seg prof" role="group" data-i18n-aria="ui.profile" aria-label="Perfil"><button type="button" data-profile="aureon" aria-pressed="false">AUREON</button><button type="button" data-profile="hui" aria-pressed="true">HUI</button><button type="button" data-profile="indira-y-hui" aria-pressed="false">INDIRA Y HUI</button></div>
+  <div class="seg lang" role="group" data-i18n-aria="ui.lang" aria-label="Idioma"><button type="button" data-lang="es" aria-pressed="true">ES</button><button type="button" data-lang="en" aria-pressed="false">EN</button></div>
+ </div>
+ <button class="menu-btn" type="button" aria-expanded="false" aria-controls="drawer" data-i18n="ui.menu">Menú</button>
+</header>
+<div class="drawer" id="drawer" role="dialog" aria-modal="true" data-i18n-aria="ui.menu" aria-label="Menú">
+ <button class="x" type="button" data-i18n-aria="ui.close" aria-label="Cerrar"><svg><use href="#i-x"/></svg></button>
+ <nav>
+  <a href="#hero" data-i18n="nav.home">Inicio</a>
+  <a href="#qigong" data-i18n="nav.qigong">Zhineng Qigong</a>
+  <a href="#activities" data-i18n="nav.activities">Actividades</a>
+  <a href="aulaalternativa.html" data-i18n="nav.aula">Aula Virtual</a>
+  <a href="#about" data-i18n="nav.about">Quiénes Somos</a>
+  <a href="#contact" data-i18n="nav.contact">Contacto</a>
+ </nav>
+ <div class="tools">
+  <div class="seg prof" role="group" data-i18n-aria="ui.profile" aria-label="Perfil"><button type="button" data-profile="aureon" aria-pressed="false">AUREON</button><button type="button" data-profile="hui" aria-pressed="true">HUI</button><button type="button" data-profile="indira-y-hui" aria-pressed="false">INDIRA Y HUI</button></div>
+  <div class="seg lang" role="group" data-i18n-aria="ui.lang" aria-label="Idioma"><button type="button" data-lang="es" aria-pressed="true">ES</button><button type="button" data-lang="en" aria-pressed="false">EN</button></div>
+ </div>
+</div>
+<main>
+<section id="hero" class="pin" style="--vh:175">
+ <div class="stage">
+  <div class="hero-copy">
+   <p class="mono kicker" data-i18n="hero.badge">Bienestar Integral</p>
+   <h1 id="hero-title" class="kin" data-i18n="hero.title.hui">DESPIERTA TU <span class='accent'>POTENCIAL</span> INTERIOR</h1>
+   <p class="lead" data-i18n="hero.subtitle">Una práctica milenaria, viva y al alcance de todos, que ha acompañado la transformación de millones de personas en el mundo.</p>
+   <div class="ctas"><a href="#qigong" class="btn" data-i18n="hero.cta1">Conoce Más</a><a href="#contact" class="btn filled" data-i18n="hero.cta2">Contáctanos</a></div>
+  </div>
+  <div class="anchor" id="a-hero" data-fallback="assets/web/s04.webp"></div>
+  <p class="scroll-hint mono" data-i18n="ui.scroll">Desplaza</p>
+ </div>
+</section>
+<section id="qigong" class="pin" style="--vh:330">
+ <div class="stage">
+  <div class="q-copy">
+   <h2 data-i18n="qigong.title">¿Qué es ZhìNéng QìG<span class="mac">ō</span>ng?</h2>
+   <div class="stack reads">
+    <div class="read"><span class="mono num">01</span><p data-i18n="qigong.text1">ZhìNéng QìG<span class="mac">ō</span>ng representa la etapa más evolucionada del QìG<span class="mac">ō</span>ng. Es el legado del Dr. Pang He Ming —médico formado en medicina occidental y tradicional china, y heredero de diecinueve linajes de QìG<span class="mac">ō</span>ng tradicional—, fundador del Proyecto Aureon, reconocido como el hospital sin medicamentos más grande del mundo. Este tesoro ha llegado a más de 3.8 millones de personas y hoy se enseña en numerosos países.</p></div>
+    <div class="read"><span class="mono num">02</span><p data-i18n="qigong.text2">Más que una técnica, es toda una cultura: se practica con una actitud científica y promueve los cambios que buscamos a través de una forma de vida completa, que integra ejercicios físicos y mentales junto con los hábitos más elevados que el ser humano puede cultivar en su cuerpo, sus emociones y su mente.</p></div>
+    <div class="read"><span class="mono num">03</span><p data-i18n="qigong.text3">Cualquier persona puede practicarlo: no pertenece a ninguna corriente política ni religiosa, y no es un deporte ni un arte marcial. Basta con poder seguir instrucciones sencillas.</p></div>
+    <div class="read"><span class="mono num">04</span><p data-i18n="qigong.text4">Su alcance ha sido objeto de investigaciones científicas formales en campos tan diversos como la medicina, la agricultura, la industria, la educación, las ciencias forestales y el trabajo con animales.</p></div>
+    <div class="card"><p data-for="aureon" data-i18n="profile.aureon.card"><strong>AUREON</strong> — El Campo Interior. Una exploración profunda del QìG<span class="mac">ō</span>ng desde la perspectiva de la consciencia y el campo energético unificado. Contenido enfocado en la práctica meditativa y la conexión con el Hùnyuánqì universal.</p><p data-for="hui" data-i18n="profile.hui.card"><strong>HUI</strong> — ZhìNéng QìG<span class="mac">ō</span>ng en su forma más completa. Sesiones guiadas, ejercicios de los tres niveles, y la enseñanza directa del sistema del Dr. Pang He Ming. Prácticas individuales y grupales para toda la familia.</p><p data-for="indira-y-hui" data-i18n="profile.indira-y-hui.card"><strong>INDIRA &amp; HUI</strong> — El Algoritmo Ancestral. Una fusión de tecnología moderna y sabiduría ancestral. Contenido que integra la ciencia con la práctica del QìG<span class="mac">ō</span>ng para una comprensión más profunda del potencial humano.</p></div>
+   </div>
+   <div class="ticks" aria-hidden="true"><i></i><i></i><i></i><i></i><i></i></div>
+  </div>
+  <div class="anchor" id="a-qigong" data-fallback="assets/web/h07.webp"></div>
+ </div>
+</section>
+<section id="about" class="pin" style="--vh:300">
+ <div class="stage">
+  <div class="sec-head wide"><p class="mono kicker" data-i18n="about.subtitle">AUREON</p><h2 data-i18n="about.title">Quiénes Somos</h2></div>
+  <div class="anchor" id="a-about" data-fallback="assets/web/h30.webp"></div>
+  <div class="stack a-stack">
+   <div class="a-text a1"><p data-i18n="about.text1"><strong>Indira</strong> es instructora certificada de ZhìNéng QìG<span class="mac">ō</span>ng, con más de quince años de práctica y formación directa con maestros del linaje del Proyecto Aureon. Ha acompañado a cientos de alumnos en México y Latinoamérica con una enseñanza cercana y amorosa, y al mismo tiempo rigurosa y fiel al sistema original.</p></div>
+   <div class="a-text a2"><p data-i18n="about.text2"><strong>Hui</strong> es maestro de ZhìNéng QìG<span class="mac">ō</span>ng con décadas de experiencia en la enseñanza del sistema del Dr. Pang He Ming. Imparte cursos internacionales en línea y presenciales, y es reconocido por la profundidad y la claridad con que transmite tanto la práctica como la teoría del campo de Qì.</p></div>
+   <div class="a-text a3"><p data-i18n="about.text3">Juntos creamos <strong>AUREON</strong> con una misión sencilla: que esta práctica llegue a cualquier persona —sin importar su edad, su condición física o sus creencias— como un camino real de salud, serenidad y despertar del potencial interior.</p></div>
+  </div>
+ </div>
+</section>
+<section id="activities" class="pin" style="--vh:480">
+ <div class="stage">
+  <div class="sec-head wide"><p class="mono kicker" data-i18n="activities.subtitle">Formas de practicar con nosotros</p><h2 data-i18n="activities.title">Actividades</h2></div>
+  <div class="track">
+   <svg class="pulse" aria-hidden="true"><path class="base"/><path class="line"/></svg>
+   <article class="act"><div class="act-ic"><svg viewBox="0 0 96 96" aria-hidden="true"><circle class="rip" cx="48" cy="48" r="40"/><circle class="rip" cx="48" cy="48" r="40"/><circle class="ring" cx="48" cy="48" r="40"/><rect class="g" x="28" y="37" width="28" height="22" rx="5"/><path class="g" d="M56 44l12-6v20l-12-6"/><circle class="g" cx="35" cy="44" r="1.6"/></svg></div><h3 data-i18n="activities.1.title">Clases semanales en vivo</h3><p data-i18n="activities.1.text">Sesiones en línea para practicar en grupo desde casa, con guía en tiempo real y espacio para resolver tus dudas.</p></article>
+   <article class="act"><div class="act-ic"><svg viewBox="0 0 96 96" aria-hidden="true"><circle class="rip" cx="48" cy="48" r="40"/><circle class="rip" cx="48" cy="48" r="40"/><circle class="ring" cx="48" cy="48" r="40"/><path class="g" d="M34 33h28M31 38h34"/><rect class="g" x="28" y="43" width="40" height="24" rx="5"/><path class="g" d="M44 49.5l9 5.5-9 5.5z"/></svg></div><h3 data-i18n="activities.2.title">Cursos en línea</h3><p data-i18n="activities.2.text">Programas temáticos de varias semanas, como «El Anhelo del Espacio», que combinan teoría, ejercicios de flujo y meditación.</p></article>
+   <article class="act"><div class="act-ic"><svg viewBox="0 0 96 96" aria-hidden="true"><circle class="rip" cx="48" cy="48" r="40"/><circle class="rip" cx="48" cy="48" r="40"/><circle class="ring" cx="48" cy="48" r="40"/><path class="g" d="M48 68C31 57 27 44 36 37c5-4 10-1 12 4 2-5 7-8 12-4 9 7 5 20-12 31z"/><path class="g" d="M31 51h8l4-8 5 15 4-9h13"/></svg></div><h3 data-i18n="activities.3.title">Sesiones de sanación</h3><p data-i18n="activities.3.text">Encuentros dedicados al trabajo con el campo de Qì para acompañar procesos de recuperación de la salud.</p></article>
+   <article class="act"><div class="act-ic"><svg viewBox="0 0 96 96" aria-hidden="true"><circle class="rip" cx="48" cy="48" r="40"/><circle class="rip" cx="48" cy="48" r="40"/><circle class="ring" cx="48" cy="48" r="40"/><path class="g" d="M48 64c-9-6-12-15-8-25 6 3 8 9 8 14 0-5 2-11 8-14 4 10 1 19-8 25z"/><path class="g" d="M48 64c-8 0-15-4-19-11 6-2 11 0 15 4M48 64c8 0 15-4 19-11-6-2-11 0-15 4"/></svg></div><h3 data-i18n="activities.4.title">Talleres y retiros</h3><p data-i18n="activities.4.text">Experiencias intensivas, en línea y presenciales, para profundizar en la práctica y convivir con la comunidad.</p></article>
+   <article class="act"><div class="act-ic"><svg viewBox="0 0 96 96" aria-hidden="true"><circle class="rip" cx="48" cy="48" r="40"/><circle class="rip" cx="48" cy="48" r="40"/><circle class="ring" cx="48" cy="48" r="40"/><path class="g" d="M48 40c-6-5-13-5-20-3v26c7-2 14-2 20 3 6-5 13-5 20-3V37c-7-2-14-2-20 3zM48 40v26"/><path class="g" d="M33 44c3-.6 6-.4 9 .8M33 50c3-.6 6-.4 9 .8M54 44.8c3-1.2 6-1.4 9-.8M54 50.8c3-1.2 6-1.4 9-.8"/></svg></div><h3 data-i18n="activities.5.title">Formación de profesores</h3><p data-i18n="activities.5.text">Programas de certificación en Ba Duan Jin y en Cuerpo y Mente, para quienes desean compartir la práctica.</p></article>
+   <article class="act"><div class="act-ic"><svg viewBox="0 0 96 96" aria-hidden="true"><circle class="rip" cx="48" cy="48" r="40"/><circle class="rip" cx="48" cy="48" r="40"/><circle class="ring" cx="48" cy="48" r="40"/><circle class="g" cx="48" cy="48" r="17"/><circle class="g" cx="42" cy="43" r="3.5"/><circle class="g" cx="54" cy="53" r="5"/><circle class="g" cx="51" cy="40" r="1.8"/><path class="g" d="M48 24v4M48 68v4M24 48h4M68 48h4"/></svg></div><h3 data-i18n="activities.6.title">Práctica de Luna Llena</h3><p data-i18n="activities.6.text">Práctica especial, abierta y gratuita, que realizamos en cada luna llena junto a toda la comunidad.</p></article>
+  </div>
+ </div>
+</section>
+<section id="stages" class="pin" style="--vh:380">
+ <div class="stage">
+  <div class="anchor lotus" id="a-lotus"></div>
+  <div class="sec-head"><p class="mono kicker" data-i18n="stages.subtitle">AUREON</p><h2 data-i18n="stages.title">Etapas de los Beneficios</h2></div>
+  <div class="stack st-stack">
+   <article class="st"><span class="st-n">1</span><div><div class="anchor st-img" data-fallback="assets/web/s01.webp"></div><h3 data-i18n="stages.1.title">Recuperar la Salud</h3><p data-i18n="stages.1.text">El primer paso: acompañar a quienes atraviesan una enfermedad o un desequilibrio y necesitan recuperar su bienestar</p></div></article>
+   <article class="st"><span class="st-n">2</span><div><div class="anchor st-img" data-fallback="assets/web/s02.webp"></div><h3 data-i18n="stages.2.title">Mantener y Elevar la Salud</h3><p data-i18n="stages.2.text">Para quienes ya se sienten bien y desean conservar su salud, e incluso llevarla a un nivel superior al promedio</p></div></article>
+   <article class="st"><span class="st-n">3</span><div><div class="anchor st-img" data-fallback="assets/web/s03.webp"></div><h3 data-i18n="stages.3.title">Desarrollar el Máximo Potencial</h3><p data-i18n="stages.3.text">Para quienes buscan desplegar todo su potencial físico, mental y emocional, hacia el nivel más alto que puede alcanzar el ser humano</p></div></article>
+  </div>
+ </div>
+</section>
+<section id="benefits" class="pin" style="--vh:400">
+ <div class="stage">
+  <div class="mandala-wrap"><svg class="mandala" viewBox="-300 -300 600 600" aria-hidden="true"><defs><clipPath id="mc"><circle r="84"/></clipPath><radialGradient id="mg"><stop offset="0" stop-color="#E2735B" stop-opacity=".35"/><stop offset="1" stop-color="#E2735B" stop-opacity="0"/></radialGradient></defs><g class="rot"><g class="hudg"></g><g class="petals"></g></g><circle r="120" fill="url(#mg)"/><image class="ctr" href="assets/web/h20.webp" x="-200" y="-84" width="400" height="168" clip-path="url(#mc)" preserveAspectRatio="xMidYMid slice"/><circle class="hud" r="84"/></svg></div>
+  <h2 data-i18n="benefits.title">Beneficios de la Práctica</h2>
+  <ol class="ben-list">
+   <li><span class="mono">01</span><span data-i18n="benefits.1">Refuerza el sistema inmunológico</span></li>
+   <li><span class="mono">02</span><span data-i18n="benefits.2">Aumenta la concentración y la claridad mental</span></li>
+   <li><span class="mono">03</span><span data-i18n="benefits.3">Favorece el equilibrio emocional</span></li>
+   <li><span class="mono">04</span><span data-i18n="benefits.4">Estimula la circulación</span></li>
+   <li><span class="mono">05</span><span data-i18n="benefits.5">Favorece una buena digestión</span></li>
+   <li><span class="mono">06</span><span data-i18n="benefits.6">Afina la sensibilidad y la percepción</span></li>
+   <li><span class="mono">07</span><span data-i18n="benefits.7">Agudiza la vista, el oído y todos los sentidos</span></li>
+   <li><span class="mono">08</span><span data-i18n="benefits.8">Reduce y ayuda a gestionar el estrés</span></li>
+   <li><span class="mono">09</span><span data-i18n="benefits.9">Aumenta la flexibilidad del cuerpo</span></li>
+   <li><span class="mono">10</span><span data-i18n="benefits.10">Despierta la sabiduría del cuerpo, las emociones y la mente</span></li>
+   <li><span class="mono">11</span><span data-i18n="benefits.11">Tiene el potencial de revertir todo tipo de padecimientos</span></li>
+   <li><span class="mono">12</span><span data-i18n="benefits.12">Invita a vivir en paz y armonía</span></li>
+   <li><span class="mono">13</span><span data-i18n="benefits.13">Ayuda a recuperar un sueño reparador</span></li>
+   <li><span class="mono">14</span><span data-i18n="benefits.14">Reaviva la alegría de vivir</span></li>
+   <li><span class="mono">15</span><span data-i18n="benefits.15">Fortalece la autoestima</span></li>
+  </ol>
+ </div>
+</section>
+<section id="faq" class="sec">
+ <h2 data-i18n="faq.title">Preguntas Frecuentes</h2>
+ <div class="faq-list">
+ <div class="faq-item"><span class="faq-line"></span><button class="faq-q" type="button" id="fq1" aria-expanded="false" aria-controls="fa1"><span class="mono num">01</span><span class="q kin" data-i18n="faq.1.q">¿Qué es exactamente el ZhìNéng QìG<span class="mac">ō</span>ng?</span><span class="faq-ic" aria-hidden="true"><svg><use href="#i-plus"/></svg></span></button><div class="faq-a" id="fa1" role="region" aria-labelledby="fq1"><div><p data-i18n="faq.1.a">Es la forma más evolucionada del QìG<span class="mac">ō</span>ng: toda una cultura que se practica con actitud científica. Los cambios que buscamos no dependen de un ejercicio aislado, sino de una forma de vida completa que integra movimiento, trabajo mental y los hábitos físicos, emocionales y mentales más elevados que una persona puede cultivar.</p></div></div></div>
+ <div class="faq-item"><span class="faq-line"></span><button class="faq-q" type="button" id="fq2" aria-expanded="false" aria-controls="fa2"><span class="mono num">02</span><span class="q kin" data-i18n="faq.2.q">¿Cuál es su origen?</span><span class="faq-ic" aria-hidden="true"><svg><use href="#i-plus"/></svg></span></button><div class="faq-a" id="fa2" role="region" aria-labelledby="fq2"><div><p data-i18n="faq.2.a">Nace del trabajo del Dr. Pang He Ming, médico en medicina occidental y tradicional china, heredero de diecinueve linajes de QìG<span class="mac">ō</span>ng tradicional. Él fundó el Proyecto Aureon, conocido como el hospital sin medicamentos más grande del mundo, donde este método llegó a más de 3.8 millones de personas.</p></div></div></div>
+ <div class="faq-item"><span class="faq-line"></span><button class="faq-q" type="button" id="fq3" aria-expanded="false" aria-controls="fa3"><span class="mono num">03</span><span class="q kin" data-i18n="faq.3.q">¿Necesito experiencia previa o alguna condición especial?</span><span class="faq-ic" aria-hidden="true"><svg><use href="#i-plus"/></svg></span></button><div class="faq-a" id="fa3" role="region" aria-labelledby="fq3"><div><p data-i18n="faq.3.a">No. Cualquier persona capaz de seguir instrucciones sencillas puede practicarlo, a cualquier edad y en cualquier condición física. No está ligado a corrientes políticas ni religiosas, y no es un deporte ni un arte marcial.</p></div></div></div>
+ <div class="faq-item"><span class="faq-line"></span><button class="faq-q" type="button" id="fq4" aria-expanded="false" aria-controls="fa4"><span class="mono num">04</span><span class="q kin" data-i18n="faq.4.q">¿Qué resultados se han documentado?</span><span class="faq-ic" aria-hidden="true"><svg><use href="#i-plus"/></svg></span></button><div class="faq-a" id="fa4" role="region" aria-labelledby="fq4"><div><p data-i18n="faq.4.a">En el Proyecto Aureon se registró un 95% de efectividad en la mejoría o recuperación completa de más de 180 padecimientos, tras 24 días de práctica de 8 horas diarias con el primer nivel, PengQìGuanDingFa.</p></div></div></div>
+ <div class="faq-item"><span class="faq-line"></span><button class="faq-q" type="button" id="fq5" aria-expanded="false" aria-controls="fa5"><span class="mono num">05</span><span class="q kin" data-i18n="faq.5.q">¿Cómo se organizan los niveles de práctica?</span><span class="faq-ic" aria-hidden="true"><svg><use href="#i-plus"/></svg></span></button><div class="faq-a" id="fa5" role="region" aria-labelledby="fq5"><div><p data-i18n="faq.5.a">El Maestro Pang estructuró el sistema en 6 niveles, de los cuales se han abierto los tres primeros: PengQìGuanDingFa, XingShenZhuang y WuYuanZhuang. Cada nivel trabaja aspectos cada vez más profundos del cuerpo, la mente y las emociones.</p></div></div></div>
+ <div class="faq-item"><span class="faq-line"></span><button class="faq-q" type="button" id="fq6" aria-expanded="false" aria-controls="fa6"><span class="mono num">06</span><span class="q kin" data-i18n="faq.6.q">¿Es posible enviarle Qì a otra persona?</span><span class="faq-ic" aria-hidden="true"><svg><use href="#i-plus"/></svg></span></button><div class="faq-a" id="fa6" role="region" aria-labelledby="fq6"><div><p data-i18n="faq.6.a">Sí. Existe un método llamado Fa Qì para enviar Qì a personas, animales, plantas u objetos. Es un trabajo generoso que además eleva el nivel del practicante, aunque cada persona debe realizar su propio proceso de transformación.</p></div></div></div>
+ </div>
+</section>
+<section id="testimonials" class="pin" style="--vh:300">
+ <div class="stage">
+  <div class="anchor" id="a-test" data-fallback="assets/web/h27.webp"></div>
+  <h2 data-i18n="testimonials.title">Testimonios</h2>
+  <div class="stack t-stack">
+   <figure class="tq"><blockquote class="words" data-i18n="testimonial.1.text">En el curso encontré que las técnicas de sanación no se contraponen a mis creencias e ideología, y logré dejar de sentir dolor. (Un dolor al que ya estoy acostumbrada después de años de sentirlo). Para mí fue abrir una puerta para un cambio de vida. Recomiendo mucho darse la oportunidad. ¡La maestra Indira es extraordinaria!</blockquote><figcaption><b data-i18n="testimonial.1.author">Rebeca Cárdenas</b><span class="mono" data-i18n="testimonial.1.location">59 años</span></figcaption></figure>
+   <figure class="tq"><blockquote class="words" data-i18n="testimonial.2.text">Más allá del asombro, lo que descubrí fue la certeza de que cuando la mente se aquieta, el universo coopera. Que el poder no está en controlar, sino en fluir con la conciencia despierta. Todo ello fue posible gracias a mi querida instructora Indira, cuya sabiduría y guía amorosa hicieron de esta experiencia un verdadero despertar.</blockquote><figcaption><b data-i18n="testimonial.2.author">Angélica Alamillo</b><span class="mono" data-i18n="testimonial.2.location">61 años</span></figcaption></figure>
+  </div>
+ </div>
+</section>
+<section id="promo" class="pin" style="--vh:360" hidden>
+ <div class="stage">
+  <div class="anchor" id="a-promo"></div>
+  <div class="p-col"><div class="stack p-stack"></div>
+   <div class="p-actions"><button type="button" class="btn filled" id="promo-wa"><svg><use href="#i-wa"/></svg><span data-i18n="promo.contact">Contactar por WhatsApp</span></button><button type="button" class="btn" id="promo-mem" data-i18n="promo.membership">Membresía</button></div>
+  </div>
+ </div>
+</section>
+<section id="contact" class="sec contact">
+ <div class="c-head"><h2 data-i18n="contact.title">Contacto</h2><p data-i18n="contact.subtitle">¿Tienes dudas o quieres inscribirte? Escríbenos: tu mensaje nos llega directo por WhatsApp.</p><div class="c-core" id="a-core" aria-hidden="true"></div></div>
+ <div>
+ <form id="contact-form" class="c-form" novalidate>
+  <div class="row2">
+   <div class="fg"><label for="c-name" data-i18n="contact.name">Nombre</label><input id="c-name" name="nombre" type="text" autocomplete="name" required data-i18n-ph="contact.name.placeholder" placeholder="Tu nombre"></div>
+   <div class="fg"><label for="c-email" data-i18n="contact.email">Correo Electrónico (opcional)</label><input id="c-email" name="email" type="email" autocomplete="email" data-i18n-ph="contact.email.placeholder" placeholder="Por si prefieres respuesta por correo"></div>
+  </div>
+  <div class="fg"><label for="c-subject" data-i18n="contact.subject">Asunto</label><input id="c-subject" name="asunto" type="text" required data-i18n-ph="contact.subject.placeholder" placeholder="¿De qué quieres hablar?"></div>
+  <div class="fg"><label for="c-msg" data-i18n="contact.message">Mensaje</label><textarea id="c-msg" name="mensaje" rows="5" required data-i18n-ph="contact.message.placeholder" placeholder="Escribe tu mensaje aquí..."></textarea></div>
+  <button type="submit" class="btn filled"><svg><use href="#i-wa"/></svg><span data-i18n="contact.submit">Enviar por WhatsApp</span></button>
+  <p class="c-status" id="c-status" role="status" aria-live="polite"></p>
+ </form>
+ </div>
+</section>
+</main>
+<footer class="foot">
+ <svg class="ring" viewBox="-60 -60 120 120" aria-hidden="true"><circle class="t" r="56" stroke-dasharray="1 6"/><circle class="c" r="44"/></svg>
+ <div class="foot-prof"><a href="#hero" data-profile="aureon">AUREON</a><a href="#hero" data-profile="hui">HUI</a><a href="#hero" data-profile="indira-y-hui">INDIRA Y HUI</a></div>
+ <a class="foot-mail" href="mailto:informes.aureon@gmail.com"><svg aria-hidden="true"><use href="#i-mail"/></svg>informes.aureon@gmail.com</a>
+ <button type="button" class="btn filled" id="foot-promo" data-i18n="footer.promo" hidden>Ver Promociones</button>
+ <div class="social"><a href="https://www.instagram.com/aureon.qi/" target="_blank" rel="noopener" aria-label="Instagram"><svg aria-hidden="true"><use href="#i-ig"/></svg></a><a href="https://www.youtube.com/@Aureon-Qi" target="_blank" rel="noopener" aria-label="YouTube"><svg aria-hidden="true"><use href="#i-yt"/></svg></a></div>
+ <p class="copy" data-i18n="footer.copy">© 2025 AUREON. Todos los derechos reservados.</p>
+ <p class="copy"><a href="#" data-i18n="footer.privacy">Aviso de Privacidad</a></p>
+</footer>
+<div class="modal" id="mem" role="dialog" aria-modal="true" aria-labelledby="mem-t">
+ <div class="m-box">
+  <button type="button" class="m-x" data-i18n-aria="ui.close" aria-label="Cerrar"><svg><use href="#i-x"/></svg></button>
+  <div class="m-slides"></div>
+  <div class="m-nav"><div class="dots" role="group" data-i18n-aria="ui.dots" aria-label="Diapositivas"></div><button type="button" class="btn filled" id="mem-next"></button></div>
+ </div>
+</div>
+
+<script>window.__DICT={"es": {"nav.home": "Inicio", "nav.qigong": "Zhineng Qigong", "nav.activities": "Actividades", "nav.about": "Quiénes Somos", "nav.contact": "Contacto", "hero.badge": "Bienestar Integral", "hero.title.aureon": "TRANSFORMA TU VIDA CON <span class='accent'>ZHINENG QIGONG<\/span>", "hero.title.hui": "DESPIERTA TU <span class='accent'>POTENCIAL<\/span> INTERIOR", "hero.title.indira-y-hui": "CAMINO HACIA LA <span class='accent'>SABIDURÍA<\/span>", "hero.subtitle": "Una práctica milenaria, viva y al alcance de todos, que ha acompañado la transformación de millones de personas en el mundo.", "hero.cta1": "Conoce Más", "hero.cta2": "Contáctanos", "qigong.title": "¿Qué es ZhìNéng QìGōng?", "qigong.text1": "ZhìNéng QìGōng representa la etapa más evolucionada del QìGōng. Es el legado del Dr. Pang He Ming —médico formado en medicina occidental y tradicional china, y heredero de diecinueve linajes de QìGōng tradicional—, fundador del Proyecto Aureon, reconocido como el hospital sin medicamentos más grande del mundo. Este tesoro ha llegado a más de 3.8 millones de personas y hoy se enseña en numerosos países.", "qigong.text2": "Más que una técnica, es toda una cultura: se practica con una actitud científica y promueve los cambios que buscamos a través de una forma de vida completa, que integra ejercicios físicos y mentales junto con los hábitos más elevados que el ser humano puede cultivar en su cuerpo, sus emociones y su mente.", "qigong.text3": "Cualquier persona puede practicarlo: no pertenece a ninguna corriente política ni religiosa, y no es un deporte ni un arte marcial. Basta con poder seguir instrucciones sencillas.", "qigong.text4": "Su alcance ha sido objeto de investigaciones científicas formales en campos tan diversos como la medicina, la agricultura, la industria, la educación, las ciencias forestales y el trabajo con animales.", "about.title": "Quiénes Somos", "about.subtitle": "AUREON", "about.text1": "<strong>Indira<\/strong> es instructora certificada de ZhìNéng QìGōng, con más de quince años de práctica y formación directa con maestros del linaje del Proyecto Aureon. Ha acompañado a cientos de alumnos en México y Latinoamérica con una enseñanza cercana y amorosa, y al mismo tiempo rigurosa y fiel al sistema original.", "about.text2": "<strong>Hui<\/strong> es maestro de ZhìNéng QìGōng con décadas de experiencia en la enseñanza del sistema del Dr. Pang He Ming. Imparte cursos internacionales en línea y presenciales, y es reconocido por la profundidad y la claridad con que transmite tanto la práctica como la teoría del campo de Qì.", "about.text3": "Juntos creamos <strong>AUREON<\/strong> con una misión sencilla: que esta práctica llegue a cualquier persona —sin importar su edad, su condición física o sus creencias— como un camino real de salud, serenidad y despertar del potencial interior.", "activities.title": "Actividades", "activities.subtitle": "Formas de practicar con nosotros", "activities.1.title": "Clases semanales en vivo", "activities.1.text": "Sesiones en línea para practicar en grupo desde casa, con guía en tiempo real y espacio para resolver tus dudas.", "activities.2.title": "Cursos en línea", "activities.2.text": "Programas temáticos de varias semanas, como «El Anhelo del Espacio», que combinan teoría, ejercicios de flujo y meditación.", "activities.3.title": "Sesiones de sanación", "activities.3.text": "Encuentros dedicados al trabajo con el campo de Qì para acompañar procesos de recuperación de la salud.", "activities.4.title": "Talleres y retiros", "activities.4.text": "Experiencias intensivas, en línea y presenciales, para profundizar en la práctica y convivir con la comunidad.", "activities.5.title": "Formación de profesores", "activities.5.text": "Programas de certificación en Ba Duan Jin y en Cuerpo y Mente, para quienes desean compartir la práctica.", "activities.6.title": "Práctica de Luna Llena", "activities.6.text": "Práctica especial, abierta y gratuita, que realizamos en cada luna llena junto a toda la comunidad.", "stages.title": "Etapas de los Beneficios", "stages.subtitle": "AUREON", "stages.1.title": "Recuperar la Salud", "stages.1.text": "El primer paso: acompañar a quienes atraviesan una enfermedad o un desequilibrio y necesitan recuperar su bienestar", "stages.2.title": "Mantener y Elevar la Salud", "stages.2.text": "Para quienes ya se sienten bien y desean conservar su salud, e incluso llevarla a un nivel superior al promedio", "stages.3.title": "Desarrollar el Máximo Potencial", "stages.3.text": "Para quienes buscan desplegar todo su potencial físico, mental y emocional, hacia el nivel más alto que puede alcanzar el ser humano", "benefits.title": "Beneficios de la Práctica", "benefits.1": "Refuerza el sistema inmunológico", "benefits.2": "Aumenta la concentración y la claridad mental", "benefits.3": "Favorece el equilibrio emocional", "benefits.4": "Estimula la circulación", "benefits.5": "Favorece una buena digestión", "benefits.6": "Afina la sensibilidad y la percepción", "benefits.7": "Agudiza la vista, el oído y todos los sentidos", "benefits.8": "Reduce y ayuda a gestionar el estrés", "benefits.9": "Aumenta la flexibilidad del cuerpo", "benefits.10": "Despierta la sabiduría del cuerpo, las emociones y la mente", "benefits.11": "Tiene el potencial de revertir todo tipo de padecimientos", "benefits.12": "Invita a vivir en paz y armonía", "benefits.13": "Ayuda a recuperar un sueño reparador", "benefits.14": "Reaviva la alegría de vivir", "benefits.15": "Fortalece la autoestima", "faq.title": "Preguntas Frecuentes", "faq.1.q": "¿Qué es exactamente el ZhìNéng QìGōng?", "faq.1.a": "Es la forma más evolucionada del QìGōng: toda una cultura que se practica con actitud científica. Los cambios que buscamos no dependen de un ejercicio aislado, sino de una forma de vida completa que integra movimiento, trabajo mental y los hábitos físicos, emocionales y mentales más elevados que una persona puede cultivar.", "faq.2.q": "¿Cuál es su origen?", "faq.2.a": "Nace del trabajo del Dr. Pang He Ming, médico en medicina occidental y tradicional china, heredero de diecinueve linajes de QìGōng tradicional. Él fundó el Proyecto Aureon, conocido como el hospital sin medicamentos más grande del mundo, donde este método llegó a más de 3.8 millones de personas.", "faq.3.q": "¿Necesito experiencia previa o alguna condición especial?", "faq.3.a": "No. Cualquier persona capaz de seguir instrucciones sencillas puede practicarlo, a cualquier edad y en cualquier condición física. No está ligado a corrientes políticas ni religiosas, y no es un deporte ni un arte marcial.", "faq.4.q": "¿Qué resultados se han documentado?", "faq.4.a": "En el Proyecto Aureon se registró un 95% de efectividad en la mejoría o recuperación completa de más de 180 padecimientos, tras 24 días de práctica de 8 horas diarias con el primer nivel, PengQìGuanDingFa.", "faq.5.q": "¿Cómo se organizan los niveles de práctica?", "faq.5.a": "El Maestro Pang estructuró el sistema en 6 niveles, de los cuales se han abierto los tres primeros: PengQìGuanDingFa, XingShenZhuang y WuYuanZhuang. Cada nivel trabaja aspectos cada vez más profundos del cuerpo, la mente y las emociones.", "faq.6.q": "¿Es posible enviarle Qì a otra persona?", "faq.6.a": "Sí. Existe un método llamado Fa Qì para enviar Qì a personas, animales, plantas u objetos. Es un trabajo generoso que además eleva el nivel del practicante, aunque cada persona debe realizar su propio proceso de transformación.", "testimonials.title": "Testimonios", "testimonial.1.text": "En el curso encontré que las técnicas de sanación no se contraponen a mis creencias e ideología, y logré dejar de sentir dolor. (Un dolor al que ya estoy acostumbrada después de años de sentirlo). Para mí fue abrir una puerta para un cambio de vida. Recomiendo mucho darse la oportunidad. ¡La maestra Indira es extraordinaria!", "testimonial.1.author": "Rebeca Cárdenas", "testimonial.1.location": "59 años", "testimonial.2.text": "Más allá del asombro, lo que descubrí fue la certeza de que cuando la mente se aquieta, el universo coopera. Que el poder no está en controlar, sino en fluir con la conciencia despierta. Todo ello fue posible gracias a mi querida instructora Indira, cuya sabiduría y guía amorosa hicieron de esta experiencia un verdadero despertar.", "testimonial.2.author": "Angélica Alamillo", "testimonial.2.location": "61 años", "contact.title": "Contacto", "contact.subtitle": "¿Tienes dudas o quieres inscribirte? Escríbenos: tu mensaje nos llega directo por WhatsApp.", "contact.name": "Nombre", "contact.name.placeholder": "Tu nombre", "contact.email": "Correo Electrónico (opcional)", "contact.email.placeholder": "Por si prefieres respuesta por correo", "contact.subject": "Asunto", "contact.subject.placeholder": "¿De qué quieres hablar?", "contact.message": "Mensaje", "contact.message.placeholder": "Escribe tu mensaje aquí...", "contact.submit": "Enviar por WhatsApp", "contact.success": "¡Listo! Se abrió WhatsApp con tu mensaje.", "contact.error": "No se pudo abrir WhatsApp. Intenta de nuevo.", "wa.course.msg": "Hola Me interesa el curso «{title}» y me gustaría recibir más información.", "wa.generic.msg": "Hola Me gustaría recibir más información sobre sus cursos y actividades.", "wa.membership.msg": "Hola Me interesa la Membresía Qi y me gustaría recibir más información.", "wa.contact.intro": "Hola, soy", "wa.contact.subject": "Asunto", "wa.contact.email": "Correo", "promo.more": "Más información", "promo.next": "Siguiente", "promo.contact": "Contactar por WhatsApp", "footer.copy": "© 2025 AUREON. Todos los derechos reservados.", "nav.aula": "Aula Virtual", "footer.privacy": "Aviso de Privacidad", "profile.aureon.card": "<strong>AUREON<\/strong> — El Campo Interior. Una exploración profunda del QìGōng desde la perspectiva de la consciencia y el campo energético unificado. Contenido enfocado en la práctica meditativa y la conexión con el Hùnyuánqì universal.", "profile.hui.card": "<strong>HUI<\/strong> — ZhìNéng QìGōng en su forma más completa. Sesiones guiadas, ejercicios de los tres niveles, y la enseñanza directa del sistema del Dr. Pang He Ming. Prácticas individuales y grupales para toda la familia.", "profile.indira-y-hui.card": "<strong>INDIRA &amp; HUI<\/strong> — El Algoritmo Ancestral. Una fusión de tecnología moderna y sabiduría ancestral. Contenido que integra la ciencia con la práctica del QìGōng para una comprensión más profunda del potencial humano.", "footer.promo": "Ver Promociones", "promo.membership": "Membresía", "contact.v.name": "Por favor, ingresa tu nombre.", "contact.v.email": "Por favor, ingresa un correo electrónico válido.", "contact.v.subject": "Por favor, ingresa el asunto.", "contact.v.message": "Por favor, escribe tu mensaje.", "ui.scroll": "Desplaza", "ui.close": "Cerrar", "ui.menu": "Menú", "ui.lang": "Idioma", "ui.profile": "Perfil", "ui.home": "AUREON, inicio", "ui.dots": "Diapositivas", "aula.kicker": "AUREON", "aula.title": "Aula Virtual", "aula.loading": "Cargando lecciones…", "aula.empty": "Aún no hay lecciones publicadas.", "aula.module.empty": "Este módulo aún no tiene lecciones.", "aula.publicBadge": "Público", "aula.premiumBadge": "Alumnos", "aula.lockedCard": "Solo alumnos", "aula.locked.label": "Hay contenido exclusivo para alumnos", "aula.unlocked.label": "Acceso de alumno activo", "aula.unlock.cta": "Ingresar código", "aula.logout": "Cerrar acceso", "aula.type.youtube": "Video", "aula.type.drive": "Drive", "aula.type.pdf": "PDF", "aula.type.link": "Enlace", "aula.code.title": "Contenido para alumnos", "aula.code.h": "Ingresa tu código de acceso", "aula.code.submit": "Entrar", "aula.code.empty": "Escribe tu código.", "aula.code.checking": "Verificando…", "aula.code.ok": "¡Acceso concedido!", "aula.code.wrong": "Código incorrecto. Inténtalo de nuevo.", "aula.code.wa": "Pedir mi código por WhatsApp", "wa.code.msg": "Hola Soy alumno(a) inscrito(a) y necesito mi código de acceso al Aula Virtual.", "aula.open.desc": "Este contenido se abre en una pestaña nueva.", "aula.open.cta": "Abrir contenido", "aula.preview": "VISTA PREVIA — así se verá el aula tras publicar (contenido sin publicar)", "aula.lesson": "Lección", "aula.module": "Módulo"}, "en": {"nav.home": "Home", "nav.qigong": "Zhineng Qigong", "nav.activities": "Activities", "nav.about": "About Us", "nav.contact": "Contact", "hero.badge": "Holistic Wellness", "hero.title.aureon": "TRANSFORM YOUR LIFE WITH <span class='accent'>ZHINENG QIGONG<\/span>", "hero.title.hui": "AWAKEN YOUR INNER <span class='accent'>POTENTIAL<\/span>", "hero.title.indira-y-hui": "PATH TO <span class='accent'>WISDOM<\/span>", "hero.subtitle": "A living, ancient practice within everyone's reach — one that has accompanied the transformation of millions of people around the world.", "hero.cta1": "Learn More", "hero.cta2": "Contact Us", "qigong.title": "What is ZhìNéng QìGōng?", "qigong.text1": "ZhìNéng QìGōng represents the most evolved stage of QìGōng. It is the legacy of Dr. Pang He Ming — a physician trained in both Western and Traditional Chinese Medicine, and heir to nineteen lineages of traditional QìGōng — founder of the Aureon Project, recognized as the world's largest medicine-free hospital. This treasure has reached more than 3.8 million people and is now taught in many countries.", "qigong.text2": "More than a technique, it is an entire culture: it is practiced with a scientific attitude, and the changes we seek come through a complete way of life that combines physical and mental exercises with the most refined habits a human being can cultivate in body, emotions, and mind.", "qigong.text3": "Anyone can practice it: it belongs to no political or religious movement, and it is neither a sport nor a martial art. Being able to follow simple instructions is enough.", "qigong.text4": "Its scope has been the subject of formal scientific research in fields as diverse as medicine, agriculture, industry, education, forestry sciences, and work with animals.", "about.title": "About Us", "about.subtitle": "AUREON", "about.text1": "<strong>Indira<\/strong> is a certified ZhìNéng QìGōng instructor with more than fifteen years of practice and direct training with masters of the Aureon Project lineage. She has guided hundreds of students across Mexico and Latin America with a warm, caring style of teaching that remains rigorous and faithful to the original system.", "about.text2": "<strong>Hui<\/strong> is a ZhìNéng QìGōng master with decades of experience teaching Dr. Pang He Ming's system. He leads international courses, both online and in person, and is renowned for the depth and clarity with which he transmits both the practice and the theory of the Qì field.", "about.text3": "Together we created <strong>AUREON<\/strong> with a simple mission: to bring this practice to anyone — regardless of age, physical condition, or beliefs — as a real path toward health, serenity, and the awakening of inner potential.", "activities.title": "Activities", "activities.subtitle": "Ways to practice with us", "activities.1.title": "Weekly live classes", "activities.1.text": "Online sessions to practice as a group from home, with real-time guidance and space to ask your questions.", "activities.2.title": "Online courses", "activities.2.text": "Multi-week thematic programs, such as \"The Longing of Space,\" combining theory, flow exercises, and meditation.", "activities.3.title": "Healing sessions", "activities.3.text": "Gatherings dedicated to working with the Qì field to support health-recovery processes.", "activities.4.title": "Workshops and retreats", "activities.4.text": "Intensive experiences, online and in person, to deepen the practice and share time with the community.", "activities.5.title": "Teacher training", "activities.5.text": "Certification programs in Ba Duan Jin and Body & Mind, for those who wish to share the practice.", "activities.6.title": "Full Moon Practice", "activities.6.text": "A special practice, open and free of charge, held on every full moon together with the whole community.", "stages.title": "Stages of Benefits", "stages.subtitle": "AUREON", "stages.1.title": "Recover Health", "stages.1.text": "The first step: supporting those going through illness or imbalance who need to regain their well-being", "stages.2.title": "Maintain and Elevate Health", "stages.2.text": "For those who already feel well and wish to preserve their health — and even raise it above the average level", "stages.3.title": "Develop Maximum Potential", "stages.3.text": "For those seeking to unfold their full physical, mental, and emotional potential, toward the highest level a human being can reach", "benefits.title": "Benefits of Practice", "benefits.1": "Reinforces the immune system", "benefits.2": "Increases concentration and mental clarity", "benefits.3": "Supports emotional balance", "benefits.4": "Stimulates circulation", "benefits.5": "Promotes healthy digestion", "benefits.6": "Refines sensitivity and perception", "benefits.7": "Sharpens sight, hearing, and all the senses", "benefits.8": "Reduces and helps manage stress", "benefits.9": "Increases the body's flexibility", "benefits.10": "Awakens the wisdom of body, emotions, and mind", "benefits.11": "Has the potential to reverse all kinds of ailments", "benefits.12": "Invites you to live in peace and harmony", "benefits.13": "Helps restore restful sleep", "benefits.14": "Rekindles the joy of living", "benefits.15": "Strengthens self-esteem", "faq.title": "Frequently Asked Questions", "faq.1.q": "What exactly is ZhìNéng QìGōng?", "faq.1.a": "It is the most evolved form of QìGōng: an entire culture practiced with a scientific attitude. The changes we seek do not come from an isolated exercise, but from a complete way of life that combines movement, mental work, and the most refined physical, emotional, and mental habits a person can cultivate.", "faq.2.q": "Where does it come from?", "faq.2.a": "It was born from the work of Dr. Pang He Ming, a physician in both Western and Traditional Chinese Medicine and heir to nineteen lineages of traditional QìGōng. He founded the Aureon Project, known as the world's largest medicine-free hospital, where this method reached more than 3.8 million people.", "faq.3.q": "Do I need previous experience or any special condition?", "faq.3.a": "No. Anyone able to follow simple instructions can practice it, at any age and in any physical condition. It is not tied to political or religious movements, and it is neither a sport nor a martial art.", "faq.4.q": "What results have been documented?", "faq.4.a": "At the Aureon Project, a 95% effectiveness rate was recorded in the improvement or full recovery from more than 180 conditions, after 24 days of 8-hour daily practice with the first level, PengQìGuanDingFa.", "faq.5.q": "How are the practice levels organized?", "faq.5.a": "Master Pang structured the system into 6 levels, of which the first three have been opened: PengQìGuanDingFa, XingShenZhuang, and WuYuanZhuang. Each level works with increasingly deeper aspects of body, mind, and emotions.", "faq.6.q": "Is it possible to send Qì to another person?", "faq.6.a": "Yes. There is a method called Fa Qì for sending Qì to people, animals, plants, or objects. It is a generous practice that also elevates the practitioner's level, although each person must carry out their own process of transformation.", "testimonials.title": "Testimonials", "testimonial.1.text": "In the course I found that the healing techniques do not conflict with my beliefs and ideology, and I managed to stop feeling pain — a pain I had grown used to after years of living with it. For me, it was like opening a door to a life change. I highly recommend giving yourself the opportunity. Teacher Indira is extraordinary!", "testimonial.1.author": "Rebeca Cárdenas", "testimonial.1.location": "59 years old", "testimonial.2.text": "Beyond the amazement, what I discovered was the certainty that when the mind grows still, the universe cooperates. That true power lies not in controlling, but in flowing with an awakened consciousness. All of this was possible thanks to my dear instructor Indira, whose wisdom and loving guidance made this experience a true awakening.", "testimonial.2.author": "Angélica Alamillo", "testimonial.2.location": "61 years old", "contact.title": "Contact", "contact.subtitle": "Questions, or ready to enroll? Write to us — your message reaches us directly on WhatsApp.", "contact.name": "Name", "contact.name.placeholder": "Your name", "contact.email": "Email (optional)", "contact.email.placeholder": "In case you prefer a reply by email", "contact.subject": "Subject", "contact.subject.placeholder": "What would you like to talk about?", "contact.message": "Message", "contact.message.placeholder": "Write your message here...", "contact.submit": "Send via WhatsApp", "contact.success": "Done! WhatsApp opened with your message.", "contact.error": "WhatsApp could not be opened. Please try again.", "wa.course.msg": "Hello I'm interested in the course \"{title}\" and would like more information.", "wa.generic.msg": "Hello I would like more information about your courses and activities.", "wa.membership.msg": "Hello I'm interested in the Qi Membership and would like more information.", "wa.contact.intro": "Hello, my name is", "wa.contact.subject": "Subject", "wa.contact.email": "Email", "promo.more": "More information", "promo.next": "Next", "promo.contact": "Contact via WhatsApp", "footer.copy": "© 2025 AUREON. All rights reserved.", "nav.aula": "Virtual Classroom", "footer.privacy": "Privacy Policy", "profile.aureon.card": "<strong>AUREON<\/strong> — The Inner Field. A deep exploration of QìGōng from the perspective of consciousness and the unified energy field. Content focused on meditative practice and the connection with the universal Hùnyuánqì.", "profile.hui.card": "<strong>HUI<\/strong> — ZhìNéng QìGōng in its most complete form. Guided sessions, exercises from all three levels, and direct teaching of Dr. Pang He Ming's system. Individual and group practice for the whole family.", "profile.indira-y-hui.card": "<strong>INDIRA &amp; HUI<\/strong> — The Ancestral Algorithm. A fusion of modern technology and ancestral wisdom. Content that brings science together with QìGōng practice for a deeper understanding of human potential.", "footer.promo": "See Promotions", "promo.membership": "Membership", "contact.v.name": "Please enter your name.", "contact.v.email": "Please enter a valid email address.", "contact.v.subject": "Please enter a subject.", "contact.v.message": "Please write your message.", "ui.scroll": "Scroll", "ui.close": "Close", "ui.menu": "Menu", "ui.lang": "Language", "ui.profile": "Profile", "ui.home": "AUREON, home", "ui.dots": "Slides", "aula.kicker": "AUREON", "aula.title": "Virtual Classroom", "aula.loading": "Loading lessons…", "aula.empty": "No lessons published yet.", "aula.module.empty": "This module has no lessons yet.", "aula.publicBadge": "Public", "aula.premiumBadge": "Students", "aula.lockedCard": "Students only", "aula.locked.label": "There is exclusive content for students", "aula.unlocked.label": "Student access active", "aula.unlock.cta": "Enter code", "aula.logout": "Sign out", "aula.type.youtube": "Video", "aula.type.drive": "Drive", "aula.type.pdf": "PDF", "aula.type.link": "Link", "aula.code.title": "Student content", "aula.code.h": "Enter your access code", "aula.code.submit": "Enter", "aula.code.empty": "Enter your code.", "aula.code.checking": "Checking…", "aula.code.ok": "Access granted!", "aula.code.wrong": "Incorrect code. Please try again.", "aula.code.wa": "Request my code on WhatsApp", "wa.code.msg": "Hello I am an enrolled student and I need my access code for the Virtual Classroom.", "aula.open.desc": "This content opens in a new tab.", "aula.open.cta": "Open content", "aula.preview": "PREVIEW — this is how the classroom will look once published (unpublished content)", "aula.lesson": "Lesson", "aula.module": "Module"}};</script>
+<script type="module">
+import Lenis from 'lenis';
+const D = window.__DICT;
+const $ = (s, r = document) => r.querySelector(s);
+const $$ = (s, r = document) => [...r.querySelectorAll(s)];
+const root = document.documentElement, body = document.body;
+const qs = new URLSearchParams(location.search);
+const AUDIT = qs.has('audit');
+const RM = matchMedia('(prefers-reduced-motion: reduce)').matches;
+const FINE = matchMedia('(pointer: fine)').matches;
+const WA = '5215541940880';
+const PROF = { 'aureon': '#D4A574', 'hui': '#7d9f8b', 'indira-y-hui': '#a68bc9' };
+const BASEW = { 'aureon': 560, 'hui': 430, 'indira-y-hui': 330 };
+const WEBP = 'h01 h02 h03 h04 h05 h06 h07 h08 h09 h10 h11 h12 h14 h15 h16 h17 h18 h19 h20 h21 h22 h23 h24 h25 h26 h27 h29 h30 h31 h32 s01 s02 s03 s04 v01 v02 v03 v04'.split(' ');
+const light = src => { const m = /^assets\/([a-z]\d\d)\.png$/.exec(src || ''); return m && WEBP.includes(m[1]) ? 'assets/web/' + m[1] + '.webp' : src; };
+let lang = 'es', profile = 'hui';
+try { lang = localStorage.getItem('vidaznqg_lang') || 'es'; profile = localStorage.getItem('znqg-profile') || 'hui'; } catch (e) {}
+if (AUDIT && qs.get('lang')) lang = qs.get('lang');
+if (AUDIT && qs.get('profile')) profile = qs.get('profile');
+if (!D[lang]) lang = 'es';
+if (!PROF[profile]) profile = 'hui';
+const t = k => (D[lang] && D[lang][k] != null ? D[lang][k] : (D.es[k] != null ? D.es[k] : ''));
+const mac = s => String(s).replace(/ō/g, '<span class="mac">ō</span>');
+const clamp = (x, a = 0, b = 1) => Math.min(b, Math.max(a, x));
+const sstep = (a, b, x) => { const u = clamp((x - a) / (b - a)); return u * u * (3 - 2 * u); };
+const lerp = (a, b, k) => a + (b - a) * k;
+const S = { W: innerWidth, H: innerHeight, mob: innerWidth < 860, y: scrollY, vel: 0, velS: 0, t: 0, ready: false };
+const M = { px: S.W * .62, py: S.H * .45, sx: 0, sy: 0, nx: 0, ny: 0, on: false };
+const pinP = el => { const r = el.getBoundingClientRect(); return clamp(-r.top / Math.max(1, r.height - S.H)); };
+const visOf = el => { const r = el.getBoundingClientRect(); if (r.bottom <= 0 || r.top >= S.H) return 0; return clamp((Math.min(r.bottom, S.H) - Math.max(r.top, 0)) / Math.min(S.H, r.height)); };
+const inView = (r, pad = 0) => r.bottom > -pad && r.top < S.H + pad;
+let noGL = qs.has('nogl') || location.protocol === 'file:' || RM;
+if (!noGL) root.classList.add('gl'); else root.classList.add('no-gl');
+
+const KIN = new Map(), WORDS = new Map();
+function splitKin(el) {
+  const plain = el.textContent;
+  const wrap = document.createElement('span');
+  wrap.setAttribute('aria-hidden', 'true');
+  wrap.innerHTML = el.innerHTML;
+  const letters = [];
+  const walk = node => {
+    [...node.childNodes].forEach(n => {
+      if (n.nodeType === 3) {
+        const frag = document.createDocumentFragment();
+        n.textContent.split(/(\s+)/).forEach(part => {
+          if (!part) return;
+          if (/^\s+$/.test(part)) { frag.append(document.createTextNode(' ')); return; }
+          const w = document.createElement('span'); w.className = 'wd';
+          [...part].forEach(ch => { const s = document.createElement('span'); s.className = 'lt'; s.textContent = ch; w.append(s); letters.push(s); });
+          frag.append(w);
+        });
+        n.replaceWith(frag);
+      } else if (n.nodeType === 1) walk(n);
+    });
+  };
+  walk(wrap);
+  const vh = document.createElement('span'); vh.className = 'vh'; vh.textContent = plain;
+  el.replaceChildren(vh, wrap);
+  KIN.set(el, { letters, offs: [], last: [] });
+}
+function measureKin() {
+  KIN.forEach((k, el) => {
+    const er = el.getBoundingClientRect();
+    k.offs = k.letters.map(s => { const r = s.getBoundingClientRect(); return [r.left + r.width / 2 - er.left, r.top + r.height / 2 - er.top]; });
+  });
+}
+function splitWords(el) {
+  const wraps = [];
+  const walk = node => {
+    [...node.childNodes].forEach(n => {
+      if (n.nodeType === 3) {
+        const frag = document.createDocumentFragment();
+        n.textContent.split(/(\s+)/).forEach(part => {
+          if (!part) return;
+          if (/^\s+$/.test(part)) { frag.append(document.createTextNode(part)); return; }
+          const s = document.createElement('span'); s.className = 'w'; s.textContent = part; frag.append(s); wraps.push(s);
+        });
+        n.replaceWith(frag);
+      } else if (n.nodeType === 1) walk(n);
+    });
+  };
+  walk(el);
+  WORDS.set(el, wraps);
+}
+function heroTitle() {
+  const h = $('#hero-title');
+  h.dataset.i18n = 'hero.title.' + profile;
+  h.innerHTML = mac(t(h.dataset.i18n));
+  splitKin(h);
+}
+function applyLang() {
+  root.lang = lang;
+  KIN.clear(); WORDS.clear();
+  $$('[data-i18n]').forEach(el => { if (el.id !== 'hero-title') el.innerHTML = mac(t(el.dataset.i18n)); });
+  $$('[data-i18n-ph]').forEach(el => { el.placeholder = t(el.dataset.i18nPh); });
+  $$('[data-i18n-aria]').forEach(el => { el.setAttribute('aria-label', t(el.dataset.i18nAria)); });
+  $$('.seg.lang button').forEach(b => b.setAttribute('aria-pressed', String(b.dataset.lang === lang)));
+  heroTitle();
+  $$('.faq-q .q').forEach(splitKin);
+  $$('.words').forEach(splitWords);
+  renderPromo(); renderMem();
+  requestAnimationFrame(() => { measureKin(); layout(); });
+}
+function setLang(l) {
+  if (!D[l] || l === lang) return;
+  lang = l;
+  try { localStorage.setItem('vidaznqg_lang', l); } catch (e) {}
+  applyLang();
+}
+function setProfile(p, fromUser) {
+  if (!PROF[p]) return;
+  profile = p;
+  body.dataset.profile = p;
+  $$('.seg.prof button').forEach(b => b.setAttribute('aria-pressed', String(b.dataset.profile === p)));
+  $$('.foot-prof a').forEach(a => a.setAttribute('aria-current', String(a.dataset.profile === p)));
+  try { localStorage.setItem('znqg-profile', p); } catch (e) {}
+  heroTitle();
+  requestAnimationFrame(measureKin);
+  if (G) G.profile(PROF[p], fromUser);
+}
+
+let lenis = null;
+function goTo(target) {
+  const el = typeof target === 'string' ? $(target) : target;
+  if (!el) return;
+  const pin = el.classList.contains('pin');
+  const y = el.getBoundingClientRect().top + scrollY - (pin ? 0 : S.H * .06);
+  if (lenis) lenis.scrollTo(Math.max(0, y), { duration: 1.6 }); else scrollTo({ top: Math.max(0, y), behavior: RM ? 'auto' : 'smooth' });
+}
+
+const drawer = $('#drawer'), menuBtn = $('.menu-btn');
+function drawerOpen(o) {
+  drawer.classList.toggle('open', o);
+  menuBtn.setAttribute('aria-expanded', String(o));
+  if (o) { lenis && lenis.stop(); $('.x', drawer).focus(); } else { lenis && lenis.start(); }
+}
+menuBtn.addEventListener('click', () => drawerOpen(true));
+$('.x', drawer).addEventListener('click', () => { drawerOpen(false); menuBtn.focus(); });
+
+document.addEventListener('click', e => {
+  const pb = e.target.closest('[data-profile]');
+  if (pb && (pb.closest('.seg.prof') || pb.closest('.foot-prof'))) {
+    e.preventDefault();
+    setProfile(pb.dataset.profile, true);
+    if (drawer.classList.contains('open')) drawerOpen(false);
+    goTo('#hero');
+    return;
+  }
+  const lb = e.target.closest('.seg.lang button');
+  if (lb) { setLang(lb.dataset.lang); return; }
+  const a = e.target.closest('a[href^="#"]');
+  if (a) {
+    const h = a.getAttribute('href');
+    if (h.length > 1 && $(h)) { e.preventDefault(); if (drawer.classList.contains('open')) drawerOpen(false); goTo(h); history.replaceState(null, '', h); }
+    else if (h === '#') e.preventDefault();
+  }
+});
+
+$$('.faq-item').forEach(item => {
+  const b = $('.faq-q', item);
+  b.addEventListener('click', () => {
+    const open = !item.classList.contains('open');
+    $$('.faq-item.open').forEach(o => { o.classList.remove('open'); $('.faq-q', o).setAttribute('aria-expanded', 'false'); });
+    if (open) { item.classList.add('open'); b.setAttribute('aria-expanded', 'true'); }
+  });
+});
+
+const openWA = msg => window.open('https://wa.me/' + WA + '?text=' + encodeURIComponent(msg || ''), '_blank', 'noopener');
+const form = $('#contact-form'), status = $('#c-status');
+let stTimer = 0;
+function showStatus(msg, ok) {
+  status.textContent = msg; status.className = 'c-status ' + (ok ? 'ok' : 'err');
+  clearTimeout(stTimer); stTimer = setTimeout(() => { status.textContent = ''; }, 6000);
+}
+form.addEventListener('submit', e => {
+  e.preventDefault();
+  const v = n => (form.elements[n].value || '').trim();
+  const name = v('nombre'), mail = v('email'), subj = v('asunto'), msg = v('mensaje');
+  if (!name) { showStatus(t('contact.v.name')); form.elements.nombre.focus(); return; }
+  if (mail && !/^[^\s@]+@[^\s@]+\.[^\s@]+$/.test(mail)) { showStatus(t('contact.v.email')); form.elements.email.focus(); return; }
+  if (!subj) { showStatus(t('contact.v.subject')); form.elements.asunto.focus(); return; }
+  if (!msg) { showStatus(t('contact.v.message')); form.elements.mensaje.focus(); return; }
+  let wa = t('wa.contact.intro') + ' ' + name + '.\n*' + t('wa.contact.subject') + ':* ' + subj + '\n\n' + msg;
+  if (mail) wa += '\n\n' + t('wa.contact.email') + ': ' + mail;
+  openWA(wa);
+  showStatus(t('contact.success'), true);
+  form.reset();
+  if (G) G.pulse();
+});
+
+let DATA = null, promoI = 0;
+const MEM_FALLBACK = [
+  { title: { es: 'Membresía Qi' }, text: { es: '6 meses de sesiones semanales en vivo del curso online actual.' }, dates: { es: 'Julio-Diciembre de 2026' }, price: '250 € - 286 $ - 5000 MCP', image: 'assets/h01.png' },
+  { title: { es: 'Exclusivo para miembros' }, text: { es: '<ul><li><i class="bi"></i> Grabaciones de 4 cursos anteriores sobre el tema del "Flujo"</li><li><i class="bi"></i> Curso práctico de "Ba Duan Jin" (Indira y Hui)</li><li><i class="bi"></i> 6 sesiones de sanación (Indira y Hui)</li></ul>' }, dates: { es: 'Sin costo alguno' }, image: 'assets/h02.png' },
+  { title: { es: 'Beneficios Adicionales' }, text: { es: 'En el acceso a otros cursos online:<ul><li><i class="bi"></i> Formación de profesores de Ba Duan Jin</li><li><i class="bi"></i> Formación de profesores de Cuerpo y Mente</li><li><i class="bi"></i> Siempre Joven</li><li><i class="bi"></i> ¿Qué es el Qi?</li><li><i class="bi"></i> Viaje a China</li></ul>' }, dates: { es: '50% de descuento' }, image: 'assets/h03.png' }
+];
+const loc = o => (o && (o[lang] || o.es)) || '';
+function fmt(html) {
+  return String(html || '')
+    .replace(/<i class=['"]bi[^'"]*['"]\s*><\/i>/g, '<svg class="ico-li" aria-hidden="true"><use href="#i-li"/></svg>')
+    .replace(/<em class=["']qi-principles["']>([\s\S]*?)<\/em>/g, (m, inner) => '<span class="qi-principles">' + inner.split(/<br\s*\/?>/).map(s => '<span class="ln">' + s + '</span>').join('') + '</span>')
+    .replace(/\s*style="[^"]*"/g, '');
+}
+function fixLis(rootEl) {
+  $$('li', rootEl).forEach(li => {
+    const f = li.firstElementChild;
+    if (f && f.classList && f.classList.contains('ico-li')) {
+      const sp = document.createElement('span');
+      while (f.nextSibling) sp.append(f.nextSibling);
+      li.append(sp);
+    }
+  });
+}
+function slideHTML(p, tag, id) {
+  const meta = [p.price ? '<span>' + p.price + '</span>' : '', loc(p.dates) ? '<span>' + loc(p.dates) + '</span>' : ''].join('');
+  return '<' + tag + (id ? ' id="' + id + '"' : '') + '>' + mac(loc(p.title)) + '</' + tag + '>' + (meta ? '<div class="p-meta">' + meta + '</div>' : '') + '<div class="ptxt">' + fmt(loc(p.text)) + '</div>';
+}
+function promoList() { return DATA && DATA.promotions ? DATA.promotions.slice().sort((a, b) => (a.order || 0) - (b.order || 0)) : []; }
+function renderPromo() {
+  const sec = $('#promo');
+  const list = promoList();
+  if (!list.length) { sec.hidden = true; $('#foot-promo').hidden = true; return; }
+  sec.hidden = false; $('#foot-promo').hidden = false;
+  sec.style.setProperty('--vh', String(Math.round(105 * list.length + 70)));
+  const st = $('.p-stack', sec);
+  st.innerHTML = list.map(p => '<div class="p-slide">' + slideHTML(p, 'h2') + '</div>').join('');
+  fixLis(st);
+  sec.setAttribute('aria-label', loc(list[0].title));
+  $$('.p-slide', st).forEach((s, i) => s.classList.toggle('on', i === promoI));
+}
+const mem = $('#mem');
+let memI = 0, memTimer = 0, memLast = null;
+function memList() { return DATA && DATA.memberships && DATA.memberships.length ? DATA.memberships.slice().sort((a, b) => (a.order || 0) - (b.order || 0)) : MEM_FALLBACK; }
+function renderMem() {
+  const l = memList();
+  const box = $('.m-slides', mem);
+  box.innerHTML = l.map((m, i) => '<div class="m-slide" style="background-image:url(\'' + light(m.image) + '\')">' + slideHTML(m, 'h2', i === 0 ? 'mem-t' : '') + '</div>').join('');
+  fixLis(box);
+  $('.dots', mem).innerHTML = l.map((m, i) => '<button type="button" aria-label="' + (i + 1) + ' / ' + l.length + '"></button>').join('');
+  memShow(Math.min(memI, l.length - 1));
+}
+function memShow(i) {
+  const sl = $$('.m-slide', mem), n = sl.length;
+  memI = (i + n) % n;
+  sl.forEach((s, k) => { s.classList.toggle('on', k === memI); s.setAttribute('aria-hidden', String(k !== memI)); });
+  $$('.dots button', mem).forEach((b, k) => b.setAttribute('aria-current', String(k === memI)));
+  const last = memI === n - 1;
+  $('#mem-next').innerHTML = last ? '<svg aria-hidden="true"><use href="#i-wa"/></svg>' + t('promo.contact') : t('promo.next') + '<svg aria-hidden="true"><use href="#i-arrow"/></svg>';
+}
+function memAuto() { clearInterval(memTimer); memTimer = setInterval(() => memShow(memI + 1), 6000); }
+function memOpen() { memLast = document.activeElement; mem.classList.add('open'); lenis && lenis.stop(); memAuto(); setTimeout(() => $('.m-x', mem).focus(), 60); }
+function memClose() { mem.classList.remove('open'); clearInterval(memTimer); lenis && lenis.start(); if (memLast && memLast.focus) memLast.focus(); }
+$('.m-x', mem).addEventListener('click', memClose);
+mem.addEventListener('click', e => { if (e.target === mem) memClose(); });
+$('.dots', mem).addEventListener('click', e => { const b = e.target.closest('button'); if (b) { memShow($$('.dots button', mem).indexOf(b)); memAuto(); } });
+$('#mem-next').addEventListener('click', () => {
+  if (memI === $$('.m-slide', mem).length - 1) { openWA(t('wa.membership.msg')); memClose(); } else { memShow(memI + 1); memAuto(); }
+});
+$('#promo-mem').addEventListener('click', memOpen);
+$('#promo-wa').addEventListener('click', () => {
+  const l = promoList();
+  const title = l.length ? loc(l[0].title) : '';
+  openWA(title ? t('wa.course.msg').replace('{title}', title) : t('wa.generic.msg'));
+});
+$('#foot-promo').addEventListener('click', () => goTo('#promo'));
+document.addEventListener('keydown', e => {
+  if (e.key === 'Escape') { if (mem.classList.contains('open')) memClose(); else if (drawer.classList.contains('open')) { drawerOpen(false); menuBtn.focus(); } }
+  if (e.key === 'Tab' && (mem.classList.contains('open') || drawer.classList.contains('open'))) {
+    const box = mem.classList.contains('open') ? mem : drawer;
+    const f = $$('a[href],button:not([disabled]),input,textarea', box).filter(x => x.offsetParent !== null);
+    if (!f.length) return;
+    if (e.shiftKey && document.activeElement === f[0]) { e.preventDefault(); f[f.length - 1].focus(); }
+    else if (!e.shiftKey && document.activeElement === f[f.length - 1]) { e.preventDefault(); f[0].focus(); }
+  }
+});
+
+const mandala = $('.mandala');
+const petals = [];
+(function buildMandala() {
+  const ns = 'http://www.w3.org/2000/svg';
+  const pg = $('.petals', mandala), hg = $('.hudg', mandala);
+  const r0 = 98, r1 = 266, w = 50;
+  for (let i = 0; i < 15; i++) {
+    const p = document.createElementNS(ns, 'path');
+    p.setAttribute('d', `M0 ${-r0} C${w} ${-(r0 + 50)} ${w * .9} ${-(r1 - 50)} 0 ${-r1} C${-w * .9} ${-(r1 - 50)} ${-w} ${-(r0 + 50)} 0 ${-r0}Z`);
+    p.setAttribute('transform', `rotate(${i * 24})`);
+    p.setAttribute('class', 'pt'); p.setAttribute('pathLength', '1');
+    p.style.strokeDasharray = '1'; p.style.strokeDashoffset = noGL ? '0' : '1';
+    if (noGL) p.classList.add('on');
+    pg.append(p); petals.push(p);
+    const v = document.createElementNS(ns, 'path');
+    v.setAttribute('d', `M0 ${-r0 - 18} L0 ${-r1 + 26}`); v.setAttribute('transform', `rotate(${i * 24})`); v.setAttribute('class', 'hud2'); hg.append(v);
+  }
+  [[110, '2 5'], [286, '1 7']].forEach(([r, da]) => { const c = document.createElementNS(ns, 'circle'); c.setAttribute('r', r); c.setAttribute('class', 'hud2'); c.setAttribute('stroke-dasharray', da); hg.append(c); });
+  for (let i = 0; i < 60; i++) { const l = document.createElementNS(ns, 'path'); const a = i * 6 * Math.PI / 180, r = 292, L = i % 5 ? 6 : 14; l.setAttribute('d', `M${(Math.sin(a) * r).toFixed(2)} ${(-Math.cos(a) * r).toFixed(2)} L${(Math.sin(a) * (r + L)).toFixed(2)} ${(-Math.cos(a) * (r + L)).toFixed(2)}`); l.setAttribute('class', 'hud'); hg.append(l); }
+})();
+const benLis = $$('.ben-list li');
+let benHov = -1;
+benLis.forEach((li, i) => { li.addEventListener('mouseenter', () => benHov = i); li.addEventListener('mouseleave', () => benHov = -1); });
+
+function flatImages() {
+  $$('.anchor[data-fallback]').forEach(a => { a.style.backgroundImage = 'url(' + a.dataset.fallback + ')'; });
+  petals.forEach(p => { p.style.strokeDashoffset = '0'; p.classList.add('on'); });
+}
+if (noGL) flatImages();
+
+const LD = (() => {
+  const pend = new Set(['fonts', 'json']); let total = 2, finished = false;
+  return {
+    add(k) { if (!pend.has(k) && !finished) { pend.add(k); total++; } },
+    done(k) { pend.delete(k); if (!pend.size) finished = true; },
+    get frac() { return (total - pend.size) / total; },
+    get fin() { return finished; }
+  };
+})();
+document.fonts.ready.then(() => LD.done('fonts'));
+fetch('data/lecciones.json?t=' + Date.now()).then(r => r.json()).then(d => { DATA = d; renderPromo(); renderMem(); layout(); if (G) G.promoData(); }).catch(() => { renderPromo(); renderMem(); }).finally(() => LD.done('json'));
+const ldEl = $('.loader'), ldC = $('.lc', ldEl), ldB = $('.lb i', ldEl);
+let ldP = 0, ldOver = false;
+setTimeout(() => { ldOver = true; }, 9000);
+
+let G = null;
+const scenes = [];
+
+function layout() {
+  S.W = innerWidth; S.H = innerHeight; S.mob = S.W < 860;
+  measureKin();
+  if (G) G.resize();
+  scenes.forEach(s => s.layout && s.layout());
+}
+
+const act = (() => {
+  const sec = $('#activities'), track = $('.track', sec), svg = $('.pulse', track), path = $('.line', svg), base = $('.base', svg);
+  const cards = $$('.act', track);
+  let xs = [], lut = [], total = 1, endX = 1, trackW = 0, hover = -1;
+  cards.forEach((c, i) => { c.addEventListener('mouseenter', () => hover = i); c.addEventListener('mouseleave', () => hover = -1); });
+  $$('.act-ic .g, .act-ic .ring', track).forEach(g => { try { g.style.setProperty('--len', g.getTotalLength().toFixed(1)); } catch (e) {} });
+  function lay() {
+    if (noGL) return;
+    track.style.transform = 'none';
+    trackW = track.scrollWidth;
+    const tr = track.getBoundingClientRect();
+    xs = cards.map(c => { const r = $('.act-ic', c).getBoundingClientRect(); return [r.left + r.width / 2 - tr.left, r.top + r.height / 2 - tr.top]; });
+    const y = xs[0][1];
+    let d = `M0 ${y}`;
+    xs.forEach(([x]) => {
+      const b = x - 175;
+      d += ` L${b} ${y} L${b + 14} ${y - 9} L${b + 24} ${y + 7} L${b + 36} ${y - 52} L${b + 50} ${y + 34} L${b + 62} ${y - 6} L${b + 72} ${y} L${x} ${y}`;
+    });
+    endX = xs[xs.length - 1][0] + 200;
+    d += ` L${endX} ${y}`;
+    svg.setAttribute('width', trackW); svg.setAttribute('height', tr.height); svg.setAttribute('viewBox', `0 0 ${trackW} ${tr.height}`);
+    path.setAttribute('d', d); base.setAttribute('d', `M0 ${y} L${endX} ${y}`);
+    total = path.getTotalLength();
+    lut = [];
+    for (let i = 0; i <= 600; i++) { const L = total * i / 600; lut.push([path.getPointAtLength(L).x, L]); }
+    path.style.strokeDasharray = total; path.style.strokeDashoffset = total;
+  }
+  function lenAt(x) {
+    if (x <= 0) return 0;
+    for (let i = 1; i < lut.length; i++) if (lut[i][0] >= x) { const a = lut[i - 1], b = lut[i]; return lerp(a[1], b[1], clamp((x - a[0]) / Math.max(1e-3, b[0] - a[0]))); }
+    return total;
+  }
+  const st = { headX: 0, pt: null, hover: () => hover };
+  function upd() {
+    if (noGL || !lut.length) return;
+    const r = sec.getBoundingClientRect();
+    if (!inView(r)) return;
+    const p = pinP(sec);
+    const pp = sstep(0, .94, p);
+    const headX = lerp(60, endX, pp);
+    const tx = clamp(headX - S.W * (S.mob ? .55 : .62), 0, Math.max(0, trackW - S.W));
+    track.style.transform = `translate3d(${-tx}px,0,0)`;
+    const L = lenAt(headX);
+    path.style.strokeDashoffset = total - L;
+    xs.forEach(([x], i) => {
+      cards[i].style.setProperty('--d', clamp((headX - (x - 70)) / 110).toFixed(3));
+      cards[i].style.setProperty('--t', clamp((headX - x + 10) / 170).toFixed(3));
+    });
+    const pt = path.getPointAtLength(L);
+    const tr = track.getBoundingClientRect();
+    st.pt = [tr.left + pt.x, tr.top + pt.y];
+    st.headX = headX;
+  }
+  const o = { layout: lay, update: upd, st };
+  scenes.push(o);
+  return o;
+})();
+
+function domScenes() {
+  if (noGL) return;
+  const q = $('#qigong');
+  if (inView(q.getBoundingClientRect())) {
+    const p = pinP(q), i = Math.min(4, Math.floor(p * 5.15));
+    $$('.reads>*', q).forEach((r, k) => r.classList.toggle('on', k === i));
+    $$('.ticks i', q).forEach((r, k) => r.classList.toggle('on', k <= i));
+  }
+  const a = $('#about');
+  if (inView(a.getBoundingClientRect())) {
+    const p = pinP(a), i = p < .4 ? 0 : p < .66 ? 1 : 2;
+    $$('.a-stack>*', a).forEach((r, k) => r.classList.toggle('on', k === i));
+  }
+  const s = $('#stages');
+  if (inView(s.getBoundingClientRect())) {
+    const p = pinP(s), i = Math.min(2, Math.floor(p * 3));
+    $$('.st-stack>*', s).forEach((r, k) => r.classList.toggle('on', k === i));
+  }
+  const b = $('#benefits');
+  if (inView(b.getBoundingClientRect())) {
+    const p = pinP(b), n = p * 16.2, cur = clamp(Math.floor(n), 0, 14);
+    const rot = p * 36 + M.sx * 5;
+    $('.rot', mandala).setAttribute('transform', `rotate(${rot.toFixed(2)})`);
+    let hov = benHov;
+    if (FINE && hov < 0 && M.on) {
+      const r = mandala.getBoundingClientRect(), cx = r.left + r.width / 2, cy = r.top + r.height / 2, R = r.width / 2;
+      const dx = M.px - cx, dy = M.py - cy, d = Math.hypot(dx, dy);
+      if (d > R * .3 && d < R) { const ang = Math.atan2(dx, -dy) * 180 / Math.PI - rot; hov = ((Math.round(ang / 24) % 15) + 15) % 15; }
+    }
+    petals.forEach((pt, k) => {
+      const d = clamp(n - k);
+      pt.style.strokeDashoffset = (1 - d).toFixed(3);
+      pt.classList.toggle('on', d >= 1);
+      pt.classList.toggle('cur', k === cur && hov < 0);
+      pt.classList.toggle('hov', k === hov);
+    });
+    const sel = hov >= 0 ? hov : cur;
+    benLis.forEach((li, k) => { li.classList.toggle('on', k <= cur); li.classList.toggle('cur', k === sel); li.classList.toggle('hov', k === hov); });
+  }
+  const tq = $('#testimonials');
+  if (inView(tq.getBoundingClientRect())) {
+    const p = pinP(tq), i = p < .5 ? 0 : 1;
+    const figs = $$('.t-stack>*', tq);
+    figs.forEach((f, k) => f.classList.toggle('on', k === i));
+    const local = i === 0 ? sstep(.02, .4, p) : sstep(.52, .9, p);
+    const ws = WORDS.get($('blockquote', figs[i])) || [];
+    const lit = Math.round(local * ws.length);
+    ws.forEach((w, k) => w.classList.toggle('lit', k < lit));
+  }
+  const pr = $('#promo');
+  if (!pr.hidden && inView(pr.getBoundingClientRect())) {
+    const sl = $$('.p-slide', pr), n = sl.length;
+    if (n) {
+      const p = pinP(pr), f = p * n, i = Math.min(n - 1, Math.floor(f));
+      promoI = i;
+      sl.forEach((s, k) => s.classList.toggle('on', k === i));
+      $$('.ln', sl[i]).forEach((ln, k, arr) => {
+        const a0 = k / arr.length * .6;
+        const u = sstep(a0, a0 + .3, f - i);
+        ln.style.setProperty('--o', (.12 + .88 * u).toFixed(3));
+        ln.style.setProperty('--ls', (u * .12 - .02).toFixed(3) + 'em');
+      });
+    }
+  }
+  const hp = pinP($('#hero'));
+  const hc = $('.hero-copy');
+  hc.style.opacity = (1 - sstep(.5, .95, hp)).toFixed(3);
+  hc.style.transform = `translateY(${(-sstep(.4, 1, hp) * 60).toFixed(1)}px)`;
+}
+
+function kinetic() {
+  if (!FINE) return;
+  KIN.forEach((k, el) => {
+    const er = el.getBoundingClientRect();
+    if (!inView(er, 50) || !k.offs.length) return;
+    const bw = BASEW[profile];
+    const big = el.id === 'hero-title';
+    const R = big ? 200 : 150, amp = big ? 260 : 220;
+    k.letters.forEach((s, i) => {
+      const o = k.offs[i]; if (!o) return;
+      const dx = er.left + o[0] - M.px, dy = er.top + o[1] - M.py;
+      const f = M.on ? Math.exp(-(dx * dx + dy * dy) / (2 * R * R)) : 0;
+      const w = Math.round(Math.min(900, bw + amp * f));
+      if (k.last[i] !== w) { k.last[i] = w; s.style.setProperty('--w', w); }
+    });
+  });
+}
+
+const navLinks = $$('.top .nav a[href^="#"]');
+function navActive() {
+  let best = null, bv = 0;
+  navLinks.forEach(a => { const el = $(a.getAttribute('href')); if (!el) return; const v = visOf(el); if (v > bv) { bv = v; best = a; } });
+  navLinks.forEach(a => a.classList.toggle('on', a === best));
+}
+
+addEventListener('pointermove', e => { if (e.pointerType === 'mouse') { M.px = e.clientX; M.py = e.clientY; M.on = true; } }, { passive: true });
+document.addEventListener('pointerleave', () => { M.on = false; });
+let rzT = 0;
+addEventListener('resize', () => { clearTimeout(rzT); rzT = setTimeout(layout, 120); if (G) G.resize(); });
+
+if (!RM) { lenis = new Lenis({ lerp: .085, smoothWheel: true }); lenis.stop(); }
+
+let last = performance.now();
+function frame(now) {
+  const dt = Math.min(.05, (now - last) / 1000); last = now;
+  S.t += dt;
+  if (lenis) lenis.raf(now);
+  const y = scrollY;
+  S.vel = (y - S.y) / Math.max(dt, 1e-3); S.y = y;
+  S.velS = lerp(S.velS, clamp(S.vel / 3000, -1, 1), .08);
+  M.nx = M.px / S.W * 2 - 1; M.ny = M.py / S.H * 2 - 1;
+  M.sx = lerp(M.sx, M.on ? M.nx : 0, .06); M.sy = lerp(M.sy, M.on ? M.ny : 0, .06);
+  if (!S.ready) {
+    if (!LD.fin) { const target = LD.frac * .9; ldP = Math.min(target, ldP + Math.max((target - ldP) * dt * 4, dt * .25)); }
+    else ldP = Math.min(1, ldP + Math.max((1 - ldP) * dt * 4, dt * .6));
+    ldC.textContent = String(Math.floor(ldP * 100)).padStart(3, '0');
+    ldB.style.setProperty('--p', ldP.toFixed(3));
+    if ((LD.fin && ldP >= .999) || ldOver || noGL) {
+      S.ready = true; ldEl.classList.add('done'); body.classList.add('ready');
+      if (lenis) lenis.start();
+      layout();
+      if (G) G.intro();
+    }
+  }
+  scenes.forEach(s => s.update && s.update(dt));
+  domScenes();
+  kinetic();
+  navActive();
+  if (G) G.frame(dt);
+  requestAnimationFrame(frame);
+}
+
+async function initGL() {
+  LD.add('three');
+  try {
+    const THREE = await import('three');
+    G = makeGL(THREE);
+  } catch (e) {
+    G = null; noGL = true;
+    root.classList.remove('gl'); root.classList.add('no-gl');
+    const c = $('#gl'); if (c) c.remove();
+    flatImages();
+  }
+  LD.done('three');
+}
+
+function makeGL(THREE) {
+  THREE.ColorManagement.enabled = false;
+  const canvas = document.createElement('canvas');
+  canvas.id = 'gl'; canvas.setAttribute('aria-hidden', 'true');
+  body.prepend(canvas);
+  const renderer = new THREE.WebGLRenderer({ canvas, antialias: true, alpha: false, powerPreference: 'high-performance' });
+  renderer.outputColorSpace = THREE.LinearSRGBColorSpace;
+  renderer.setClearColor(0x0F121B, 1);
+  const scene = new THREE.Scene();
+  const DIST = 1000;
+  const cam = new THREE.PerspectiveCamera(40, 1, 5, 6000);
+  cam.position.z = DIST;
+  const coral = new THREE.Color('#E2735B');
+  const tint = new THREE.Color(PROF[profile]), tintT = new THREE.Color(PROF[profile]);
+  const U = { uT: { value: 0 }, uTint: { value: tint }, uCoral: { value: coral } };
+  const loader = new THREE.TextureLoader();
+  let texN = 0;
+  const tex = src => {
+    const k = 'tex' + (texN++); LD.add(k);
+    const tx = loader.load(src, x => { x.userData.size.set(x.image.width, x.image.height); LD.done(k); }, undefined, () => LD.done(k));
+    tx.userData.size = new THREE.Vector2(16, 9);
+    tx.anisotropy = 8; tx.colorSpace = THREE.NoColorSpace;
+    return tx;
+  };
+  const CH = `
+  float rbox(vec2 uv,vec2 sz,float R){vec2 q=abs((uv-.5)*sz)-sz*.5+R;float d=length(max(q,0.))+min(max(q.x,q.y),0.)-R;return clamp(.5-d,0.,1.);}
+  vec2 cover(vec2 uv,vec2 pl,vec2 im){float pr=pl.x/pl.y,ir=im.x/im.y;vec2 s=pr>ir?vec2(1.,ir/pr):vec2(pr/ir,1.);return (uv-.5)*s+.5;}
+  float h21(vec2 p){p=fract(p*vec2(123.34,456.21));p+=dot(p,p+45.32);return fract(p.x*p.y);}
+  float vn(vec2 p){vec2 i=floor(p),f=fract(p);f=f*f*(3.-2.*f);return mix(mix(h21(i),h21(i+vec2(1,0)),f.x),mix(h21(i+vec2(0,1)),h21(i+vec2(1,1)),f.x),f.y);}
+  float fbm(vec2 p){float v=0.,a=.5;for(int i=0;i<5;i++){v+=a*vn(p);p=p*2.03+vec2(1.7,9.2);a*=.5;}return v;}
+  `;
+  const VS = `varying vec2 vUv;void main(){vUv=uv;gl_Position=projectionMatrix*modelViewMatrix*vec4(position,1.);}`;
+  const plane = new THREE.PlaneGeometry(1, 1);
+  const world = (sx, sy) => [sx - S.W / 2, S.H / 2 - sy];
+  function placeAt(o, r, z = 0, scale = true) {
+    const k = (DIST - z) / DIST;
+    o.position.set((r.left + r.width / 2 - S.W / 2) * k, -(r.top + r.height / 2 - S.H / 2) * k, z);
+    if (scale) o.scale.set(r.width * k, r.height * k, 1);
+  }
+  function placeDepth(o, r, z) {
+    const k = (DIST - z) / DIST;
+    o.position.set((r.left + r.width / 2 - S.W / 2) * k, -(r.top + r.height / 2 - S.H / 2) * k, z);
+    o.scale.set(r.width, r.height, 1);
+  }
+
+  const bgU = { ...U, uRes: { value: new THREE.Vector2(S.W, S.H) }, uMouse: { value: new THREE.Vector2(S.W * .6, S.H * .5) }, uVel: { value: 0 }, uScroll: { value: 0 }, uState: { value: new THREE.Vector4(1, .1, 0, 0) }, uBreath: { value: 0 } };
+  const bg = new THREE.Mesh(new THREE.PlaneGeometry(2, 2), new THREE.ShaderMaterial({
+    uniforms: bgU, depthTest: false, depthWrite: false,
+    vertexShader: `varying vec2 vUv;void main(){vUv=uv;gl_Position=vec4(position.xy,0.,1.);}`,
+    fragmentShader: `precision highp float;varying vec2 vUv;uniform vec2 uRes,uMouse;uniform float uT,uVel,uScroll,uBreath;uniform vec4 uState;uniform vec3 uTint,uCoral;${CH}
+    void main(){
+      vec2 px=vUv*uRes; vec2 p=(px-.5*uRes)/uRes.y; vec2 m=(uMouse-.5*uRes)/uRes.y;
+      float sp=uState.w;
+      vec2 q=p; q.y*=1.+abs(uVel)*.5;
+      q*=mix(1.,.55+.45*length(p),sp);
+      q*=1.+uBreath*.035*sin(uT*.62);
+      float dm=length(p-m);
+      float f=fbm(q*1.25*uState.x+vec2(uT*.012,uScroll*.00018+uT*.008));
+      f+=.16*exp(-dm*dm*7.)+uState.z*.15*sin(atan(p.y,p.x)*3.+uT*.1)*length(p);
+      float v=f*15.;
+      float l=abs(fract(v)-.5)/max(fwidth(v),1e-4);
+      float line=1.-smoothstep(0.,1.15,l);
+      float major=step(.5,fract(floor(v)*.2+.1));
+      vec3 col=vec3(.059,.071,.106);
+      col+=vec3(.035,.07,.075)*smoothstep(1.2,0.,length(p-vec2(.45,.25)));
+      col+=vec3(.06,.025,.03)*smoothstep(1.1,0.,length(p-vec2(-.6,-.45)));
+      vec3 lc=mix(uTint,uCoral,.35+.25*sin(f*6.+uT*.2));
+      col+=line*lc*uState.y*(.55+.5*major)*(.65+1.1*exp(-dm*dm*5.));
+      col+=(h21(px+fract(uT)*17.)-.5)*.018;
+      gl_FragColor=vec4(col,1.);
+    }`
+  }));
+  bg.frustumCulled = false; bg.renderOrder = -10; scene.add(bg);
+
+  const DN = S.mob ? 700 : 1600;
+  const dg = new THREE.BufferGeometry();
+  const seeds = new Float32Array(DN * 3);
+  for (let i = 0; i < DN * 3; i++) seeds[i] = Math.random();
+  dg.setAttribute('position', new THREE.BufferAttribute(new Float32Array(DN * 3), 3));
+  dg.setAttribute('aSeed', new THREE.BufferAttribute(seeds, 3));
+  const dU = { ...U, uRes: bgU.uRes, uMouse: { value: new THREE.Vector2() }, uScroll: bgU.uScroll, uSpace: { value: 0 }, uPR: { value: 1 }, uA: { value: 1 } };
+  const dust = new THREE.Points(dg, new THREE.ShaderMaterial({
+    uniforms: dU, transparent: true, depthWrite: false, depthTest: false, blending: THREE.AdditiveBlending,
+    vertexShader: `attribute vec3 aSeed;uniform vec2 uRes,uMouse;uniform float uScroll,uT,uSpace,uPR;varying float vA;
+    void main(){
+      float z=mix(-700.,260.,aSeed.z); float k=(1000.-z)/1000.;
+      float span=uRes.y*k*1.25;
+      float y=mod(aSeed.y*span+uScroll*(.1+.35*aSeed.z)*k+uT*(4.+aSeed.x*6.),span)-span*.5;
+      float x=(aSeed.x-.5)*uRes.x*k*1.15+sin(uT*.2+aSeed.y*30.)*12.;
+      vec2 p=vec2(x,y);
+      float ph=fract(aSeed.x*7.31+aSeed.y*3.1+uT*.05);
+      p=mix(p,normalize(p+.001)*length(uRes)*k*.62*ph*ph,uSpace);
+      vec2 dm=uMouse*k-p; float r=length(dm);
+      p+=dm/max(r,1.)*min(r,70.)*exp(-r/240.)*.6;
+      vec4 mv=viewMatrix*vec4(p,z,1.);
+      gl_Position=projectionMatrix*mv;
+      gl_PointSize=(1.+aSeed.z*2.)*uPR*(1000./-mv.z);
+      vA=(.18+.42*aSeed.z)*mix(1.,ph*1.4,uSpace);
+    }`,
+    fragmentShader: `uniform vec3 uTint;uniform float uA;varying float vA;void main(){float d=length(gl_PointCoord-.5);if(d>.5)discard;gl_FragColor=vec4(mix(vec3(.93,.9,.85),uTint,.35)*smoothstep(.5,0.,d)*vA*uA,1.);}`
+  }));
+  dust.frustumCulled = false; dust.renderOrder = -5; scene.add(dust);
+
+  const coreU = { ...U, uA: { value: 0 }, uBeat: { value: 0 } };
+  const core = new THREE.Mesh(plane, new THREE.ShaderMaterial({
+    uniforms: coreU, transparent: true, depthWrite: false, depthTest: false, blending: THREE.AdditiveBlending,
+    vertexShader: VS,
+    fragmentShader: `varying vec2 vUv;uniform float uA,uBeat,uT;uniform vec3 uCoral,uTint;
+    void main(){vec2 p=vUv-.5;float r=length(p)*2.;
+      float c=exp(-r*r*70.)*(1.1+uBeat*.8);
+      float h=exp(-r*5.5)*(.32+.45*uBeat)*(1.-smoothstep(.75,1.,r));
+      float ry=pow(max(0.,cos(atan(p.y,p.x)*5.+uT*.25)),18.)*exp(-r*4.)*.14*(1.-smoothstep(.6,1.,r));
+      vec3 col=mix(uCoral,vec3(1.,.9,.78),clamp(c,0.,1.))*(c+h)+mix(uCoral,uTint,.5)*ry;
+      gl_FragColor=vec4(col*uA,1.);}`
+  }));
+  core.renderOrder = 10; scene.add(core);
+  const CORE = { x: S.W * .7, y: S.H * .5, s: 0, a: 0, bpm: 64, boost: 0, ph: 0 };
+
+  const heroEl = $('#hero'), heroA = $('#a-hero');
+  const heroU = { ...U, uForm: { value: 0 }, uDisp: { value: 0 }, uPR: { value: 1 }, uSize: { value: 3 }, uBeat: coreU.uBeat, uMouse: { value: new THREE.Vector2(9e4, 9e4) }, uRepel: { value: 0 }, uA: { value: 1 } };
+  const hero = new THREE.Group(); scene.add(hero);
+  let heroPts = null, formT = 1, formV = 0;
+  const heroImg = new Image();
+  LD.add('heroimg');
+  heroImg.onload = () => { try { buildHero(); } catch (e) {} LD.done('heroimg'); };
+  heroImg.onerror = () => LD.done('heroimg');
+  heroImg.src = 'assets/web/s04.webp';
+  const HN = S.mob ? 150 : 210;
+  function buildHero() {
+    const N = HN;
+    const cv = document.createElement('canvas'); cv.width = cv.height = N;
+    const cx = cv.getContext('2d', { willReadFrequently: true }); cx.drawImage(heroImg, 0, 0, N, N);
+    const px = cx.getImageData(0, 0, N, N).data;
+    const T = [], C = [], St = [], R = [], Co = [];
+    const rowBg = [];
+    for (let j = 0; j < N; j++) {
+      let s = [0, 0, 0], n = 0;
+      for (let i = 0; i < N; i++) { const u = i / N; if (u > .06 && u < .14 || u > .86 && u < .94) { const o = (j * N + i) * 4; s[0] += px[o]; s[1] += px[o + 1]; s[2] += px[o + 2]; n++; } }
+      rowBg.push(s.map(x => x / n / 255));
+    }
+    for (let j = 0; j < N; j++) for (let i = 0; i < N; i++) {
+      const u = (i + .5) / N, v = (j + .5) / N;
+      const ex = (u - .5) / .42, ey = (v - .5) / .43;
+      const e2 = ex * ex + ey * ey;
+      if (e2 > 1 || v > .83 || v < .07) continue;
+      const o = (j * N + i) * 4, r = px[o] / 255, g = px[o + 1] / 255, b = px[o + 2] / 255;
+      const lum = .3 * r + .59 * g + .11 * b;
+      const B = rowBg[j];
+      const bgd = Math.hypot(r - B[0], g - B[1], b - B[2]);
+      const inner = (u - .5) * (u - .5) / (.2 * .2) + (v - .55) * (v - .55) / (.3 * .3) < 1;
+      if (bgd < (inner ? .05 : .11)) continue;
+      if (Math.random() > clamp((1 - e2) * 4)) continue;
+      const red = clamp((r - b) * 2.2) * clamp(lum * 2.2);
+      T.push((u - .5) * 1000 + (Math.random() - .5) * 2, (.5 - v) * 1000 + (Math.random() - .5) * 2, (lum - .4) * 110 + red * 45 + (Math.random() - .5) * 10);
+      C.push(Math.min(1, r * 1.12), Math.min(1, g * 1.1), Math.min(1, b * 1.1));
+      const th = Math.random() * 6.283, ph = Math.acos(Math.random() * 2 - 1), rr = 900 + Math.random() * 900;
+      St.push(Math.sin(ph) * Math.cos(th) * rr * 1.4, Math.sin(ph) * Math.sin(th) * rr, Math.cos(ph) * rr * .6 - 300);
+      R.push(Math.random()); Co.push(red);
+    }
+    const g = new THREE.BufferGeometry();
+    g.setAttribute('position', new THREE.Float32BufferAttribute(T, 3));
+    g.setAttribute('aStart', new THREE.Float32BufferAttribute(St, 3));
+    g.setAttribute('aCol', new THREE.Float32BufferAttribute(C, 3));
+    g.setAttribute('aR', new THREE.Float32BufferAttribute(R, 1));
+    g.setAttribute('aCore', new THREE.Float32BufferAttribute(Co, 1));
+    heroPts = new THREE.Points(g, new THREE.ShaderMaterial({
+      uniforms: heroU, transparent: true, depthWrite: false,
+      vertexShader: `attribute vec3 aStart,aCol;attribute float aR,aCore;uniform float uForm,uDisp,uT,uPR,uSize,uBeat,uRepel;uniform vec2 uMouse;varying vec3 vCol;varying float vA;
+      void main(){
+        float f=clamp(uForm*1.6-aR*.6,0.,1.);f=f*f*(3.-2.*f);
+        vec3 p=mix(aStart,position,f);
+        p+=vec3(sin(uT*.7+aR*40.),cos(uT*.6+aR*23.),sin(uT*.5+aR*11.))*(2.+10.*(1.-f));
+        p.xy*=1.+uBeat*.018*aCore;
+        vec3 dir=normalize(aStart-position+.001);
+        float dd=clamp(uDisp*1.5-aR*.5,0.,1.);dd*=dd;
+        p+=(dir*700.+vec3(0.,380.,120.))*dd;
+        vec4 wp=modelMatrix*vec4(p,1.);
+        vec2 dm=wp.xy-uMouse;float r=length(dm);
+        wp.xy+=dm/max(r,1.)*uRepel*exp(-r*r/(2.*95.*95.));
+        vec4 mv=viewMatrix*wp;
+        gl_Position=projectionMatrix*mv;
+        gl_PointSize=uSize*(1.+aCore*.35)*uPR*(1000./-mv.z);
+        vCol=aCol*(1.+aCore*.55*uBeat);vA=(1.-dd)*(.25+.75*f);
+      }`,
+      fragmentShader: `varying vec3 vCol;varying float vA;uniform float uA;void main(){float d=length(gl_PointCoord-.5);if(d>.5)discard;gl_FragColor=vec4(vCol,smoothstep(.5,.15,d)*vA*uA);}`
+    }));
+    heroPts.frustumCulled = false; heroPts.renderOrder = 1;
+    hero.add(heroPts);
+  }
+
+  const qEl = $('#qigong'), qA = $('#a-qigong');
+  const qU = { ...U, tA: { value: tex('assets/web/h03.webp') }, tB: { value: tex('assets/web/h07.webp') }, sA: { value: new THREE.Vector2(16, 9) }, sB: { value: new THREE.Vector2(16, 9) }, uSz: { value: new THREE.Vector2(1, 1) }, uL: { value: new THREE.Vector2() }, uR: { value: 130 }, uScan: { value: 0 }, uA: { value: 0 }, uLA: { value: 1 } };
+  const qMesh = new THREE.Mesh(plane, new THREE.ShaderMaterial({
+    uniforms: qU, transparent: true, depthWrite: false, vertexShader: VS,
+    fragmentShader: `varying vec2 vUv;uniform sampler2D tA,tB;uniform vec2 sA,sB,uSz,uL;uniform float uR,uScan,uT,uA,uLA;uniform vec3 uCoral,uTint;${CH}
+    void main(){
+      vec2 p=vUv*uSz;
+      vec3 a=texture2D(tA,cover(vUv,uSz,sA)).rgb;
+      float d=length(p-uL);
+      float inL=(1.-smoothstep(uR-1.5,uR+.5,d))*uLA;
+      vec2 c=uL/uSz; vec2 dir=(p-uL)/max(uR,1.);
+      vec2 z=c+(vUv-c)*.8;
+      float ab=.009*clamp(d/uR,0.,1.);
+      vec3 b=vec3(texture2D(tB,cover(z+dir*ab,uSz,sB)).r,texture2D(tB,cover(z,uSz,sB)).g,texture2D(tB,cover(z-dir*ab,uSz,sB)).b);
+      float ly=uSz.y*(1.-uScan);
+      float rd=smoothstep(ly-2.,ly+2.,p.y);
+      vec3 col=a*(.5+.32*rd);
+      vec2 g=abs(fract(p/26.)-.5);
+      col+=uCoral*(1.-smoothstep(.0,.035,min(g.x,g.y)))*rd*.07;
+      col+=uCoral*(exp(-pow((p.y-ly)/1.3,2.))*1.1+exp(-abs(p.y-ly)/26.)*.16)*step(.002,uScan)*step(uScan,.998);
+      col=mix(col,b*1.06,inL);
+      float ring=exp(-pow((d-uR)/1.3,2.));
+      float ang=atan(p.y-uL.y,p.x-uL.x);
+      float tk=step(.86,fract(ang/6.2832*60.))*step(uR+3.,d)*(1.-smoothstep(uR+9.,uR+11.,d));
+      col+=uCoral*(ring*.95+tk*.75)*uLA;
+      gl_FragColor=vec4(col,rbox(vUv,uSz,22.)*uA);
+    }`
+  }));
+  qMesh.renderOrder = 1; scene.add(qMesh);
+  const lens = { x: 0, y: 0 };
+
+  const aEl = $('#about'), aA = $('#a-about');
+  const aTex = tex('assets/web/h30.webp');
+  const aMat = side => new THREE.ShaderMaterial({
+    uniforms: { ...U, tA: { value: aTex }, sA: { value: aTex.userData.size }, uFull: { value: new THREE.Vector2(1, 1) }, uSide: { value: side }, uA: { value: 0 }, uSeam: { value: 0 } },
+    transparent: true, depthWrite: false, vertexShader: VS,
+    fragmentShader: `varying vec2 vUv;uniform sampler2D tA;uniform vec2 sA,uFull;uniform float uSide,uA,uSeam;uniform vec3 uCoral;${CH}
+    void main(){vec2 fu=vec2(uSide*.5+vUv.x*.5,vUv.y);
+      vec3 c=texture2D(tA,cover(fu,uFull,sA)).rgb;
+      float e=(uSide<.5?1.-vUv.x:vUv.x)*uFull.x*.5;
+      c+=uCoral*exp(-e/5.)*uSeam;
+      c*=1.-uSeam*.25*(1.-exp(-e/80.));
+      gl_FragColor=vec4(c,rbox(fu,uFull,22.)*uA);}`
+  });
+  const aL = new THREE.Mesh(plane, aMat(0)), aR = new THREE.Mesh(plane, aMat(1));
+  aL.renderOrder = aR.renderOrder = 1; scene.add(aL, aR);
+
+  const sEl = $('#stages'), sA = $('#a-lotus');
+  const petalG = new THREE.InstancedBufferGeometry();
+  const pb = new THREE.PlaneGeometry(1, 1, 8, 18);
+  pb.translate(.5, .5, 0);
+  petalG.index = pb.index; petalG.setAttribute('position', pb.getAttribute('position')); petalG.setAttribute('uv', pb.getAttribute('uv'));
+  const rings = [[6, 0], [8, .2], [11, .07]];
+  const iR = [], iP = [], iS = [];
+  rings.forEach(([n, off], ri) => { for (let i = 0; i < n; i++) { iR.push(ri); iP.push((i / n + off) * Math.PI * 2); iS.push(Math.random()); } });
+  petalG.setAttribute('aRing', new THREE.InstancedBufferAttribute(new Float32Array(iR), 1));
+  petalG.setAttribute('aPhi', new THREE.InstancedBufferAttribute(new Float32Array(iP), 1));
+  petalG.setAttribute('aSeed', new THREE.InstancedBufferAttribute(new Float32Array(iS), 1));
+  petalG.instanceCount = iR.length;
+  const lU = { ...U, uOpen: { value: new THREE.Vector3(.1, .2, .3) }, uL: { value: 200 }, uA: { value: 0 }, uHeart: { value: 0 } };
+  const lotusMesh = new THREE.Mesh(petalG, new THREE.ShaderMaterial({
+    uniforms: lU, transparent: true, side: THREE.DoubleSide, depthWrite: true, depthTest: true,
+    vertexShader: `attribute float aRing,aPhi,aSeed;uniform vec3 uOpen;uniform float uL,uT;varying vec2 vUv;varying vec3 vN,vV;varying float vRing;
+    vec3 petal(vec2 uv){
+      float rl=aRing<.5?.56:(aRing<1.5?.8:1.);
+      float L=uL*rl*(.94+aSeed*.1);
+      float v=uv.y,u=uv.x*2.-1.;
+      float w=sin(3.14159*pow(v,.7))*(1.-.2*v)*.34*L*(aRing<.5?1.15:1.);
+      float x=u*w;float y=v*L;
+      float z=-(u*u)*w*.6+sin(v*3.14159)*L*.05;
+      float th=(aRing<.5?uOpen.x:(aRing<1.5?uOpen.y:uOpen.z))+aSeed*.07+sin(uT*.6+aPhi*3.)*.015;
+      float ang=th+th*.45*v*v;
+      float cy=y*cos(ang)-z*sin(ang);float cz=y*sin(ang)+z*cos(ang);
+      cz+=uL*(.04+aRing*.035);
+      return vec3(x*cos(aPhi)+cz*sin(aPhi),cy-aRing*uL*.02,-x*sin(aPhi)+cz*cos(aPhi));
+    }
+    void main(){vUv=position.xy;vRing=aRing;
+      vec2 q=position.xy;
+      vec3 P=petal(q);vec3 Pu=petal(q+vec2(.02,0.));vec3 Pv=petal(q+vec2(0.,.02));
+      vec3 N=normalize(cross(Pu-P,Pv-P));
+      vec4 mv=modelViewMatrix*vec4(P,1.);
+      vN=normalize(normalMatrix*N);vV=-mv.xyz;
+      gl_Position=projectionMatrix*mv;}`,
+    fragmentShader: `varying vec2 vUv;varying vec3 vN,vV;varying float vRing;uniform float uA,uHeart,uT;uniform vec3 uCoral,uTint;
+    void main(){vec3 N=normalize(vN);if(!gl_FrontFacing)N=-N;vec3 V=normalize(vV);
+      float ndv=abs(dot(N,V));
+      vec3 Ld=normalize(vec3(-.35,.75,.6));
+      float dif=.5+.5*max(dot(N,Ld),0.);
+      vec3 ivory=vec3(.94,.9,.84);vec3 blush=vec3(.96,.7,.66);vec3 deep=vec3(.72,.24,.22);
+      vec3 base=mix(ivory,blush,smoothstep(.45,1.,vUv.y)*.75);
+      base=mix(deep,base,smoothstep(.0,.38,vUv.y));
+      float vein=.05*sin((vUv.x-.5)*70.)*smoothstep(.15,.9,vUv.y);
+      float rim=pow(1.-ndv,2.2);
+      vec3 col=base*dif*(.86+vein)+rim*mix(uTint,vec3(1.),.4)*.35;
+      col+=uCoral*(1.-smoothstep(0.,.5,vUv.y))*uHeart*.75;
+      col*=.82+.18*vRing/2.;
+      gl_FragColor=vec4(col,uA);}`
+  }));
+  lotusMesh.frustumCulled = false; lotusMesh.renderOrder = 2;
+  const lotus = new THREE.Group(); lotus.add(lotusMesh); scene.add(lotus);
+  const stImgs = $$('.st-img', sEl).map((el, i) => {
+    const tx = tex('assets/web/s0' + (i + 1) + '.webp');
+    const u = { ...U, tA: { value: tx }, sA: { value: tx.userData.size }, uSz: { value: new THREE.Vector2(1, 1) }, uRev: { value: 0 }, uSeed: { value: i * 3.7 }, uA: { value: 1 } };
+    const m = new THREE.Mesh(plane, new THREE.ShaderMaterial({
+      uniforms: u, transparent: true, depthWrite: false, vertexShader: VS,
+      fragmentShader: `varying vec2 vUv;uniform sampler2D tA;uniform vec2 sA,uSz;uniform float uRev,uSeed,uA;uniform vec3 uCoral;${CH}
+      void main(){float n=fbm(vUv*3.2+uSeed)*.85+.15*(1.-length(vUv-.5)*1.4);
+        float th=uRev*1.3-.15;
+        float a=1.-smoothstep(th-.035,th,n);
+        float e=exp(-pow((n-th)/.03,2.))*step(.01,uRev)*step(uRev,.99);
+        vec3 c=texture2D(tA,cover(vUv,uSz,sA)).rgb+uCoral*e*1.4;
+        gl_FragColor=vec4(c,max(a,e*.9)*rbox(vUv,uSz,18.)*uA);}`
+    }));
+    m.renderOrder = 3; scene.add(m);
+    return { el, m, u, rev: 0 };
+  });
+
+  const tEl = $('#testimonials'), tA = $('#a-test');
+  const tTex = tex('assets/web/h27.webp');
+  const tU = { ...U, tA: { value: tTex }, sA: { value: tTex.userData.size }, uSz: { value: new THREE.Vector2(1, 1) }, uO: { value: new THREE.Vector2() }, uA: { value: 0 } };
+  const tMesh = new THREE.Mesh(plane, new THREE.ShaderMaterial({
+    uniforms: tU, transparent: true, depthWrite: false, vertexShader: VS,
+    fragmentShader: `varying vec2 vUv;uniform sampler2D tA;uniform vec2 sA,uSz,uO;uniform float uT,uA;uniform vec3 uCoral;${CH}
+    void main(){vec2 p=vUv*uSz;vec2 dv=p-uO;float d=length(dv);
+      float br=.5+.5*sin(uT*.62);
+      float w=sin(d*.045-uT*1.7);
+      float env=exp(-d/340.)*(.3+.7*br);
+      vec2 uv=vUv+(dv/max(d,1.))*w*env*7./uSz;
+      vec3 c=texture2D(tA,cover(uv,uSz,sA)).rgb;
+      c+=uCoral*max(w,0.)*env*.16;
+      c*=.9+.12*br;
+      gl_FragColor=vec4(c,rbox(vUv,uSz,22.)*uA);}`
+  }));
+  tMesh.renderOrder = 1; scene.add(tMesh);
+  const wave = { x: 0, y: 0 };
+
+  const pEl = $('#promo'), pA = $('#a-promo');
+  let pPlanes = [];
+  function promoData() {
+    pPlanes.forEach(o => { scene.remove(o.m); o.m.material.dispose(); });
+    pPlanes = promoList().map(p => {
+      const tx = tex(light(p.image));
+      const u = { ...U, tA: { value: tx }, sA: { value: tx.userData.size }, uSz: { value: new THREE.Vector2(1, 1) }, uA: { value: 0 } };
+      const m = new THREE.Mesh(plane, new THREE.ShaderMaterial({
+        uniforms: u, transparent: true, depthWrite: false, vertexShader: VS,
+        fragmentShader: `varying vec2 vUv;uniform sampler2D tA;uniform vec2 sA,uSz;uniform float uA;${CH}void main(){vec3 c=texture2D(tA,cover(vUv,uSz,sA)).rgb;gl_FragColor=vec4(c,rbox(vUv,uSz,22.)*uA);}`
+      }));
+      m.renderOrder = 1; scene.add(m);
+      return { m, u };
+    });
+  }
+
+  const cA = $('#a-core'), fRing = $('.foot .ring');
+  const faqEl = $('#faq'), benEl = $('#benefits'), actEl = $('#activities'), conEl = $('#contact'), footEl = $('.foot');
+  const bgStates = [
+    [heroEl, [1, .11, 0, 0]], [qEl, [1.35, .085, 0, 0]], [aEl, [.9, .09, .4, 0]], [actEl, [1.6, .075, 0, 0]],
+    [sEl, [1, .1, .8, 0]], [benEl, [1.15, .08, 1.2, 0]], [faqEl, [.8, .07, 0, 0]], [tEl, [.7, .09, 0, 0]],
+    [pEl, [.65, .12, 0, 1]], [conEl, [.6, .065, 0, 0]], [footEl, [.5, .05, .6, 0]]
+  ];
+  const v4 = new THREE.Vector4();
+
+  function resize() {
+    S.W = innerWidth; S.H = innerHeight; S.mob = S.W < 860;
+    const pr = Math.min(devicePixelRatio || 1, S.mob ? 1.5 : 1.75);
+    renderer.setPixelRatio(pr); renderer.setSize(S.W, S.H, false);
+    cam.aspect = S.W / S.H; cam.fov = 2 * Math.atan(S.H / 2 / DIST) * 180 / Math.PI; cam.updateProjectionMatrix();
+    bgU.uRes.value.set(S.W, S.H);
+    dU.uPR.value = pr; heroU.uPR.value = pr;
+  }
+  resize();
+
+  let introT = -1;
+  const beatFn = ph => Math.exp(-Math.pow(ph * 13, 2)) + .6 * Math.exp(-Math.pow((ph - .2) * 13, 2)) + Math.exp(-Math.pow((ph - 1) * 13, 2));
+  const ctrV = new THREE.Vector3();
+  function frame(dt) {
+    U.uT.value = S.t;
+    tint.lerp(tintT, .04);
+    const [mx, my] = world(M.px, M.py);
+    CORE.bpm = lerp(CORE.bpm, 62 + CORE.boost * 46, .05); CORE.boost = Math.max(0, CORE.boost - dt * .5);
+    CORE.ph = (CORE.ph + dt * CORE.bpm / 60) % 1;
+    const beat = beatFn(CORE.ph);
+    coreU.uBeat.value = beat;
+    bgU.uMouse.value.set(M.on ? M.px : S.W * .62, S.H - (M.on ? M.py : S.H * .45));
+    bgU.uVel.value = S.velS; bgU.uScroll.value = S.y;
+    dU.uMouse.value.set(M.on ? mx : 9e4, M.on ? my : 9e4);
+    let wsum = 0; const st = [0, 0, 0, 0];
+    bgStates.forEach(([el, v]) => { const w = visOf(el); if (w > 0) { wsum += w; for (let i = 0; i < 4; i++) st[i] += v[i] * w; } });
+    if (wsum > 0) { for (let i = 0; i < 4; i++) st[i] /= wsum; bgU.uState.value.lerp(v4.set(st[0], st[1], st[2], st[3]), .08); }
+    dU.uSpace.value = bgU.uState.value.w;
+    bgU.uBreath.value = lerp(bgU.uBreath.value, visOf(tEl), .05);
+
+    const targets = [];
+    const push = (w, x, y, s, a) => { if (w > 0) targets.push({ w, x, y, s, a }); };
+
+    if (introT >= 0) introT += dt;
+    formV = introT < 0 ? 0 : sstep(0, 2.6, introT);
+    formT = lerp(formT, 1, .025);
+    const hv = visOf(heroEl);
+    hero.visible = !!heroPts && hv > 0;
+    if (hero.visible) {
+      const hr = heroA.getBoundingClientRect();
+      const hp = pinP(heroEl);
+      const sz = Math.min(hr.width, hr.height);
+      placeAt(hero, hr, 0, false);
+      hero.scale.setScalar(sz / 1000);
+      hero.rotation.y = lerp(hero.rotation.y, M.sx * .42 + Math.sin(S.t * .25) * .06, .08);
+      hero.rotation.x = lerp(hero.rotation.x, M.sy * .22, .08);
+      heroU.uForm.value = Math.min(formV, formT);
+      heroU.uDisp.value = sstep(.12, .95, hp);
+      heroU.uSize.value = sz / HN * 1.5;
+      heroU.uMouse.value.set(M.on ? mx : 9e4, M.on ? my : 9e4);
+      heroU.uRepel.value = lerp(heroU.uRepel.value, M.on && FINE ? 26 : 0, .1);
+      push(hv, hr.left + hr.width * .5 + M.sx * 20, hr.top + hr.height * .46 - hp * 120, sz * .3, (.3 + .25 * formV) * (1 - sstep(.35, .9, hp)));
+    }
+
+    const qv = visOf(qEl);
+    qMesh.visible = qv > 0;
+    if (qMesh.visible) {
+      const qr = qA.getBoundingClientRect();
+      const p = pinP(qEl);
+      placeAt(qMesh, qr, 0);
+      qU.uSz.value.set(qr.width, qr.height);
+      qU.sA.value.copy(qU.tA.value.userData.size); qU.sB.value.copy(qU.tB.value.userData.size);
+      qU.uA.value = sstep(.15, .7, qv);
+      qU.uScan.value = sstep(.02, .96, p);
+      qU.uR.value = Math.min(qr.width, qr.height) * (S.mob ? .26 : .22);
+      const over = M.on && FINE && M.px > qr.left && M.px < qr.right && M.py > qr.top && M.py < qr.bottom;
+      const ly = qr.height * qU.uScan.value;
+      const ix = qr.width * (.5 + .3 * Math.sin(S.t * .35)), iy = clamp(ly, qr.height * .25, qr.height * .75);
+      lens.x = lerp(lens.x, over ? M.px - qr.left : ix, .12);
+      lens.y = lerp(lens.y, over ? M.py - qr.top : iy, .12);
+      qU.uL.value.set(lens.x, qr.height - lens.y);
+      push(qv, qr.left + lens.x, qr.top + lens.y, qU.uR.value * .7, .35);
+    }
+
+    const av = visOf(aEl);
+    aL.visible = aR.visible = av > 0;
+    if (aL.visible) {
+      const ar = aA.getBoundingClientRect();
+      const p = pinP(aEl);
+      const inL = sstep(0, .26, p), inR = sstep(.36, .6, p), join = sstep(.66, .86, p);
+      const gap = (S.mob ? 26 : 70) * (1 - join);
+      const hw = ar.width / 2;
+      const zL = (1 - join) * M.sx * 50, zR = -(1 - join) * M.sx * 50;
+      const rL = { left: ar.left - gap / 2 - (1 - inL) * (ar.left + hw + 40), top: ar.top, width: hw, height: ar.height };
+      const rR = { left: ar.left + hw + gap / 2 + (1 - inR) * (S.W - ar.left + 40), top: ar.top, width: hw, height: ar.height };
+      placeAt(aL, rL, zL); placeAt(aR, rR, zR);
+      aL.rotation.y = (1 - join) * .12 * (1 - inR * .5); aR.rotation.y = -(1 - join) * .12;
+      [aL, aR].forEach(m => { m.material.uniforms.uFull.value.set(ar.width, ar.height); m.material.uniforms.uSeam.value = (1 - join) * .9 * inL; });
+      aL.material.uniforms.uA.value = sstep(.2, .7, av) * sstep(0, .6, inL);
+      aR.material.uniforms.uA.value = sstep(.2, .7, av) * sstep(0, .6, inR);
+      const sx = lerp(rL.left + hw + 10, ar.left + hw, inR);
+      push(av, sx, ar.top + ar.height * .5, ar.height * (.45 + join * .4), (.35 + .65 * inL) * (1 - join * .55));
+    }
+
+    const lv = visOf(sEl);
+    lotus.visible = lv > 0;
+    if (lotus.visible) {
+      const lr = sA.getBoundingClientRect();
+      const p = pinP(sEl);
+      const s = p * 3;
+      const K = [[.06, .16, .28], [.36, .72, 1.02], [.72, 1.1, 1.38], [1.0, 1.32, 1.58]];
+      const i0 = Math.min(2, Math.floor(s)), f = sstep(.1, .9, s - i0);
+      lU.uOpen.value.set(lerp(K[i0][0], K[i0 + 1][0], f), lerp(K[i0][1], K[i0 + 1][1], f), lerp(K[i0][2], K[i0 + 1][2], f));
+      const L = Math.min(lr.width, lr.height) * .42;
+      lU.uL.value = L;
+      lU.uA.value = sstep(.25, .8, lv);
+      lU.uHeart.value = sstep(1.6, 3, s);
+      placeAt(lotus, { left: lr.left, top: lr.top + L * .28, width: lr.width, height: lr.height }, 0, false);
+      lotus.rotation.x = lerp(lotus.rotation.x, .62 + M.sy * .14, .08);
+      lotus.rotation.y = lerp(lotus.rotation.y, S.t * .06 + M.sx * .5 + p * 1.2, .08);
+      lotus.updateMatrixWorld();
+      ctrV.set(0, L * .12, 0).applyMatrix4(lotus.matrixWorld).project(cam);
+      push(lv, (ctrV.x * .5 + .5) * S.W, (-ctrV.y * .5 + .5) * S.H, L * (.55 + lU.uHeart.value * .9), .5 + .5 * lU.uHeart.value);
+      const active = Math.min(2, Math.floor(s));
+      stImgs.forEach((o, i) => {
+        o.rev = lerp(o.rev, active === i ? 1 : 0, active === i ? .035 : .12);
+        o.m.visible = o.rev > .005;
+        if (o.m.visible) { const r = o.el.getBoundingClientRect(); placeAt(o.m, r, 0); o.u.uSz.value.set(r.width, r.height); o.u.sA.value.copy(o.u.tA.value.userData.size); o.u.uRev.value = o.rev; o.u.uA.value = lU.uA.value; }
+      });
+    } else stImgs.forEach(o => { o.m.visible = false; o.rev = 0; });
+
+    const bv = visOf(benEl);
+    if (bv > 0) { const r = mandala.getBoundingClientRect(); push(bv, r.left + r.width / 2, r.top + r.height / 2, r.width * .42, .75); }
+
+    const av2 = visOf(actEl);
+    if (av2 > 0 && act.st.pt) push(av2, act.st.pt[0], act.st.pt[1], S.mob ? 110 : 150, 1);
+    if (act.st.hover() >= 0) CORE.boost = Math.min(1, CORE.boost + dt * 3);
+
+    const fv = visOf(faqEl);
+    if (fv > 0) {
+      const isOpen = !!$('.faq-item.open', faqEl);
+      const anchor = isOpen ? $('.faq-item.open .num', faqEl) : $('h2', faqEl);
+      const r = anchor.getBoundingClientRect();
+      push(fv, r.left + (isOpen ? 8 : -26), r.top + r.height / 2, isOpen ? 110 : 70, isOpen ? .9 : .4);
+    }
+
+    const tv = visOf(tEl);
+    tMesh.visible = tv > 0;
+    if (tMesh.visible) {
+      const tr = tA.getBoundingClientRect();
+      placeAt(tMesh, tr, 0);
+      tU.uSz.value.set(tr.width, tr.height);
+      tU.uA.value = sstep(.15, .7, tv);
+      const over = M.on && FINE && M.px > tr.left && M.px < tr.right && M.py > tr.top && M.py < tr.bottom;
+      wave.x = lerp(wave.x, over ? M.px - tr.left : tr.width * .5, .06);
+      wave.y = lerp(wave.y, over ? M.py - tr.top : tr.height * .45, .06);
+      tU.uO.value.set(wave.x, tr.height - wave.y);
+      push(tv, tr.left + wave.x, tr.top + wave.y, tr.height * .42, .55 + .25 * Math.sin(S.t * .62));
+    }
+
+    const pv = pEl.hidden ? 0 : visOf(pEl);
+    if (pv > 0 && pPlanes.length) {
+      const r = pA.getBoundingClientRect();
+      const n = pPlanes.length, f = pinP(pEl) * n;
+      pPlanes.forEach((o, i) => {
+        const rel = f - i;
+        let z = 0, a = 1;
+        if (rel < 0 && i > 0) { const u = sstep(-.45, 0, rel); z = -1400 * (1 - u); a = u; }
+        else if (rel > 1 && i < n - 1) { const u = sstep(1, 1.35, rel); z = -1600 * u; a = 1 - u; }
+        o.m.visible = a > .003;
+        if (o.m.visible) {
+          placeDepth(o.m, r, z);
+          o.m.rotation.y = M.sx * .08; o.m.rotation.x = -M.sy * .05;
+          o.u.uSz.value.set(r.width, r.height); o.u.sA.value.copy(o.u.tA.value.userData.size);
+          o.u.uA.value = a * sstep(.15, .7, pv);
+        }
+      });
+      push(pv, r.left + r.width / 2, r.top + r.height / 2, Math.min(r.width, r.height) * .2, .25);
+    } else pPlanes.forEach(o => { o.m.visible = false; });
+
+    const cv = visOf(conEl);
+    if (cv > 0) { const r = cA.getBoundingClientRect(); push(cv, r.left + r.width * (S.mob ? .5 : .3), r.top + r.height / 2, S.mob ? 90 : 230, S.mob ? .75 : .9); }
+    const ftv = visOf(footEl);
+    if (ftv > 0) { const r = fRing.getBoundingClientRect(); push(Math.min(1, ftv * 2), r.left + r.width / 2, r.top + r.height / 2, 120, .8); }
+
+    let Wt = 0, x = 0, y = 0, s = 0, a = 0;
+    targets.forEach(o => { const q = o.w * o.w * o.w; Wt += q; x += o.x * q; y += o.y * q; s += o.s * q; a = Math.max(a, o.a * Math.min(1, o.w * 1.5)); });
+    if (Wt > 0) {
+      x /= Wt; y /= Wt; s /= Wt;
+      if (Math.hypot(x - CORE.x, y - CORE.y) > S.H * .7) { CORE.a = lerp(CORE.a, 0, .3); if (CORE.a < .05) { CORE.x = x; CORE.y = y; CORE.s = s; } }
+      else { CORE.x = lerp(CORE.x, x, .14); CORE.y = lerp(CORE.y, y, .14); CORE.a = lerp(CORE.a, a, .08); }
+      CORE.s = lerp(CORE.s, s, .08);
+    } else CORE.a = lerp(CORE.a, 0, .08);
+    const [cx, cy] = world(CORE.x, CORE.y);
+    core.position.set(cx, cy, 0);
+    const cs = CORE.s * 2.2 * (1 + beat * .05);
+    core.scale.set(cs, cs, 1);
+    coreU.uA.value = CORE.a * (S.ready ? 1 : 0) * Math.min(1, formV * 1.5 + (introT < 0 ? 0 : .2));
+    renderer.render(scene, cam);
+  }
+  return {
+    frame, resize,
+    intro() { introT = 0; },
+    profile(hex, user) { tintT.set(hex); if (user) formT = .5; },
+    pulse() { CORE.boost = 1; },
+    promoData
+  };
+}
+
+applyLang();
+setProfile(profile, false);
+if (AUDIT) window.__audit = { get ready() { return S.ready; }, go(y) { if (lenis) lenis.scrollTo(y, { immediate: true, force: true }); else scrollTo(0, y); } };
+if (!noGL) initGL().then(() => { if (G && DATA) G.promoData(); layout(); });
+layout();
+requestAnimationFrame(frame);
+
+</script>
+</body>
+</html>

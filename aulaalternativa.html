@@ -1,0 +1,1015 @@
+<!DOCTYPE html>
+<html lang="es" class="no-js">
+<head><meta name="robots" content="noindex,nofollow">
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover">
+<title>Aula Virtual — Aureon</title>
+<meta name="description" content="Aula Virtual — Aureon. Lecciones y sesiones organizadas por módulos.">
+<meta name="theme-color" content="#0F121B">
+<meta property="og:type" content="website">
+<meta property="og:title" content="Aula Virtual — Aureon">
+<meta property="og:description" content="Aula Virtual — Aureon. Lecciones y sesiones organizadas por módulos.">
+<meta property="og:image" content="assets/web/h11.webp">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='16' fill='%230F121B'/%3E%3Ccircle cx='32' cy='32' r='19' fill='none' stroke='%23E2735B' stroke-width='2.4'/%3E%3Ccircle cx='32' cy='32' r='7' fill='%23E2735B'/%3E%3C/svg%3E">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght,SOFT,WONK@9..144,100..900,0..100,0..1&family=Newsreader:opsz,wght@6..72,300..600&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet">
+<script type="importmap">{"imports":{"three":"https://cdn.jsdelivr.net/npm/three@0.170.0/build/three.module.js","lenis":"https://cdn.jsdelivr.net/npm/lenis@1.1.20/dist/lenis.mjs"}}</script>
+<script>document.documentElement.classList.remove('no-js');</script>
+<style>
+:root{--bg:#0F121B;--bg2:#141a24;--ink:#EDE6DA;--ink2:rgba(237,230,218,.76);--ink3:rgba(237,230,218,.52);--line:rgba(237,230,218,.14);--coral:#E2735B;--acc:#6c917d;--r:22px;--fd:'Fraunces',Georgia,serif;--fb:'Newsreader',Georgia,serif;--fm:'JetBrains Mono',ui-monospace,monospace;--dw:430;--ds:100;--dk:0;--hh:78px;--px:5.5vw}
+body[data-profile="aureon"]{--acc:#D4A574;--dw:560;--ds:0;--dk:0}
+body[data-profile="hui"]{--acc:#7d9f8b;--dw:430;--ds:100;--dk:0}
+body[data-profile="indira-y-hui"]{--acc:#a68bc9;--dw:330;--ds:40;--dk:1}
+*,*::before,*::after{box-sizing:border-box;margin:0;padding:0}
+html{background:var(--bg);color:var(--ink);-webkit-text-size-adjust:100%}
+html.lenis,html.lenis body{height:auto}
+.lenis.lenis-smooth{scroll-behavior:auto!important}
+body{font-family:var(--fb);font-size:19px;line-height:1.55;font-optical-sizing:auto;overflow-x:hidden;transition:color .6s}
+::selection{background:var(--coral);color:var(--bg)}
+a{color:inherit}
+button{font:inherit;color:inherit;background:none;border:0;cursor:pointer}
+img,svg{display:block}
+:focus-visible{outline:2px solid var(--coral);outline-offset:4px;border-radius:6px}
+.mono{font-family:var(--fm);font-size:12px;letter-spacing:.16em;text-transform:uppercase;font-weight:500}
+.kicker{color:var(--coral);margin-bottom:18px}
+.disp,h1,h2,h3{font-family:var(--fd);font-weight:var(--dw);font-variation-settings:"SOFT" var(--ds),"WONK" var(--dk),"opsz" 144;line-height:1.02;letter-spacing:-.01em;transition:font-variation-settings .8s,font-weight .8s}
+h1{font-size:clamp(40px,5.6vw,96px);text-transform:uppercase;letter-spacing:.005em;line-height:.98}
+h2{font-size:clamp(36px,4.4vw,70px);margin-bottom:28px}
+h3{font-size:clamp(24px,2vw,32px);line-height:1.12;margin-bottom:12px}
+.accent{color:var(--acc);transition:color .8s}
+p{color:var(--ink2);max-width:62ch}
+p strong{color:var(--ink);font-weight:600}
+.lt{display:inline-block;white-space:pre;font-variation-settings:"SOFT" var(--ds),"WONK" var(--dk),"opsz" 144;font-weight:var(--w,var(--dw))}
+.wd{display:inline-block;white-space:nowrap}
+.btn{display:inline-flex;align-items:center;gap:10px;font-family:var(--fm);font-size:12.5px;letter-spacing:.12em;text-transform:uppercase;font-weight:500;padding:15px 26px;border-radius:999px;border:1px solid var(--ink3);color:var(--ink);text-decoration:none;transition:background .35s,color .35s,border-color .35s,transform .35s;white-space:nowrap}
+.btn:hover{border-color:var(--acc);background:color-mix(in srgb,var(--acc) 18%,transparent)}
+.btn.filled{background:var(--acc);border-color:var(--acc);color:#0F121B}
+.btn.filled:hover{background:var(--ink);border-color:var(--ink)}
+.btn svg{width:16px;height:16px}
+.ctas{display:flex;flex-wrap:wrap;gap:14px;margin-top:36px}
+#gl{position:fixed;inset:0;width:100%;height:100%;z-index:0;pointer-events:none;display:block}
+.bgflat{position:fixed;inset:0;z-index:0;pointer-events:none;background:radial-gradient(120% 80% at 70% 20%,#1a2a2e 0%,transparent 60%),radial-gradient(90% 70% at 10% 90%,#21161a 0%,transparent 60%),var(--bg)}
+.gl .bgflat{display:none}
+main,footer,.top{position:relative;z-index:2}
+.top{position:fixed;top:0;left:0;right:0;height:var(--hh);display:flex;align-items:center;gap:28px;padding:0 var(--px);z-index:20;background:linear-gradient(to bottom,rgba(15,18,27,.92) 0%,rgba(15,18,27,.6) 60%,rgba(15,18,27,0) 100%)}
+.mark{font-family:var(--fd);font-size:22px;letter-spacing:.22em;text-decoration:none;font-weight:600;font-variation-settings:"SOFT" 0,"opsz" 72;margin-right:auto}
+.nav{display:flex;gap:26px}
+.nav a{font-family:var(--fm);font-size:11.5px;letter-spacing:.14em;text-transform:uppercase;text-decoration:none;color:var(--ink2);padding:8px 0;position:relative;transition:color .3s}
+.nav a::after{content:"";position:absolute;left:0;right:0;bottom:2px;height:1px;background:var(--coral);transform:scaleX(0);transform-origin:left;transition:transform .4s}
+.nav a:hover,.nav a.on{color:var(--ink)}
+.nav a:hover::after,.nav a.on::after{transform:scaleX(1)}
+.tools{display:flex;gap:12px;align-items:center}
+.seg{display:flex;border:1px solid var(--line);border-radius:999px;padding:3px;gap:2px}
+.seg button{font-family:var(--fm);font-size:10.5px;letter-spacing:.12em;padding:8px 12px;border-radius:999px;color:var(--ink2);transition:background .4s,color .4s;white-space:nowrap}
+.seg button:hover{color:var(--ink)}
+.seg button[aria-pressed="true"]{background:var(--acc);color:#0F121B}
+.menu-btn{display:none;font-family:var(--fm);font-size:11.5px;letter-spacing:.16em;text-transform:uppercase;border:1px solid var(--line);border-radius:999px;padding:10px 18px}
+.drawer{position:fixed;inset:0;z-index:30;background:rgba(12,15,22,.97);display:flex;flex-direction:column;justify-content:center;gap:34px;padding:var(--hh) 8vw 8vh;opacity:0;visibility:hidden;transition:opacity .4s,visibility .4s}
+.drawer.open{opacity:1;visibility:visible}
+.drawer nav{display:flex;flex-direction:column;gap:6px}
+.drawer nav a{font-family:var(--fd);font-size:34px;text-decoration:none;padding:6px 0;font-variation-settings:"SOFT" var(--ds),"opsz" 72}
+.drawer .tools{flex-wrap:wrap}
+.drawer .x{position:absolute;top:20px;right:6vw;width:44px;height:44px;border:1px solid var(--line);border-radius:999px;display:grid;place-items:center}
+.drawer .x svg{width:16px;height:16px}
+@media (max-width:1180px){.top .nav,.top .tools{display:none}.menu-btn{display:inline-block}}
+section{position:relative}
+.sec{padding:16vh var(--px)}
+.stage{padding:calc(var(--hh) + 6vh) var(--px) 10vh}
+.anchor{border-radius:var(--r);background:center/cover no-repeat;min-height:40px}
+.no-gl .anchor[data-fallback]{aspect-ratio:16/9;margin:28px 0}
+.no-gl .anchor:not([data-fallback]){display:none}
+.stack>*+*{margin-top:28px}
+.num{color:var(--coral)}
+#hero .stage{min-height:100svh;display:grid;align-items:center;grid-template-columns:1fr;gap:4vh}
+.hero-copy .lead{font-size:clamp(18px,1.5vw,22px);margin-top:26px;max-width:40ch}
+.scroll-hint{position:absolute;left:50%;bottom:4svh;transform:translateX(-50%);color:var(--ink3);display:none}
+.reads .read{display:grid;grid-template-columns:44px 1fr;gap:4px}
+.reads .read .num{padding-top:6px}
+.reads .card{border:1px solid var(--line);border-radius:var(--r);padding:26px 28px;background:rgba(15,18,27,.55)}
+.reads .card p{font-size:17px}
+.reads .card p[data-for]{display:none}
+body[data-profile="aureon"] .card p[data-for="aureon"],body[data-profile="hui"] .card p[data-for="hui"],body[data-profile="indira-y-hui"] .card p[data-for="indira-y-hui"]{display:block}
+.ticks{display:none;gap:8px;margin-top:30px}
+.ticks i{display:block;width:26px;height:2px;border-radius:2px;background:var(--line);transition:background .4s,width .4s}
+.ticks i.on{background:var(--coral);width:44px}
+.a-text p{font-size:clamp(17px,1.3vw,20px)}
+.a3 p{font-family:var(--fd);font-size:clamp(19px,1.55vw,25px);line-height:1.3;color:var(--ink);font-variation-settings:"SOFT" var(--ds),"opsz" 48;font-weight:calc(var(--dw) - 80)}
+.a3 p strong{color:var(--acc);font-weight:inherit}
+.track{display:grid;grid-template-columns:repeat(auto-fill,minmax(260px,1fr));gap:40px;position:relative}
+.act h3{margin-top:22px}
+.act p{font-size:17px}
+.act-ic{width:96px;height:96px;position:relative}
+.act-ic svg{width:100%;height:100%;overflow:visible}
+.act-ic .ring{fill:var(--bg);stroke:var(--coral);stroke-width:1.2}
+.act-ic .g{fill:none;stroke:var(--ink);stroke-width:1.5;stroke-linecap:round;stroke-linejoin:round}
+.act-ic .rip{fill:none;stroke:var(--coral);stroke-width:1;opacity:0}
+.act:hover .rip,.act:focus-within .rip{animation:rip 1.1s ease-out infinite}
+.act:hover .rip+.rip{animation-delay:.35s}
+@keyframes rip{0%{opacity:.8;transform:scale(1)}100%{opacity:0;transform:scale(1.7)}}
+.act-ic svg .rip{transform-origin:48px 48px}
+.pulse{display:none}
+.st{display:grid;grid-template-columns:auto 1fr;gap:6px 26px;align-items:start}
+.st-n{grid-row:span 2;font-family:var(--fd);font-size:clamp(90px,9vw,150px);line-height:.8;color:var(--acc);font-variation-settings:"SOFT" var(--ds),"WONK" var(--dk),"opsz" 144;font-weight:calc(var(--dw) - 100);transition:color .8s}
+.st-img{width:180px;aspect-ratio:1}
+.no-gl .st-img{aspect-ratio:1;margin:0 0 14px}
+.st p{font-size:18px}
+.mandala-wrap{width:min(560px,90vw);margin:0 auto 40px}
+.mandala{width:100%;height:auto;overflow:visible}
+.mandala .pt{fill:transparent;stroke:var(--ink3);stroke-width:1.1;transition:fill .5s,stroke .5s}
+.mandala .pt.on{stroke:var(--ink);fill:color-mix(in srgb,var(--acc) 16%,transparent)}
+.mandala .pt.cur,.mandala .pt.hov{stroke:var(--coral);fill:color-mix(in srgb,var(--coral) 30%,transparent)}
+.mandala .hud{fill:none;stroke:var(--coral);stroke-width:.8;opacity:.6}
+.mandala .hud2{fill:none;stroke:var(--ink3);stroke-width:.6}
+.mandala .ctr{opacity:.55}
+.ben-list{list-style:none;columns:1}
+.ben-list li{display:grid;grid-template-columns:42px 1fr;padding:7px 0;border-bottom:1px solid rgba(237,230,218,.07);color:var(--ink2);transition:color .4s,transform .4s;cursor:default;font-size:18px;line-height:1.35}
+.ben-list li .mono{color:var(--ink3);padding-top:4px;transition:color .4s}
+.ben-list li.on{color:var(--ink)}
+.ben-list li.cur,.ben-list li.hov{color:var(--ink);transform:translateX(8px)}
+.ben-list li.cur .mono,.ben-list li.hov .mono{color:var(--coral)}
+#faq{max-width:1240px;margin:0 auto}
+.faq-item{border-top:1px solid var(--line);position:relative}
+.faq-item:last-child{border-bottom:1px solid var(--line)}
+.faq-q{width:100%;display:grid;grid-template-columns:56px 1fr 44px;align-items:center;text-align:left;padding:30px 0;gap:10px}
+.faq-q .q{font-family:var(--fd);font-size:clamp(24px,2.7vw,42px);line-height:1.12;color:var(--ink);font-variation-settings:"SOFT" var(--ds),"WONK" var(--dk),"opsz" 144;font-weight:var(--dw)}
+.faq-ic{width:44px;height:44px;border:1px solid var(--line);border-radius:999px;display:grid;place-items:center;transition:transform .5s,border-color .4s,background .4s}
+.faq-ic svg{width:14px;height:14px}
+.faq-item.open .faq-ic{transform:rotate(45deg);border-color:var(--coral);background:color-mix(in srgb,var(--coral) 20%,transparent)}
+.faq-a{display:grid;grid-template-rows:0fr;transition:grid-template-rows .6s cubic-bezier(.2,.7,.2,1)}
+.faq-a>div{overflow:hidden}
+.faq-a p{padding:0 0 34px 66px;font-size:19px;max-width:70ch}
+.faq-item.open .faq-a{grid-template-rows:1fr}
+.faq-line{position:absolute;left:0;top:-1px;height:1px;width:100%;background:var(--coral);transform:scaleX(0);transform-origin:left;transition:transform 1s cubic-bezier(.2,.7,.2,1)}
+.faq-item.open .faq-line{transform:scaleX(1)}
+.tq blockquote{font-family:var(--fd);font-size:clamp(21px,1.75vw,28px);line-height:1.38;color:var(--ink);font-variation-settings:"SOFT" var(--ds),"opsz" 36;font-weight:calc(var(--dw) - 60)}
+.tq figcaption{margin-top:24px;display:flex;gap:14px;align-items:baseline}
+.tq figcaption b{font-family:var(--fd);font-size:20px;font-weight:var(--dw)}
+.tq figcaption span{color:var(--coral)}
+.words .w{transition:opacity .25s,color .25s}
+.p-slide h2{font-size:clamp(34px,3.8vw,62px)}
+.p-slide .ptxt{color:var(--ink2);font-size:19px;max-width:52ch}
+.p-slide .ptxt em{font-style:normal;color:var(--ink)}
+.p-slide .qi-principles{display:block;font-family:var(--fd);font-size:clamp(24px,2.3vw,38px);line-height:1.35;color:var(--ink);font-variation-settings:"SOFT" var(--ds),"opsz" 72}
+.p-slide .qi-principles .ln{display:block;letter-spacing:var(--ls,0em);opacity:var(--o,1);transition:none}
+.p-slide ul{list-style:none;display:grid;gap:10px;margin-top:6px}
+.p-slide li{display:grid;grid-template-columns:22px 1fr;gap:8px;align-items:start}
+.ico-li{width:14px;height:14px;margin-top:7px;color:var(--coral)}
+.p-meta{display:flex;flex-wrap:wrap;gap:10px;margin:4px 0 22px}
+.p-meta span{font-family:var(--fm);font-size:12px;letter-spacing:.1em;padding:8px 14px;border:1px solid var(--line);border-radius:999px;color:var(--ink)}
+.p-actions{display:flex;flex-wrap:wrap;gap:12px;margin-top:34px}
+.contact{display:grid;gap:5vw}
+.c-form{border:1px solid var(--line);border-radius:var(--r);padding:clamp(24px,3vw,44px);background:rgba(15,18,27,.78)}
+.row2{display:grid;grid-template-columns:1fr 1fr;gap:18px}
+.fg{margin-bottom:20px}
+.fg label{display:block;font-family:var(--fm);font-size:11px;letter-spacing:.14em;text-transform:uppercase;color:var(--ink2);margin-bottom:10px}
+.fg input,.fg textarea{width:100%;font:inherit;font-size:18px;color:var(--ink);background:rgba(237,230,218,.035);border:1px solid var(--line);border-radius:14px;padding:14px 16px;transition:border-color .3s,background .3s;resize:vertical}
+.fg input::placeholder,.fg textarea::placeholder{color:rgba(237,230,218,.38)}
+.fg input:focus,.fg textarea:focus{outline:none;border-color:var(--acc);background:rgba(237,230,218,.06)}
+.c-status{margin-top:16px;font-family:var(--fm);font-size:12px;letter-spacing:.08em;min-height:1.4em}
+.c-status.err{color:#ff9a86}.c-status.ok{color:var(--acc)}
+.c-core{height:220px}
+.foot{padding:12vh var(--px) 7vh;text-align:center;display:flex;flex-direction:column;align-items:center;gap:26px;border-top:1px solid rgba(237,230,218,.06)}
+.foot .ring{width:120px;height:120px}
+.foot .ring circle{fill:none;stroke:var(--coral);stroke-width:1}
+.foot .ring .t{stroke:var(--ink3);stroke-width:.8}
+.foot-prof{display:flex;gap:10px;flex-wrap:wrap;justify-content:center}
+.foot-prof a{font-family:var(--fm);font-size:11px;letter-spacing:.14em;text-decoration:none;padding:10px 16px;border-radius:999px;border:1px solid var(--line);color:var(--ink2);transition:color .3s,border-color .3s}
+.foot-prof a:hover,.foot-prof a[aria-current="true"]{color:var(--ink);border-color:var(--acc)}
+.foot-mail{display:inline-flex;gap:10px;align-items:center;text-decoration:none;font-size:18px}
+.foot-mail svg{width:18px;height:18px;color:var(--coral)}
+.social{display:flex;gap:12px}
+.social a{width:48px;height:48px;border-radius:999px;border:1px solid var(--line);display:grid;place-items:center;transition:border-color .3s,background .3s}
+.social a:hover{border-color:var(--acc);background:color-mix(in srgb,var(--acc) 15%,transparent)}
+.social svg{width:19px;height:19px}
+.copy{font-family:var(--fm);font-size:11px;letter-spacing:.1em;color:var(--ink3)}
+.copy a{color:var(--ink3)}
+.modal{position:fixed;inset:0;z-index:40;display:grid;place-items:center;padding:4vh 4vw;background:rgba(8,10,15,.82);opacity:0;visibility:hidden;transition:opacity .45s,visibility .45s}
+.modal.open{opacity:1;visibility:visible}
+.m-box{position:relative;width:min(920px,100%);border-radius:var(--r);overflow:hidden;border:1px solid var(--line);background:var(--bg2);transform:translateY(20px) scale(.98);transition:transform .6s cubic-bezier(.2,.7,.2,1)}
+.modal.open .m-box{transform:none}
+.m-slides{display:grid;min-height:440px}
+.m-slide{grid-area:1/1;position:relative;padding:48px 44px 40px;display:flex;flex-direction:column;justify-content:flex-end;opacity:0;visibility:hidden;transition:opacity .7s,visibility .7s;background:center/cover no-repeat}
+.m-slide::before{content:"";position:absolute;inset:0;background:linear-gradient(to top,rgba(12,15,22,.96) 20%,rgba(12,15,22,.55) 70%,rgba(12,15,22,.35))}
+.m-slide>*{position:relative}
+.m-slide.on{opacity:1;visibility:visible}
+.m-slide h2{font-size:clamp(30px,3.4vw,50px);margin-bottom:14px}
+.m-slide .ptxt{font-size:18px;color:var(--ink2)}
+.m-slide ul{list-style:none;display:grid;gap:8px}
+.m-slide li{display:grid;grid-template-columns:22px 1fr;gap:8px}
+.m-nav{display:flex;justify-content:space-between;align-items:center;gap:16px;padding:18px 24px;border-top:1px solid var(--line);flex-wrap:wrap}
+.dots{display:flex;gap:8px}
+.dots button{width:10px;height:10px;border-radius:999px;background:var(--line);transition:background .3s,width .3s}
+.dots button[aria-current="true"]{background:var(--coral);width:26px}
+.m-x{position:absolute;top:16px;right:16px;z-index:3;width:44px;height:44px;border-radius:999px;border:1px solid var(--line);background:rgba(12,15,22,.6);display:grid;place-items:center}
+.m-x svg{width:15px;height:15px}
+.loader{position:fixed;inset:0;z-index:60;background:var(--bg);display:grid;place-items:center;transition:opacity .9s .1s,visibility .9s .1s}
+.loader.done{opacity:0;visibility:hidden}
+.loader .lm{font-family:var(--fd);font-size:clamp(30px,4vw,52px);letter-spacing:.3em;padding-left:.3em;font-weight:500;font-variation-settings:"SOFT" 0,"opsz" 144}
+.loader .lc{position:absolute;bottom:7vh;left:50%;transform:translateX(-50%);color:var(--coral);font-family:var(--fm);font-size:13px;letter-spacing:.3em}
+.loader .lb{position:absolute;bottom:calc(7vh - 18px);left:50%;width:160px;height:1px;background:var(--line);transform:translateX(-50%);overflow:hidden}
+.loader .lb i{position:absolute;inset:0;background:var(--coral);transform:scaleX(var(--p,0));transform-origin:left}
+.no-js .loader,.no-gl .loader{display:none}
+.vh{position:absolute!important;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0);white-space:nowrap}
+.no-gl .stage>*+*{margin-top:24px}
+.no-gl #hero .stage{padding-top:calc(var(--hh) + 10vh)}
+.no-gl #hero .anchor{max-width:520px;aspect-ratio:1}
+@media (min-width:860px){
+ .contact{grid-template-columns:5fr 6fr;align-items:start}
+ .no-gl #hero .stage{grid-template-columns:1.1fr 1fr}
+ .no-gl .stage{display:grid;grid-template-columns:1fr 1fr;gap:4vw;align-items:start}
+ .no-gl .stage>*+*{margin-top:0}
+ .no-gl .stage>.wide{grid-column:1/-1}
+ .no-gl .track{grid-column:1/-1}
+}
+@media (max-width:859px){
+ body{font-size:17px}
+ :root{--hh:66px;--px:6vw}
+ .row2{grid-template-columns:1fr}
+ .faq-q{grid-template-columns:40px 1fr 40px;padding:22px 0}
+ .faq-a p{padding-left:0;font-size:17px}
+ .c-core{height:120px}
+}
+
+.gl .pin{height:calc(var(--vh,300) * 1svh)}
+.gl .stage{position:sticky;top:0;height:100svh;overflow:hidden;display:grid;padding:calc(var(--hh) + 3svh) var(--px) 5svh}
+.gl .stack{display:grid}
+.gl .stack>*{grid-area:1/1;margin:0;opacity:0;visibility:hidden;transition:opacity .7s,visibility .7s,transform .8s cubic-bezier(.2,.7,.2,1);transform:translateY(14px)}
+.gl .stack>.on{opacity:1;visibility:visible;transform:none}
+.gl .anchor{background:none!important}
+.gl .scroll-hint{display:block}
+.gl #hero .stage{grid-template-columns:1.05fr 1fr;align-items:center;gap:3vw}
+.gl #hero .anchor{width:min(100%,78svh);aspect-ratio:1;justify-self:end}
+.gl #qigong .stage{grid-template-columns:5fr 6.4fr;align-items:center;gap:5vw}
+.gl #qigong .anchor{width:100%;aspect-ratio:1.7}
+.gl .ticks{display:flex}
+.gl #about .stage{grid-template-rows:auto auto 1fr;justify-items:center;align-content:start;row-gap:3svh}
+.gl #about .sec-head{justify-self:start}
+.gl #about .sec-head h2{margin-bottom:0}
+.gl #about .anchor{width:min(84vw,calc(40svh * 2.333));aspect-ratio:2.333}
+.gl #about .stack{width:100%;align-self:start}
+.gl #about .a1{justify-self:start;max-width:50ch}
+.gl #about .a2{justify-self:end;max-width:50ch}
+.gl #about .a3{justify-self:center;text-align:center;max-width:56ch}
+.gl #about .a3 p{max-width:none}
+.gl #activities .stage{grid-template-rows:auto auto;align-content:center;row-gap:9svh;padding-right:0;padding-left:0}
+.gl #activities .sec-head{padding:0 var(--px)}
+.gl .track{display:flex;gap:0;align-self:center;width:max-content;padding:0 var(--px);will-change:transform}
+.gl .act{width:min(400px,78vw);padding-right:90px;flex:none}
+.gl .act-ic .g,.gl .act-ic .ring{stroke-dasharray:var(--len,400);stroke-dashoffset:calc(var(--len,400) * (1 - var(--d,0)))}
+.gl .act>h3,.gl .act>p{opacity:var(--t,0);transform:translateY(calc((1 - var(--t,0)) * 16px));transition:none}
+.gl .pulse{display:block;position:absolute;left:0;top:0;pointer-events:none;overflow:visible}
+.gl .pulse path{fill:none;stroke:var(--coral);stroke-width:1.4;stroke-linejoin:round}
+.gl .pulse .base{stroke:rgba(237,230,218,.1);stroke-width:1}
+.gl .act-ic{z-index:1}
+.gl #stages .stage{grid-template-columns:1fr 1fr;align-items:center;gap:4vw}
+.gl #stages .anchor.lotus{width:min(100%,74svh);aspect-ratio:1;justify-self:center;grid-row:span 2}
+.gl #stages .sec-head{align-self:end}
+.gl #stages .stack{align-self:start}
+.gl #benefits .stage{grid-template-columns:1fr 1fr;align-items:center;gap:4vw}
+.gl #benefits .mandala-wrap{width:min(100%,80svh);margin:0;justify-self:center;grid-row:span 2}
+.gl #benefits h2{align-self:end;margin-bottom:10px}
+.gl #benefits .ben-list{align-self:start}
+.gl #testimonials .stage{grid-template-columns:1.1fr 1fr;align-items:center;gap:4.5vw}
+.gl #testimonials .anchor{width:100%;aspect-ratio:1.55;grid-row:span 2}
+.gl #testimonials h2{align-self:end;margin-bottom:6px}
+.gl #testimonials .stack{align-self:start}
+.gl #promo .stage{grid-template-columns:1fr 1.05fr;align-items:center;gap:5vw}
+.gl #promo .anchor{width:100%;aspect-ratio:1.6;grid-column:2;grid-row:1}
+.gl #promo .p-col{grid-column:1;grid-row:1}
+.gl .words .w{opacity:.22}
+.gl .words .w.lit{opacity:1}
+@media (max-width:859px){
+ .gl .stage{grid-template-columns:1fr!important;align-content:start;align-items:start!important;gap:3svh!important;padding-top:calc(var(--hh) + 1svh);padding-bottom:3svh}
+ .gl #hero .stage{align-content:space-between}
+ .gl #hero .anchor{order:-1;width:min(88vw,46svh);justify-self:center}
+ .gl #hero h1{font-size:clamp(32px,9.4vw,46px)}
+ .gl #hero .lead{font-size:16.5px;margin-top:14px}
+ .gl #hero .ctas{margin-top:20px}
+ .gl #hero .btn{padding:13px 20px;font-size:11.5px}
+ .gl #hero .scroll-hint{display:none}
+ .gl #qigong .anchor{order:-1;aspect-ratio:1.65}
+ .gl #qigong h2,.gl h2{font-size:clamp(28px,7.6vw,38px);margin-bottom:14px}
+ .gl .reads p{font-size:16px}
+ .gl .reads .read{grid-template-columns:34px 1fr}
+ .gl .ticks{margin-top:16px}
+ .gl #about .stage{grid-template-rows:auto auto 1fr;justify-items:stretch}
+ .gl #about .anchor{width:100%}
+ .gl #about .a1,.gl #about .a2,.gl #about .a3{justify-self:stretch;text-align:left}
+ .gl #about p{font-size:16px}
+ .gl #about .a3 p{font-size:21px}
+ .gl .act{width:80vw;padding-right:44px}
+ .gl .act p{font-size:16px}
+ .gl #stages .anchor.lotus{width:min(86vw,40svh);grid-row:auto;order:-1}
+ .gl .st{grid-template-columns:auto 1fr}
+ .gl .st-n{font-size:72px}
+ .gl .st-img{width:96px}
+ .gl .st p{font-size:16px}
+ .gl #benefits .mandala-wrap{width:min(82vw,40svh);grid-row:auto}
+ .gl #benefits .ben-list{display:grid}
+ .gl #benefits .ben-list li{grid-area:1/1;opacity:0;visibility:hidden;transition:opacity .5s,visibility .5s;border:0;font-family:var(--fd);font-size:24px;line-height:1.2;transform:none!important}
+ .gl #benefits .ben-list li.cur{opacity:1;visibility:visible}
+ .gl #testimonials .anchor{grid-row:auto;aspect-ratio:1.7}
+ .gl .tq blockquote{font-size:18px}
+ .gl #promo .anchor{grid-column:1;grid-row:auto;order:-1;aspect-ratio:1.9}
+ .gl #promo .p-col{grid-column:1;grid-row:auto}
+ .gl .p-slide .ptxt{font-size:16px}
+ .gl .p-slide .qi-principles{font-size:22px}
+ .gl .p-actions{margin-top:18px}
+}
+@media (prefers-reduced-motion:reduce){*{transition-duration:.01s!important;animation:none!important}}
+.gl .hero-copy>*{opacity:0;transform:translateY(26px);transition:opacity 1.1s cubic-bezier(.2,.7,.2,1),transform 1.1s cubic-bezier(.2,.7,.2,1)}
+.gl .ready .hero-copy>*{opacity:1;transform:none}
+.gl .ready .hero-copy>:nth-child(2){transition-delay:.12s}
+.gl .ready .hero-copy>:nth-child(3){transition-delay:.26s}
+.gl .ready .hero-copy>:nth-child(4){transition-delay:.4s}
+.mac{font-family:var(--fb);font-weight:inherit;font-variation-settings:normal}
+.no-gl #benefits .stage,.no-gl #stages .stage,.no-gl #testimonials .stage{display:block}
+.no-gl #benefits .stage>*+*,.no-gl #stages .stage>*+*,.no-gl #testimonials .stage>*+*{margin-top:28px}
+.no-gl #testimonials .anchor{max-width:760px}
+.aula{padding:calc(var(--hh) + 6vh) var(--px) 10vh;max-width:1440px;margin:0 auto}
+.a-hero{display:grid;grid-template-columns:1.3fr 1fr;gap:4vw;align-items:center;min-height:min(62svh,620px);padding-bottom:6vh}
+.a-hero h1{text-transform:none;font-size:clamp(48px,7vw,116px);letter-spacing:-.015em}
+.a-intro p{font-size:clamp(18px,1.4vw,21px);margin-top:26px;max-width:52ch}
+.a-intro .ico-in{display:inline-block;width:.95em;height:.95em;vertical-align:-.12em;color:var(--coral)}
+.a-status{display:flex;flex-wrap:wrap;align-items:center;gap:14px;margin-top:30px}
+.a-status:empty{display:none}
+.chip{display:inline-flex;align-items:center;gap:10px;font-family:var(--fm);font-size:11.5px;letter-spacing:.12em;text-transform:uppercase;padding:11px 18px;border-radius:999px;border:1px solid var(--line);color:var(--ink2)}
+.chip svg{width:15px;height:15px;color:var(--coral)}
+.chip.ok{border-color:color-mix(in srgb,var(--acc) 60%,transparent);color:var(--ink)}
+.chip.ok svg{color:var(--acc)}
+.btn.sm{padding:11px 18px;font-size:11.5px}
+.btn.wide{width:100%;justify-content:center}
+.a-dial{justify-self:center;width:min(100%,380px);aspect-ratio:1}
+.a-dial svg{width:100%;height:100%;overflow:visible}
+.a-dial circle{fill:none}
+.a-dial .d1{stroke:var(--ink3);stroke-width:1}
+.a-dial .d2{stroke:var(--coral);stroke-width:.9;opacity:.75}
+.a-dial .d3{stroke:var(--acc);stroke-width:1.2;transition:stroke .8s}
+.a-dial .d4{stroke:var(--line);stroke-width:1}
+.a-dial .d-ticks path{stroke:var(--coral);stroke-width:.8;opacity:.55}
+.a-mods{display:grid;gap:12vh}
+.a-empty{color:var(--ink3);text-align:center;padding:12vh 0}
+.mod-head{display:grid;grid-template-columns:minmax(260px,420px) 1fr;gap:4vw;align-items:center;margin-bottom:44px}
+.mod-head.nocover{grid-template-columns:1fr}
+.mod-cover{width:100%;aspect-ratio:16/10;border-radius:var(--r);background:#141a24 center/cover no-repeat;position:relative;overflow:hidden}
+.mod-cover::after{content:"";position:absolute;inset:0;border-radius:inherit;box-shadow:inset 0 0 0 1px rgba(237,230,218,.08)}
+.mod-n{color:var(--coral);margin-bottom:14px;display:flex;gap:14px;align-items:center;flex-wrap:wrap}
+.mod-head h2{margin-bottom:16px}
+.mod-desc{font-size:19px}
+.badge{display:inline-flex;align-items:center;gap:8px;font-family:var(--fm);font-size:10.5px;letter-spacing:.14em;text-transform:uppercase;padding:7px 13px;border-radius:999px;border:1px solid var(--line);color:var(--ink2)}
+.badge svg{width:13px;height:13px}
+.badge.prem{border-color:color-mix(in srgb,var(--coral) 55%,transparent);color:var(--ink)}
+.badge.prem svg{color:var(--coral)}
+.lessons{display:grid;grid-template-columns:repeat(auto-fill,minmax(270px,1fr));gap:34px 28px}
+.lesson{display:block;align-self:start;width:100%;text-align:left;border-radius:var(--r);padding:0;perspective:900px}
+.lesson .lw{transform:rotateX(var(--rx,0deg)) rotateY(var(--ry,0deg));transition:transform .5s cubic-bezier(.2,.7,.2,1);transform-style:preserve-3d}
+.lt-thumb{display:block;position:relative;aspect-ratio:16/9;border-radius:18px;overflow:hidden;background:#141a24}
+.lt-thumb img{width:100%;height:100%;object-fit:cover;transition:transform 1s cubic-bezier(.2,.7,.2,1),filter .6s}
+.lesson:hover .lt-thumb img,.lesson:focus-visible .lt-thumb img{transform:scale(1.05)}
+.lt-thumb::after{content:"";position:absolute;inset:0;background:linear-gradient(to top,rgba(10,12,18,.7),rgba(10,12,18,0) 55%);pointer-events:none}
+.lt-noimg{position:absolute;inset:0;display:grid;place-items:center;color:var(--ink3);background:radial-gradient(80% 80% at 50% 50%,#1b2a2e,#121722)}
+.lt-noimg svg{width:44px;height:44px}
+.lt-tag{position:absolute;left:12px;top:12px;z-index:2;display:inline-flex;align-items:center;gap:7px;font-family:var(--fm);font-size:10px;letter-spacing:.14em;text-transform:uppercase;padding:6px 11px;border-radius:999px;background:rgba(12,15,22,.72);color:var(--ink)}
+.lt-tag svg{width:13px;height:13px;color:var(--coral)}
+.lt-dur{position:absolute;right:12px;bottom:12px;z-index:2;font-family:var(--fm);font-size:11px;letter-spacing:.08em;padding:5px 10px;border-radius:999px;background:rgba(12,15,22,.72)}
+.lt-play{position:absolute;left:50%;top:50%;z-index:2;width:58px;height:58px;margin:-29px 0 0 -29px;border-radius:999px;display:grid;place-items:center;border:1px solid rgba(237,230,218,.5);background:rgba(12,15,22,.35);color:var(--ink);transition:transform .5s cubic-bezier(.2,.7,.2,1),background .4s,border-color .4s}
+.lt-play svg{width:20px;height:20px;margin-left:2px}
+.lesson:hover .lt-play,.lesson:focus-visible .lt-play{transform:scale(1.12);background:var(--acc);border-color:var(--acc);color:#0F121B}
+.lesson.locked .lt-thumb img{filter:grayscale(.6) brightness(.45) blur(2px)}
+.lt-lock{position:absolute;inset:0;z-index:2;display:grid;place-content:center;justify-items:center;gap:10px;font-family:var(--fm);font-size:11px;letter-spacing:.14em;text-transform:uppercase;color:var(--ink)}
+.lt-lock svg{width:30px;height:30px;color:var(--coral)}
+.lt-info{padding:18px 4px 0}
+.lt-title{font-family:var(--fd);font-size:22px;line-height:1.15;color:var(--ink);font-weight:var(--dw);font-variation-settings:"SOFT" var(--ds),"WONK" var(--dk),"opsz" 48}
+.lt-desc{font-size:16px;color:var(--ink2);margin-top:8px;display:-webkit-box;-webkit-line-clamp:2;-webkit-box-orient:vertical;overflow:hidden}
+.mod-empty{color:var(--ink3);font-size:17px}
+.a-modal .m-box{background:var(--bg2)}
+.p-box{width:min(1080px,100%)}
+.pm-head{display:flex;align-items:center;justify-content:space-between;gap:16px;padding:18px 18px 18px 28px;border-bottom:1px solid var(--line)}
+.pm-head h2{font-size:clamp(22px,2.2vw,30px);margin:0}
+.pm-head .m-x{position:static;flex:none}
+.pm-body{padding:20px}
+.player{position:relative;aspect-ratio:16/9;border-radius:16px;overflow:hidden;background:#000}
+.player.pdf{aspect-ratio:auto;height:min(72vh,820px)}
+.player iframe{position:absolute;inset:0;width:100%;height:100%;border:0}
+.pm-desc{padding:18px 8px 4px;color:var(--ink2);font-size:17px}
+.openlink{display:grid;justify-items:center;gap:18px;padding:8vh 4vw;text-align:center}
+.openlink>svg{width:40px;height:40px;color:var(--coral)}
+.c-box{width:min(470px,100%);padding:46px 38px 34px;text-align:center}
+.c-ic{width:66px;height:66px;margin:0 auto 22px;border-radius:999px;border:1px solid var(--coral);display:grid;place-items:center;color:var(--coral)}
+.c-ic svg{width:26px;height:26px}
+.c-box h2{font-size:clamp(26px,2.4vw,34px);margin-bottom:12px}
+.c-hint{font-size:16px;margin:0 auto 20px}
+.c-hint:empty{display:none}
+#code-input{width:100%;font:inherit;font-family:var(--fm);font-size:18px;letter-spacing:.2em;text-align:center;color:var(--ink);background:rgba(237,230,218,.04);border:1px solid var(--line);border-radius:14px;padding:16px;margin-bottom:8px}
+#code-input:focus{outline:none;border-color:var(--acc)}
+.c-msg{font-family:var(--fm);font-size:12px;letter-spacing:.06em;min-height:1.6em;margin:6px auto 14px}
+.c-msg.err{color:#ff9a86}.c-msg.ok{color:var(--acc)}
+#code-wa{margin-top:10px}
+.pv-banner{position:fixed;left:0;right:0;bottom:0;z-index:50;background:#f2c879;color:#1a1300;text-align:center;padding:9px 14px;font-family:var(--fm);font-size:11px;letter-spacing:.1em}
+.gl .a-hero-copy>*,.gl .a-dial{opacity:0;transform:translateY(22px);transition:opacity 1s cubic-bezier(.2,.7,.2,1),transform 1s cubic-bezier(.2,.7,.2,1)}
+.ready .a-hero-copy>*,.ready .a-dial{opacity:1!important;transform:none!important}
+.ready .a-hero-copy>:nth-child(2){transition-delay:.1s}.ready .a-hero-copy>:nth-child(3){transition-delay:.2s}.ready .a-hero-copy>:nth-child(4){transition-delay:.3s}.ready .a-dial{transition-delay:.2s}
+.gl .mod{opacity:0;transform:translateY(40px);transition:opacity 1s cubic-bezier(.2,.7,.2,1),transform 1s cubic-bezier(.2,.7,.2,1)}
+.gl .mod.in{opacity:1;transform:none}
+.gl .mod-cover{clip-path:inset(0 100% 0 0 round 22px);transition:clip-path 1.4s cubic-bezier(.7,0,.2,1) .15s}
+.gl .mod.in .mod-cover{clip-path:inset(0 0 0 0 round 22px)}
+@media (max-width:859px){
+ .a-hero{grid-template-columns:1fr;min-height:auto;gap:5vh;padding-bottom:4vh}
+ .a-dial{order:-1;width:min(56vw,230px)}
+ .mod-head{grid-template-columns:1fr;gap:22px;margin-bottom:28px}
+ .mod-desc{font-size:17px}
+ .lessons{grid-template-columns:1fr;gap:30px}
+ .pm-head{padding:14px 14px 14px 20px}
+ .pm-body{padding:12px}
+ .c-box{padding:40px 24px 28px}
+}
+
+</style>
+</head>
+<body data-profile="hui">
+<svg width="0" height="0" style="position:absolute" aria-hidden="true" focusable="false">
+<symbol id="i-plus" viewBox="0 0 16 16"><path d="M8 2v12M2 8h12" fill="none" stroke="currentColor" stroke-width="1.4" stroke-linecap="round"/></symbol>
+<symbol id="i-x" viewBox="0 0 16 16"><path d="M3 3l10 10M13 3L3 13" fill="none" stroke="currentColor" stroke-width="1.4" stroke-linecap="round"/></symbol>
+<symbol id="i-arrow" viewBox="0 0 16 16"><path d="M2 8h11M9 4l4 4-4 4" fill="none" stroke="currentColor" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round"/></symbol>
+<symbol id="i-wa" viewBox="0 0 24 24"><path d="M4.5 19.5l1.2-3.6A8 8 0 1 1 8.4 18.6z" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linejoin="round"/><path d="M9.3 8.6c.3-.6.8-.6 1-.1l.6 1.4c.1.3 0 .6-.2.8l-.4.4c.5 1.1 1.4 2 2.5 2.5l.4-.4c.2-.2.5-.3.8-.2l1.4.6c.5.2.5.7-.1 1-.9.6-2 .6-3-.1a8 8 0 0 1-3.1-3.1c-.6-1-.6-2 0-2.8z" fill="currentColor"/></symbol>
+<symbol id="i-mail" viewBox="0 0 24 24"><rect x="3" y="5.5" width="18" height="13" rx="3" fill="none" stroke="currentColor" stroke-width="1.5"/><path d="M4 7.5l8 6 8-6" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linejoin="round"/></symbol>
+<symbol id="i-ig" viewBox="0 0 24 24"><rect x="3.5" y="3.5" width="17" height="17" rx="5.2" fill="none" stroke="currentColor" stroke-width="1.5"/><circle cx="12" cy="12" r="4" fill="none" stroke="currentColor" stroke-width="1.5"/><circle cx="17.1" cy="6.9" r="1.1" fill="currentColor"/></symbol>
+<symbol id="i-yt" viewBox="0 0 24 24"><rect x="2.5" y="5.5" width="19" height="13" rx="4" fill="none" stroke="currentColor" stroke-width="1.5"/><path d="M10 9.2v5.6l4.8-2.8z" fill="currentColor"/></symbol>
+<symbol id="i-li" viewBox="0 0 14 14"><circle cx="7" cy="7" r="5.2" fill="none" stroke="currentColor" stroke-width="1.1"/><circle cx="7" cy="7" r="1.8" fill="currentColor"/></symbol>
+<symbol id="i-lock" viewBox="0 0 16 16"><rect x="3" y="7" width="10" height="7" rx="2" fill="none" stroke="currentColor" stroke-width="1.3"/><path d="M5.3 7V5.2a2.7 2.7 0 0 1 5.4 0V7" fill="none" stroke="currentColor" stroke-width="1.3"/></symbol>
+<symbol id="i-unlock" viewBox="0 0 16 16"><rect x="3" y="7" width="10" height="7" rx="2" fill="none" stroke="currentColor" stroke-width="1.3"/><path d="M5.3 7V5.2a2.7 2.7 0 0 1 5.2-1" fill="none" stroke="currentColor" stroke-width="1.3" stroke-linecap="round"/></symbol>
+<symbol id="i-key" viewBox="0 0 16 16"><circle cx="5" cy="8" r="2.8" fill="none" stroke="currentColor" stroke-width="1.3"/><path d="M7.8 8H14M11.5 8v2.4M13.5 8v1.8" fill="none" stroke="currentColor" stroke-width="1.3" stroke-linecap="round"/></symbol>
+<symbol id="i-play" viewBox="0 0 16 16"><path d="M5.5 3.6v8.8L12.6 8z" fill="currentColor"/></symbol>
+<symbol id="i-t-youtube" viewBox="0 0 16 16"><rect x="1.5" y="3.5" width="13" height="9" rx="2.6" fill="none" stroke="currentColor" stroke-width="1.2"/><path d="M6.6 6v4l3.4-2z" fill="currentColor"/></symbol>
+<symbol id="i-t-drive" viewBox="0 0 16 16"><path d="M5.8 2.5h4.4l4.2 7.3-2.2 3.7H3.8L1.6 9.8z" fill="none" stroke="currentColor" stroke-width="1.2" stroke-linejoin="round"/><path d="M1.6 9.8h12.8M5.8 2.5l4.3 7.3" fill="none" stroke="currentColor" stroke-width="1.2"/></symbol>
+<symbol id="i-t-pdf" viewBox="0 0 16 16"><path d="M4 1.8h5.6l3 3v9.4H4z" fill="none" stroke="currentColor" stroke-width="1.2" stroke-linejoin="round"/><path d="M9.4 1.8v3.2h3.2M6 8.4h4.4M6 10.8h4.4" fill="none" stroke="currentColor" stroke-width="1.2"/></symbol>
+<symbol id="i-t-link" viewBox="0 0 16 16"><path d="M6.8 9.2a2.6 2.6 0 0 0 3.7 0l2.4-2.4a2.6 2.6 0 0 0-3.7-3.7l-1 1M9.2 6.8a2.6 2.6 0 0 0-3.7 0L3.1 9.2a2.6 2.6 0 0 0 3.7 3.7l1-1" fill="none" stroke="currentColor" stroke-width="1.2" stroke-linecap="round"/></symbol>
+<symbol id="i-out" viewBox="0 0 16 16"><path d="M9 2.5h4.5V7M13.3 2.7 7.5 8.5M11.5 9.5v3a1 1 0 0 1-1 1h-7a1 1 0 0 1-1-1v-7a1 1 0 0 1 1-1h3" fill="none" stroke="currentColor" stroke-width="1.3" stroke-linecap="round" stroke-linejoin="round"/></symbol>
+</svg>
+<div class="bgflat" aria-hidden="true"></div>
+<header class="top">
+ <a class="mark" href="alternativa.html" data-i18n-aria="ui.home" aria-label="AUREON, inicio">AUREON</a>
+ <nav class="nav">
+  <a href="alternativa.html#hero" data-i18n="nav.home">Inicio</a>
+  <a href="alternativa.html#qigong" data-i18n="nav.qigong">Zhineng Qigong</a>
+  <a href="alternativa.html#activities" data-i18n="nav.activities">Actividades</a>
+  <a href="aulaalternativa.html" class="on" aria-current="page" data-i18n="nav.aula">Aula Virtual</a>
+  <a href="alternativa.html#about" data-i18n="nav.about">Quiénes Somos</a>
+  <a href="alternativa.html#contact" data-i18n="nav.contact">Contacto</a>
+ </nav>
+ <div class="tools">
+  <div class="seg prof" role="group" data-i18n-aria="ui.profile" aria-label="Perfil"><button type="button" data-profile="aureon" aria-pressed="false">AUREON</button><button type="button" data-profile="hui" aria-pressed="true">HUI</button><button type="button" data-profile="indira-y-hui" aria-pressed="false">INDIRA Y HUI</button></div>
+  <div class="seg lang" role="group" data-i18n-aria="ui.lang" aria-label="Idioma"><button type="button" data-lang="es" aria-pressed="true">ES</button><button type="button" data-lang="en" aria-pressed="false">EN</button></div>
+ </div>
+ <button class="menu-btn" type="button" aria-expanded="false" aria-controls="drawer" data-i18n="ui.menu">Menú</button>
+</header>
+<div class="drawer" id="drawer" role="dialog" aria-modal="true" data-i18n-aria="ui.menu" aria-label="Menú">
+ <button class="x" type="button" data-i18n-aria="ui.close" aria-label="Cerrar"><svg><use href="#i-x"/></svg></button>
+ <nav>
+  <a href="alternativa.html#hero" data-i18n="nav.home">Inicio</a>
+  <a href="alternativa.html#qigong" data-i18n="nav.qigong">Zhineng Qigong</a>
+  <a href="alternativa.html#activities" data-i18n="nav.activities">Actividades</a>
+  <a href="aulaalternativa.html" class="on" aria-current="page" data-i18n="nav.aula">Aula Virtual</a>
+  <a href="alternativa.html#about" data-i18n="nav.about">Quiénes Somos</a>
+  <a href="alternativa.html#contact" data-i18n="nav.contact">Contacto</a>
+ </nav>
+ <div class="tools">
+  <div class="seg prof" role="group" data-i18n-aria="ui.profile" aria-label="Perfil"><button type="button" data-profile="aureon" aria-pressed="false">AUREON</button><button type="button" data-profile="hui" aria-pressed="true">HUI</button><button type="button" data-profile="indira-y-hui" aria-pressed="false">INDIRA Y HUI</button></div>
+  <div class="seg lang" role="group" data-i18n-aria="ui.lang" aria-label="Idioma"><button type="button" data-lang="es" aria-pressed="true">ES</button><button type="button" data-lang="en" aria-pressed="false">EN</button></div>
+ </div>
+</div>
+<main class="aula">
+<section class="a-hero" id="aula-top">
+ <div class="a-hero-copy">
+  <p class="mono kicker" data-i18n="aula.kicker">AUREON</p>
+  <h1 class="kin" data-i18n="aula.title">Aula Virtual</h1>
+  <div class="a-intro" id="aula-intro"></div>
+  <div class="a-status" id="aula-status"></div>
+ </div>
+ <div class="a-dial" aria-hidden="true"><svg viewBox="-160 -160 320 320"><g class="d-rot"><circle class="d1" r="150" stroke-dasharray="1 7"/><g class="d-ticks"></g></g><circle class="d2" r="118"/><g class="d-rot2"><circle class="d3" r="96" stroke-dasharray="40 12 4 12"/></g><circle class="d4" r="60"/></svg></div>
+</section>
+<div id="aula-modules" class="a-mods"><p class="a-empty mono" data-i18n="aula.loading">Cargando lecciones…</p></div>
+</main>
+<footer class="foot">
+ <svg class="ring" viewBox="-60 -60 120 120" aria-hidden="true"><circle class="t" r="56" stroke-dasharray="1 6"/><circle class="c" r="44"/></svg>
+ <div class="foot-prof"><a href="#" data-profile="aureon">AUREON</a><a href="#" data-profile="hui">HUI</a><a href="#" data-profile="indira-y-hui">INDIRA Y HUI</a></div>
+ <div class="social"><a href="https://www.instagram.com/aureon.qi/" target="_blank" rel="noopener" aria-label="Instagram"><svg aria-hidden="true"><use href="#i-ig"/></svg></a><a href="https://www.youtube.com/@Aureon-Qi" target="_blank" rel="noopener" aria-label="YouTube"><svg aria-hidden="true"><use href="#i-yt"/></svg></a></div>
+ <p class="copy" data-i18n="footer.copy">© 2025 AUREON. Todos los derechos reservados.</p>
+</footer>
+<div class="modal a-modal" id="player" role="dialog" aria-modal="true" aria-labelledby="player-t">
+ <div class="m-box p-box">
+  <div class="pm-head"><h2 id="player-t"></h2><button type="button" class="m-x" data-i18n-aria="ui.close" aria-label="Cerrar"><svg><use href="#i-x"/></svg></button></div>
+  <div class="pm-body" id="player-body"></div>
+ </div>
+</div>
+<div class="modal a-modal" id="codebox" role="dialog" aria-modal="true" aria-labelledby="code-t">
+ <div class="m-box c-box">
+  <button type="button" class="m-x" data-i18n-aria="ui.close" aria-label="Cerrar"><svg><use href="#i-x"/></svg></button>
+  <div class="c-ic" aria-hidden="true"><svg><use href="#i-key"/></svg></div>
+  <p class="mono kicker" id="code-t"></p>
+  <h2 id="code-h"></h2>
+  <p class="c-hint" id="code-hint"></p>
+  <label class="vh" for="code-input" id="code-l"></label>
+  <input type="password" id="code-input" autocomplete="off" spellcheck="false">
+  <p class="c-msg" id="code-msg" role="status" aria-live="polite"></p>
+  <button type="button" class="btn filled wide" id="code-submit"></button>
+  <button type="button" class="btn wide" id="code-wa"></button>
+ </div>
+</div>
+
+<script>window.__DICT={"es": {"nav.home": "Inicio", "nav.qigong": "Zhineng Qigong", "nav.activities": "Actividades", "nav.about": "Quiénes Somos", "nav.contact": "Contacto", "hero.badge": "Bienestar Integral", "hero.title.aureon": "TRANSFORMA TU VIDA CON <span class='accent'>ZHINENG QIGONG<\/span>", "hero.title.hui": "DESPIERTA TU <span class='accent'>POTENCIAL<\/span> INTERIOR", "hero.title.indira-y-hui": "CAMINO HACIA LA <span class='accent'>SABIDURÍA<\/span>", "hero.subtitle": "Una práctica milenaria, viva y al alcance de todos, que ha acompañado la transformación de millones de personas en el mundo.", "hero.cta1": "Conoce Más", "hero.cta2": "Contáctanos", "qigong.title": "¿Qué es ZhìNéng QìGōng?", "qigong.text1": "ZhìNéng QìGōng representa la etapa más evolucionada del QìGōng. Es el legado del Dr. Pang He Ming —médico formado en medicina occidental y tradicional china, y heredero de diecinueve linajes de QìGōng tradicional—, fundador del Proyecto Aureon, reconocido como el hospital sin medicamentos más grande del mundo. Este tesoro ha llegado a más de 3.8 millones de personas y hoy se enseña en numerosos países.", "qigong.text2": "Más que una técnica, es toda una cultura: se practica con una actitud científica y promueve los cambios que buscamos a través de una forma de vida completa, que integra ejercicios físicos y mentales junto con los hábitos más elevados que el ser humano puede cultivar en su cuerpo, sus emociones y su mente.", "qigong.text3": "Cualquier persona puede practicarlo: no pertenece a ninguna corriente política ni religiosa, y no es un deporte ni un arte marcial. Basta con poder seguir instrucciones sencillas.", "qigong.text4": "Su alcance ha sido objeto de investigaciones científicas formales en campos tan diversos como la medicina, la agricultura, la industria, la educación, las ciencias forestales y el trabajo con animales.", "about.title": "Quiénes Somos", "about.subtitle": "AUREON", "about.text1": "<strong>Indira<\/strong> es instructora certificada de ZhìNéng QìGōng, con más de quince años de práctica y formación directa con maestros del linaje del Proyecto Aureon. Ha acompañado a cientos de alumnos en México y Latinoamérica con una enseñanza cercana y amorosa, y al mismo tiempo rigurosa y fiel al sistema original.", "about.text2": "<strong>Hui<\/strong> es maestro de ZhìNéng QìGōng con décadas de experiencia en la enseñanza del sistema del Dr. Pang He Ming. Imparte cursos internacionales en línea y presenciales, y es reconocido por la profundidad y la claridad con que transmite tanto la práctica como la teoría del campo de Qì.", "about.text3": "Juntos creamos <strong>AUREON<\/strong> con una misión sencilla: que esta práctica llegue a cualquier persona —sin importar su edad, su condición física o sus creencias— como un camino real de salud, serenidad y despertar del potencial interior.", "activities.title": "Actividades", "activities.subtitle": "Formas de practicar con nosotros", "activities.1.title": "Clases semanales en vivo", "activities.1.text": "Sesiones en línea para practicar en grupo desde casa, con guía en tiempo real y espacio para resolver tus dudas.", "activities.2.title": "Cursos en línea", "activities.2.text": "Programas temáticos de varias semanas, como «El Anhelo del Espacio», que combinan teoría, ejercicios de flujo y meditación.", "activities.3.title": "Sesiones de sanación", "activities.3.text": "Encuentros dedicados al trabajo con el campo de Qì para acompañar procesos de recuperación de la salud.", "activities.4.title": "Talleres y retiros", "activities.4.text": "Experiencias intensivas, en línea y presenciales, para profundizar en la práctica y convivir con la comunidad.", "activities.5.title": "Formación de profesores", "activities.5.text": "Programas de certificación en Ba Duan Jin y en Cuerpo y Mente, para quienes desean compartir la práctica.", "activities.6.title": "Práctica de Luna Llena", "activities.6.text": "Práctica especial, abierta y gratuita, que realizamos en cada luna llena junto a toda la comunidad.", "stages.title": "Etapas de los Beneficios", "stages.subtitle": "AUREON", "stages.1.title": "Recuperar la Salud", "stages.1.text": "El primer paso: acompañar a quienes atraviesan una enfermedad o un desequilibrio y necesitan recuperar su bienestar", "stages.2.title": "Mantener y Elevar la Salud", "stages.2.text": "Para quienes ya se sienten bien y desean conservar su salud, e incluso llevarla a un nivel superior al promedio", "stages.3.title": "Desarrollar el Máximo Potencial", "stages.3.text": "Para quienes buscan desplegar todo su potencial físico, mental y emocional, hacia el nivel más alto que puede alcanzar el ser humano", "benefits.title": "Beneficios de la Práctica", "benefits.1": "Refuerza el sistema inmunológico", "benefits.2": "Aumenta la concentración y la claridad mental", "benefits.3": "Favorece el equilibrio emocional", "benefits.4": "Estimula la circulación", "benefits.5": "Favorece una buena digestión", "benefits.6": "Afina la sensibilidad y la percepción", "benefits.7": "Agudiza la vista, el oído y todos los sentidos", "benefits.8": "Reduce y ayuda a gestionar el estrés", "benefits.9": "Aumenta la flexibilidad del cuerpo", "benefits.10": "Despierta la sabiduría del cuerpo, las emociones y la mente", "benefits.11": "Tiene el potencial de revertir todo tipo de padecimientos", "benefits.12": "Invita a vivir en paz y armonía", "benefits.13": "Ayuda a recuperar un sueño reparador", "benefits.14": "Reaviva la alegría de vivir", "benefits.15": "Fortalece la autoestima", "faq.title": "Preguntas Frecuentes", "faq.1.q": "¿Qué es exactamente el ZhìNéng QìGōng?", "faq.1.a": "Es la forma más evolucionada del QìGōng: toda una cultura que se practica con actitud científica. Los cambios que buscamos no dependen de un ejercicio aislado, sino de una forma de vida completa que integra movimiento, trabajo mental y los hábitos físicos, emocionales y mentales más elevados que una persona puede cultivar.", "faq.2.q": "¿Cuál es su origen?", "faq.2.a": "Nace del trabajo del Dr. Pang He Ming, médico en medicina occidental y tradicional china, heredero de diecinueve linajes de QìGōng tradicional. Él fundó el Proyecto Aureon, conocido como el hospital sin medicamentos más grande del mundo, donde este método llegó a más de 3.8 millones de personas.", "faq.3.q": "¿Necesito experiencia previa o alguna condición especial?", "faq.3.a": "No. Cualquier persona capaz de seguir instrucciones sencillas puede practicarlo, a cualquier edad y en cualquier condición física. No está ligado a corrientes políticas ni religiosas, y no es un deporte ni un arte marcial.", "faq.4.q": "¿Qué resultados se han documentado?", "faq.4.a": "En el Proyecto Aureon se registró un 95% de efectividad en la mejoría o recuperación completa de más de 180 padecimientos, tras 24 días de práctica de 8 horas diarias con el primer nivel, PengQìGuanDingFa.", "faq.5.q": "¿Cómo se organizan los niveles de práctica?", "faq.5.a": "El Maestro Pang estructuró el sistema en 6 niveles, de los cuales se han abierto los tres primeros: PengQìGuanDingFa, XingShenZhuang y WuYuanZhuang. Cada nivel trabaja aspectos cada vez más profundos del cuerpo, la mente y las emociones.", "faq.6.q": "¿Es posible enviarle Qì a otra persona?", "faq.6.a": "Sí. Existe un método llamado Fa Qì para enviar Qì a personas, animales, plantas u objetos. Es un trabajo generoso que además eleva el nivel del practicante, aunque cada persona debe realizar su propio proceso de transformación.", "testimonials.title": "Testimonios", "testimonial.1.text": "En el curso encontré que las técnicas de sanación no se contraponen a mis creencias e ideología, y logré dejar de sentir dolor. (Un dolor al que ya estoy acostumbrada después de años de sentirlo). Para mí fue abrir una puerta para un cambio de vida. Recomiendo mucho darse la oportunidad. ¡La maestra Indira es extraordinaria!", "testimonial.1.author": "Rebeca Cárdenas", "testimonial.1.location": "59 años", "testimonial.2.text": "Más allá del asombro, lo que descubrí fue la certeza de que cuando la mente se aquieta, el universo coopera. Que el poder no está en controlar, sino en fluir con la conciencia despierta. Todo ello fue posible gracias a mi querida instructora Indira, cuya sabiduría y guía amorosa hicieron de esta experiencia un verdadero despertar.", "testimonial.2.author": "Angélica Alamillo", "testimonial.2.location": "61 años", "contact.title": "Contacto", "contact.subtitle": "¿Tienes dudas o quieres inscribirte? Escríbenos: tu mensaje nos llega directo por WhatsApp.", "contact.name": "Nombre", "contact.name.placeholder": "Tu nombre", "contact.email": "Correo Electrónico (opcional)", "contact.email.placeholder": "Por si prefieres respuesta por correo", "contact.subject": "Asunto", "contact.subject.placeholder": "¿De qué quieres hablar?", "contact.message": "Mensaje", "contact.message.placeholder": "Escribe tu mensaje aquí...", "contact.submit": "Enviar por WhatsApp", "contact.success": "¡Listo! Se abrió WhatsApp con tu mensaje.", "contact.error": "No se pudo abrir WhatsApp. Intenta de nuevo.", "wa.course.msg": "Hola Me interesa el curso «{title}» y me gustaría recibir más información.", "wa.generic.msg": "Hola Me gustaría recibir más información sobre sus cursos y actividades.", "wa.membership.msg": "Hola Me interesa la Membresía Qi y me gustaría recibir más información.", "wa.contact.intro": "Hola, soy", "wa.contact.subject": "Asunto", "wa.contact.email": "Correo", "promo.more": "Más información", "promo.next": "Siguiente", "promo.contact": "Contactar por WhatsApp", "footer.copy": "© 2025 AUREON. Todos los derechos reservados.", "nav.aula": "Aula Virtual", "footer.privacy": "Aviso de Privacidad", "profile.aureon.card": "<strong>AUREON<\/strong> — El Campo Interior. Una exploración profunda del QìGōng desde la perspectiva de la consciencia y el campo energético unificado. Contenido enfocado en la práctica meditativa y la conexión con el Hùnyuánqì universal.", "profile.hui.card": "<strong>HUI<\/strong> — ZhìNéng QìGōng en su forma más completa. Sesiones guiadas, ejercicios de los tres niveles, y la enseñanza directa del sistema del Dr. Pang He Ming. Prácticas individuales y grupales para toda la familia.", "profile.indira-y-hui.card": "<strong>INDIRA &amp; HUI<\/strong> — El Algoritmo Ancestral. Una fusión de tecnología moderna y sabiduría ancestral. Contenido que integra la ciencia con la práctica del QìGōng para una comprensión más profunda del potencial humano.", "footer.promo": "Ver Promociones", "promo.membership": "Membresía", "contact.v.name": "Por favor, ingresa tu nombre.", "contact.v.email": "Por favor, ingresa un correo electrónico válido.", "contact.v.subject": "Por favor, ingresa el asunto.", "contact.v.message": "Por favor, escribe tu mensaje.", "ui.scroll": "Desplaza", "ui.close": "Cerrar", "ui.menu": "Menú", "ui.lang": "Idioma", "ui.profile": "Perfil", "ui.home": "AUREON, inicio", "ui.dots": "Diapositivas", "aula.kicker": "AUREON", "aula.title": "Aula Virtual", "aula.loading": "Cargando lecciones…", "aula.empty": "Aún no hay lecciones publicadas.", "aula.module.empty": "Este módulo aún no tiene lecciones.", "aula.publicBadge": "Público", "aula.premiumBadge": "Alumnos", "aula.lockedCard": "Solo alumnos", "aula.locked.label": "Hay contenido exclusivo para alumnos", "aula.unlocked.label": "Acceso de alumno activo", "aula.unlock.cta": "Ingresar código", "aula.logout": "Cerrar acceso", "aula.type.youtube": "Video", "aula.type.drive": "Drive", "aula.type.pdf": "PDF", "aula.type.link": "Enlace", "aula.code.title": "Contenido para alumnos", "aula.code.h": "Ingresa tu código de acceso", "aula.code.submit": "Entrar", "aula.code.empty": "Escribe tu código.", "aula.code.checking": "Verificando…", "aula.code.ok": "¡Acceso concedido!", "aula.code.wrong": "Código incorrecto. Inténtalo de nuevo.", "aula.code.wa": "Pedir mi código por WhatsApp", "wa.code.msg": "Hola Soy alumno(a) inscrito(a) y necesito mi código de acceso al Aula Virtual.", "aula.open.desc": "Este contenido se abre en una pestaña nueva.", "aula.open.cta": "Abrir contenido", "aula.preview": "VISTA PREVIA — así se verá el aula tras publicar (contenido sin publicar)", "aula.lesson": "Lección", "aula.module": "Módulo"}, "en": {"nav.home": "Home", "nav.qigong": "Zhineng Qigong", "nav.activities": "Activities", "nav.about": "About Us", "nav.contact": "Contact", "hero.badge": "Holistic Wellness", "hero.title.aureon": "TRANSFORM YOUR LIFE WITH <span class='accent'>ZHINENG QIGONG<\/span>", "hero.title.hui": "AWAKEN YOUR INNER <span class='accent'>POTENTIAL<\/span>", "hero.title.indira-y-hui": "PATH TO <span class='accent'>WISDOM<\/span>", "hero.subtitle": "A living, ancient practice within everyone's reach — one that has accompanied the transformation of millions of people around the world.", "hero.cta1": "Learn More", "hero.cta2": "Contact Us", "qigong.title": "What is ZhìNéng QìGōng?", "qigong.text1": "ZhìNéng QìGōng represents the most evolved stage of QìGōng. It is the legacy of Dr. Pang He Ming — a physician trained in both Western and Traditional Chinese Medicine, and heir to nineteen lineages of traditional QìGōng — founder of the Aureon Project, recognized as the world's largest medicine-free hospital. This treasure has reached more than 3.8 million people and is now taught in many countries.", "qigong.text2": "More than a technique, it is an entire culture: it is practiced with a scientific attitude, and the changes we seek come through a complete way of life that combines physical and mental exercises with the most refined habits a human being can cultivate in body, emotions, and mind.", "qigong.text3": "Anyone can practice it: it belongs to no political or religious movement, and it is neither a sport nor a martial art. Being able to follow simple instructions is enough.", "qigong.text4": "Its scope has been the subject of formal scientific research in fields as diverse as medicine, agriculture, industry, education, forestry sciences, and work with animals.", "about.title": "About Us", "about.subtitle": "AUREON", "about.text1": "<strong>Indira<\/strong> is a certified ZhìNéng QìGōng instructor with more than fifteen years of practice and direct training with masters of the Aureon Project lineage. She has guided hundreds of students across Mexico and Latin America with a warm, caring style of teaching that remains rigorous and faithful to the original system.", "about.text2": "<strong>Hui<\/strong> is a ZhìNéng QìGōng master with decades of experience teaching Dr. Pang He Ming's system. He leads international courses, both online and in person, and is renowned for the depth and clarity with which he transmits both the practice and the theory of the Qì field.", "about.text3": "Together we created <strong>AUREON<\/strong> with a simple mission: to bring this practice to anyone — regardless of age, physical condition, or beliefs — as a real path toward health, serenity, and the awakening of inner potential.", "activities.title": "Activities", "activities.subtitle": "Ways to practice with us", "activities.1.title": "Weekly live classes", "activities.1.text": "Online sessions to practice as a group from home, with real-time guidance and space to ask your questions.", "activities.2.title": "Online courses", "activities.2.text": "Multi-week thematic programs, such as \"The Longing of Space,\" combining theory, flow exercises, and meditation.", "activities.3.title": "Healing sessions", "activities.3.text": "Gatherings dedicated to working with the Qì field to support health-recovery processes.", "activities.4.title": "Workshops and retreats", "activities.4.text": "Intensive experiences, online and in person, to deepen the practice and share time with the community.", "activities.5.title": "Teacher training", "activities.5.text": "Certification programs in Ba Duan Jin and Body & Mind, for those who wish to share the practice.", "activities.6.title": "Full Moon Practice", "activities.6.text": "A special practice, open and free of charge, held on every full moon together with the whole community.", "stages.title": "Stages of Benefits", "stages.subtitle": "AUREON", "stages.1.title": "Recover Health", "stages.1.text": "The first step: supporting those going through illness or imbalance who need to regain their well-being", "stages.2.title": "Maintain and Elevate Health", "stages.2.text": "For those who already feel well and wish to preserve their health — and even raise it above the average level", "stages.3.title": "Develop Maximum Potential", "stages.3.text": "For those seeking to unfold their full physical, mental, and emotional potential, toward the highest level a human being can reach", "benefits.title": "Benefits of Practice", "benefits.1": "Reinforces the immune system", "benefits.2": "Increases concentration and mental clarity", "benefits.3": "Supports emotional balance", "benefits.4": "Stimulates circulation", "benefits.5": "Promotes healthy digestion", "benefits.6": "Refines sensitivity and perception", "benefits.7": "Sharpens sight, hearing, and all the senses", "benefits.8": "Reduces and helps manage stress", "benefits.9": "Increases the body's flexibility", "benefits.10": "Awakens the wisdom of body, emotions, and mind", "benefits.11": "Has the potential to reverse all kinds of ailments", "benefits.12": "Invites you to live in peace and harmony", "benefits.13": "Helps restore restful sleep", "benefits.14": "Rekindles the joy of living", "benefits.15": "Strengthens self-esteem", "faq.title": "Frequently Asked Questions", "faq.1.q": "What exactly is ZhìNéng QìGōng?", "faq.1.a": "It is the most evolved form of QìGōng: an entire culture practiced with a scientific attitude. The changes we seek do not come from an isolated exercise, but from a complete way of life that combines movement, mental work, and the most refined physical, emotional, and mental habits a person can cultivate.", "faq.2.q": "Where does it come from?", "faq.2.a": "It was born from the work of Dr. Pang He Ming, a physician in both Western and Traditional Chinese Medicine and heir to nineteen lineages of traditional QìGōng. He founded the Aureon Project, known as the world's largest medicine-free hospital, where this method reached more than 3.8 million people.", "faq.3.q": "Do I need previous experience or any special condition?", "faq.3.a": "No. Anyone able to follow simple instructions can practice it, at any age and in any physical condition. It is not tied to political or religious movements, and it is neither a sport nor a martial art.", "faq.4.q": "What results have been documented?", "faq.4.a": "At the Aureon Project, a 95% effectiveness rate was recorded in the improvement or full recovery from more than 180 conditions, after 24 days of 8-hour daily practice with the first level, PengQìGuanDingFa.", "faq.5.q": "How are the practice levels organized?", "faq.5.a": "Master Pang structured the system into 6 levels, of which the first three have been opened: PengQìGuanDingFa, XingShenZhuang, and WuYuanZhuang. Each level works with increasingly deeper aspects of body, mind, and emotions.", "faq.6.q": "Is it possible to send Qì to another person?", "faq.6.a": "Yes. There is a method called Fa Qì for sending Qì to people, animals, plants, or objects. It is a generous practice that also elevates the practitioner's level, although each person must carry out their own process of transformation.", "testimonials.title": "Testimonials", "testimonial.1.text": "In the course I found that the healing techniques do not conflict with my beliefs and ideology, and I managed to stop feeling pain — a pain I had grown used to after years of living with it. For me, it was like opening a door to a life change. I highly recommend giving yourself the opportunity. Teacher Indira is extraordinary!", "testimonial.1.author": "Rebeca Cárdenas", "testimonial.1.location": "59 years old", "testimonial.2.text": "Beyond the amazement, what I discovered was the certainty that when the mind grows still, the universe cooperates. That true power lies not in controlling, but in flowing with an awakened consciousness. All of this was possible thanks to my dear instructor Indira, whose wisdom and loving guidance made this experience a true awakening.", "testimonial.2.author": "Angélica Alamillo", "testimonial.2.location": "61 years old", "contact.title": "Contact", "contact.subtitle": "Questions, or ready to enroll? Write to us — your message reaches us directly on WhatsApp.", "contact.name": "Name", "contact.name.placeholder": "Your name", "contact.email": "Email (optional)", "contact.email.placeholder": "In case you prefer a reply by email", "contact.subject": "Subject", "contact.subject.placeholder": "What would you like to talk about?", "contact.message": "Message", "contact.message.placeholder": "Write your message here...", "contact.submit": "Send via WhatsApp", "contact.success": "Done! WhatsApp opened with your message.", "contact.error": "WhatsApp could not be opened. Please try again.", "wa.course.msg": "Hello I'm interested in the course \"{title}\" and would like more information.", "wa.generic.msg": "Hello I would like more information about your courses and activities.", "wa.membership.msg": "Hello I'm interested in the Qi Membership and would like more information.", "wa.contact.intro": "Hello, my name is", "wa.contact.subject": "Subject", "wa.contact.email": "Email", "promo.more": "More information", "promo.next": "Next", "promo.contact": "Contact via WhatsApp", "footer.copy": "© 2025 AUREON. All rights reserved.", "nav.aula": "Virtual Classroom", "footer.privacy": "Privacy Policy", "profile.aureon.card": "<strong>AUREON<\/strong> — The Inner Field. A deep exploration of QìGōng from the perspective of consciousness and the unified energy field. Content focused on meditative practice and the connection with the universal Hùnyuánqì.", "profile.hui.card": "<strong>HUI<\/strong> — ZhìNéng QìGōng in its most complete form. Guided sessions, exercises from all three levels, and direct teaching of Dr. Pang He Ming's system. Individual and group practice for the whole family.", "profile.indira-y-hui.card": "<strong>INDIRA &amp; HUI<\/strong> — The Ancestral Algorithm. A fusion of modern technology and ancestral wisdom. Content that brings science together with QìGōng practice for a deeper understanding of human potential.", "footer.promo": "See Promotions", "promo.membership": "Membership", "contact.v.name": "Please enter your name.", "contact.v.email": "Please enter a valid email address.", "contact.v.subject": "Please enter a subject.", "contact.v.message": "Please write your message.", "ui.scroll": "Scroll", "ui.close": "Close", "ui.menu": "Menu", "ui.lang": "Language", "ui.profile": "Profile", "ui.home": "AUREON, home", "ui.dots": "Slides", "aula.kicker": "AUREON", "aula.title": "Virtual Classroom", "aula.loading": "Loading lessons…", "aula.empty": "No lessons published yet.", "aula.module.empty": "This module has no lessons yet.", "aula.publicBadge": "Public", "aula.premiumBadge": "Students", "aula.lockedCard": "Students only", "aula.locked.label": "There is exclusive content for students", "aula.unlocked.label": "Student access active", "aula.unlock.cta": "Enter code", "aula.logout": "Sign out", "aula.type.youtube": "Video", "aula.type.drive": "Drive", "aula.type.pdf": "PDF", "aula.type.link": "Link", "aula.code.title": "Student content", "aula.code.h": "Enter your access code", "aula.code.submit": "Enter", "aula.code.empty": "Enter your code.", "aula.code.checking": "Checking…", "aula.code.ok": "Access granted!", "aula.code.wrong": "Incorrect code. Please try again.", "aula.code.wa": "Request my code on WhatsApp", "wa.code.msg": "Hello I am an enrolled student and I need my access code for the Virtual Classroom.", "aula.open.desc": "This content opens in a new tab.", "aula.open.cta": "Open content", "aula.preview": "PREVIEW — this is how the classroom will look once published (unpublished content)", "aula.lesson": "Lesson", "aula.module": "Module"}};</script>
+<script src="js/aula-data.js"></script>
+<script type="module">
+import Lenis from 'lenis';
+const D = window.__DICT;
+const AD = window.AulaData;
+const $ = (s, r = document) => r.querySelector(s);
+const $$ = (s, r = document) => [...r.querySelectorAll(s)];
+const root = document.documentElement, body = document.body;
+const qs = new URLSearchParams(location.search);
+const AUDIT = qs.has('audit');
+const RM = matchMedia('(prefers-reduced-motion: reduce)').matches;
+const FINE = matchMedia('(pointer: fine)').matches;
+const WA = '5215541940880';
+const CODE_STORAGE = 'znqg-aula-code';
+const PROF = { 'aureon': '#D4A574', 'hui': '#7d9f8b', 'indira-y-hui': '#a68bc9' };
+const BASEW = { 'aureon': 560, 'hui': 430, 'indira-y-hui': 330 };
+const WEBP = 'h01 h02 h03 h04 h05 h06 h07 h08 h09 h10 h11 h12 h14 h15 h16 h17 h18 h19 h20 h21 h22 h23 h24 h25 h26 h27 h29 h30 h31 h32 s01 s02 s03 s04 v01 v02 v03 v04'.split(' ');
+const light = src => { const m = /^assets\/([a-z]\d\d)\.png$/.exec(src || ''); return m && WEBP.includes(m[1]) ? 'assets/web/' + m[1] + '.webp' : src; };
+let lang = 'es', profile = 'hui';
+try { lang = localStorage.getItem('vidaznqg_lang') || 'es'; profile = localStorage.getItem('znqg-profile') || 'hui'; } catch (e) {}
+if (AUDIT && qs.get('lang')) lang = qs.get('lang');
+if (AUDIT && qs.get('profile')) profile = qs.get('profile');
+if (!D[lang]) lang = 'es';
+if (!PROF[profile]) profile = 'hui';
+const t = k => (D[lang] && D[lang][k] != null ? D[lang][k] : (D.es[k] != null ? D.es[k] : ''));
+const mac = s => String(s).replace(/ō/g, '<span class="mac">ō</span>');
+const esc = s => String(s == null ? '' : s).replace(/[&<>"']/g, c => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;', "'": '&#39;' }[c]));
+const clamp = (x, a = 0, b = 1) => Math.min(b, Math.max(a, x));
+const sstep = (a, b, x) => { const u = clamp((x - a) / (b - a)); return u * u * (3 - 2 * u); };
+const lerp = (a, b, k) => a + (b - a) * k;
+const S = { W: innerWidth, H: innerHeight, mob: innerWidth < 860, y: scrollY, velS: 0, t: 0, ready: false };
+const M = { px: S.W * .7, py: S.H * .4, sx: 0, sy: 0, on: false };
+const visOf = el => { const r = el.getBoundingClientRect(); if (r.bottom <= 0 || r.top >= S.H) return 0; return clamp((Math.min(r.bottom, S.H) - Math.max(r.top, 0)) / Math.min(S.H, r.height)); };
+let noGL = qs.has('nogl') || location.protocol === 'file:' || RM;
+root.classList.add(noGL ? 'no-gl' : 'gl');
+
+const st = { content: null, unlocked: false, key: null, preview: false, rendered: false };
+
+const KIN = new Map();
+function splitKin(el) {
+  const plain = el.textContent;
+  const wrap = document.createElement('span');
+  wrap.setAttribute('aria-hidden', 'true');
+  wrap.innerHTML = el.innerHTML;
+  const letters = [];
+  const walk = node => {
+    [...node.childNodes].forEach(n => {
+      if (n.nodeType === 3) {
+        const frag = document.createDocumentFragment();
+        n.textContent.split(/(\s+)/).forEach(part => {
+          if (!part) return;
+          if (/^\s+$/.test(part)) { frag.append(document.createTextNode(' ')); return; }
+          const w = document.createElement('span'); w.className = 'wd';
+          [...part].forEach(ch => { const s = document.createElement('span'); s.className = 'lt'; s.textContent = ch; w.append(s); letters.push(s); });
+          frag.append(w);
+        });
+        n.replaceWith(frag);
+      } else if (n.nodeType === 1) walk(n);
+    });
+  };
+  walk(wrap);
+  const vh = document.createElement('span'); vh.className = 'vh'; vh.textContent = plain;
+  el.replaceChildren(vh, wrap);
+  KIN.set(el, { letters, offs: [], last: [] });
+}
+function measureKin() {
+  KIN.forEach((k, el) => {
+    const er = el.getBoundingClientRect();
+    k.offs = k.letters.map(s => { const r = s.getBoundingClientRect(); return [r.left + r.width / 2 - er.left, r.top + r.height / 2 - er.top]; });
+  });
+}
+function kinetic() {
+  if (!FINE) return;
+  KIN.forEach((k, el) => {
+    const er = el.getBoundingClientRect();
+    if (er.bottom < 0 || er.top > S.H || !k.offs.length) return;
+    const bw = BASEW[profile];
+    k.letters.forEach((s, i) => {
+      const o = k.offs[i]; if (!o) return;
+      const dx = er.left + o[0] - M.px, dy = er.top + o[1] - M.py;
+      const f = M.on ? Math.exp(-(dx * dx + dy * dy) / (2 * 190 * 190)) : 0;
+      const w = Math.round(Math.min(900, bw + 260 * f));
+      if (k.last[i] !== w) { k.last[i] = w; s.style.setProperty('--w', w); }
+    });
+  });
+}
+
+function applyLang() {
+  root.lang = lang;
+  KIN.clear();
+  $$('[data-i18n]').forEach(el => { el.innerHTML = mac(t(el.dataset.i18n)); });
+  $$('[data-i18n-aria]').forEach(el => { el.setAttribute('aria-label', t(el.dataset.i18nAria)); });
+  $$('.seg.lang button').forEach(b => b.setAttribute('aria-pressed', String(b.dataset.lang === lang)));
+  $$('.kin').forEach(splitKin);
+  render();
+  requestAnimationFrame(measureKin);
+}
+function setLang(l) {
+  if (!D[l] || l === lang) return;
+  lang = l;
+  try { localStorage.setItem('vidaznqg_lang', l); } catch (e) {}
+  applyLang();
+}
+function setProfile(p, user) {
+  if (!PROF[p]) return;
+  const changed = p !== profile;
+  profile = p;
+  body.dataset.profile = p;
+  $$('.seg.prof button').forEach(b => b.setAttribute('aria-pressed', String(b.dataset.profile === p)));
+  $$('.foot-prof a').forEach(a => a.setAttribute('aria-current', String(a.dataset.profile === p)));
+  if (user) { try { localStorage.setItem('znqg-profile', p); } catch (e) {} }
+  if (G) G.profile(PROF[p]);
+  if (changed || user) render();
+  requestAnimationFrame(measureKin);
+}
+
+let lenis = null;
+const drawer = $('#drawer'), menuBtn = $('.menu-btn');
+function drawerOpen(o) {
+  drawer.classList.toggle('open', o);
+  menuBtn.setAttribute('aria-expanded', String(o));
+  if (o) { lenis && lenis.stop(); $('.x', drawer).focus(); } else if (!modalOpen()) { lenis && lenis.start(); }
+}
+menuBtn.addEventListener('click', () => drawerOpen(true));
+$('.x', drawer).addEventListener('click', () => { drawerOpen(false); menuBtn.focus(); });
+document.addEventListener('click', e => {
+  const pb = e.target.closest('[data-profile]');
+  if (pb && (pb.closest('.seg.prof') || pb.closest('.foot-prof'))) {
+    e.preventDefault();
+    setProfile(pb.dataset.profile, true);
+    if (drawer.classList.contains('open')) drawerOpen(false);
+    if (pb.closest('.foot-prof')) { if (lenis) lenis.scrollTo(0, { duration: 1.4 }); else scrollTo({ top: 0 }); }
+    return;
+  }
+  const lb = e.target.closest('.seg.lang button');
+  if (lb) setLang(lb.dataset.lang);
+});
+
+const ICO = { youtube: 'i-t-youtube', drive: 'i-t-drive', pdf: 'i-t-pdf', link: 'i-t-link' };
+const TKEY = { youtube: 'aula.type.youtube', drive: 'aula.type.drive', pdf: 'aula.type.pdf', link: 'aula.type.link' };
+const svgUse = (id, cls) => '<svg' + (cls ? ' class="' + cls + '"' : '') + ' aria-hidden="true"><use href="#' + id + '"/></svg>';
+const premiumCfg = () => st.content && st.content.settings && st.content.settings.premium;
+function hasPremium() {
+  const p = premiumCfg();
+  if (!p || !p.enabled) return false;
+  return st.content.modules.some(m => m.access === 'premium' || m.lessons.some(l => l.access === 'premium'));
+}
+function introHTML(txt) {
+  return esc(txt).replace(/\s*🔒\s*/g, ' ' + svgUse('i-lock', 'ico-in') + ' ').replace(/[\u{1F300}-\u{1FAFF}\u{2600}-\u{27BF}]️?/gu, '');
+}
+function render() {
+  if (!st.content) return;
+  const intro = AD.pickLang(st.content.settings.intro, lang);
+  $('#aula-intro').innerHTML = intro ? '<p>' + introHTML(intro) + '</p>' : '';
+  const sb = $('#aula-status');
+  sb.innerHTML = '';
+  if (hasPremium()) {
+    if (st.unlocked) {
+      sb.innerHTML = '<span class="chip ok">' + svgUse('i-unlock') + esc(t('aula.unlocked.label')) + '</span><button type="button" class="btn sm" id="a-logout">' + esc(t('aula.logout')) + '</button>';
+      $('#a-logout').addEventListener('click', lockOut);
+    } else {
+      sb.innerHTML = '<span class="chip">' + svgUse('i-lock') + esc(t('aula.locked.label')) + '</span><button type="button" class="btn filled sm" id="a-unlock">' + svgUse('i-key') + esc(t('aula.unlock.cta')) + '</button>';
+      $('#a-unlock').addEventListener('click', openCode);
+    }
+  }
+  const host = $('#aula-modules');
+  const mods = (st.content.modules || []).filter(m => m.profile === 'all' || !m.profile || m.profile === profile);
+  if (!mods.length) { host.innerHTML = '<p class="a-empty mono">' + esc(t('aula.empty')) + '</p>'; return; }
+  host.innerHTML = mods.map((m, mi) => modHTML(m, mi)).join('');
+  $$('.lesson', host).forEach(b => {
+    b.addEventListener('click', () => {
+      const m = st.content.modules.find(x => x.id === b.dataset.mod);
+      const l = m && m.lessons.find(x => x.id === b.dataset.les);
+      if (m && l) onLesson(m, l);
+    });
+    b.addEventListener('pointermove', e => {
+      if (e.pointerType !== 'mouse') return;
+      const r = b.getBoundingClientRect();
+      b.style.setProperty('--ry', (((e.clientX - r.left) / r.width - .5) * 9).toFixed(2) + 'deg');
+      b.style.setProperty('--rx', (-((e.clientY - r.top) / r.height - .5) * 7).toFixed(2) + 'deg');
+      hoverCard = b;
+    });
+    b.addEventListener('pointerleave', () => { b.style.setProperty('--ry', '0deg'); b.style.setProperty('--rx', '0deg'); if (hoverCard === b) hoverCard = null; });
+    b.addEventListener('focus', () => { hoverCard = b; });
+    b.addEventListener('blur', () => { if (hoverCard === b) hoverCard = null; });
+  });
+  observeMods();
+  st.rendered = true;
+}
+function modHTML(m, mi) {
+  const title = mac(esc(AD.pickLang(m.title, lang)) || t('aula.module'));
+  const desc = esc(AD.pickLang(m.description, lang));
+  const prem = m.access === 'premium';
+  const badge = '<span class="badge' + (prem ? ' prem' : '') + '">' + svgUse(prem ? 'i-lock' : 'i-unlock') + esc(t(prem ? 'aula.premiumBadge' : 'aula.publicBadge')) + '</span>';
+  const cover = m.cover ? '<div class="mod-cover" style="background-image:url(\'' + esc(light(m.cover)) + '\')" role="presentation"></div>' : '';
+  let h = '<section class="mod"><div class="mod-head' + (cover ? '' : ' nocover') + '">' + cover + '<div><p class="mod-n mono"><span>' + String(mi + 1).padStart(2, '0') + '</span>' + badge + '</p><h2>' + title + '</h2>' + (desc ? '<p class="mod-desc">' + desc + '</p>' : '') + '</div></div>';
+  if (!m.lessons.length) return h + '<p class="mod-empty">' + esc(t('aula.module.empty')) + '</p></section>';
+  h += '<div class="lessons">' + m.lessons.map(l => lesHTML(m, l)).join('') + '</div></section>';
+  return h;
+}
+function lesHTML(m, l) {
+  const access = AD.effectiveAccess(m, l);
+  const locked = access === 'premium' && !st.unlocked;
+  const type = ICO[l.type] ? l.type : 'link';
+  const thumb = light(l.thumbnail) || AD.autoThumb(l.type, l.url) || '';
+  const title = mac(esc(AD.pickLang(l.title, lang)) || t('aula.lesson'));
+  const desc = esc(AD.pickLang(l.description, lang));
+  let th = '<span class="lt-thumb">' + (thumb ? '<img src="' + esc(thumb) + '" alt="" loading="lazy">' : '<span class="lt-noimg">' + svgUse(ICO[type]) + '</span>');
+  th += '<span class="lt-tag">' + svgUse(ICO[type]) + esc(t(TKEY[type])) + '</span>';
+  if (l.duration) th += '<span class="lt-dur">' + esc(l.duration) + '</span>';
+  th += locked ? '<span class="lt-lock">' + svgUse('i-lock') + esc(t('aula.lockedCard')) + '</span>' : '<span class="lt-play">' + svgUse('i-play') + '</span>';
+  th += '</span>';
+  return '<button type="button" class="lesson' + (locked ? ' locked' : '') + '" data-mod="' + esc(m.id) + '" data-les="' + esc(l.id) + '"><span class="lw" style="display:block">' + th + '<span class="lt-info" style="display:block"><span class="lt-title" style="display:block">' + title + '</span>' + (desc ? '<span class="lt-desc">' + desc + '</span>' : '') + '</span></span></button>';
+}
+let modIO = null;
+function observeMods() {
+  const mods = $$('.mod');
+  if (noGL || !('IntersectionObserver' in window)) { mods.forEach(m => m.classList.add('in')); return; }
+  if (modIO) modIO.disconnect();
+  modIO = new IntersectionObserver(es => es.forEach(e => { if (e.isIntersecting) { e.target.classList.add('in'); modIO.unobserve(e.target); } }), { threshold: .08 });
+  mods.forEach(m => modIO.observe(m));
+}
+
+function restoreUnlock() {
+  const p = premiumCfg();
+  if (!p || !p.enabled || !p.verifier || !p.salt) return Promise.resolve();
+  let code = null;
+  try { code = localStorage.getItem(CODE_STORAGE); } catch (e) {}
+  if (!code) return Promise.resolve();
+  return AD.deriveKey(code, p.salt, p.iterations).then(key => AD.checkVerifier(p.verifier, key).then(ok => {
+    if (ok) { st.unlocked = true; st.key = key; } else { try { localStorage.removeItem(CODE_STORAGE); } catch (e) {} }
+  })).catch(() => {});
+}
+function unlockWith(code) {
+  const p = premiumCfg();
+  if (!p || !p.salt || !p.verifier) return Promise.resolve(false);
+  return AD.deriveKey(code, p.salt, p.iterations).then(key => AD.checkVerifier(p.verifier, key).then(ok => {
+    if (ok) { st.unlocked = true; st.key = key; try { localStorage.setItem(CODE_STORAGE, code); } catch (e) {} }
+    return ok;
+  })).catch(() => false);
+}
+function lockOut() {
+  st.unlocked = false; st.key = null;
+  try { localStorage.removeItem(CODE_STORAGE); } catch (e) {}
+  render();
+}
+function onLesson(m, l) {
+  const access = AD.effectiveAccess(m, l);
+  if (access === 'premium' && !st.unlocked) { openCode(); return; }
+  if (access === 'premium') {
+    if (!st.key || !l.urlEnc) { if (st.preview && l.url) { openPlayer(l, l.url); return; } openCode(); return; }
+    AD.decryptText(l.urlEnc, st.key).then(url => openPlayer(l, url)).catch(() => { lockOut(); openCode(); });
+  } else openPlayer(l, l.url);
+}
+
+const player = $('#player'), codebox = $('#codebox');
+let lastFocus = null;
+const modalOpen = () => player.classList.contains('open') || codebox.classList.contains('open');
+function openModal(m, focusEl) {
+  lastFocus = document.activeElement;
+  m.classList.add('open');
+  lenis && lenis.stop();
+  body.style.overflow = 'hidden';
+  setTimeout(() => (focusEl || $('.m-x', m)).focus(), 80);
+}
+function closeModals() {
+  if (!modalOpen()) return;
+  player.classList.remove('open'); codebox.classList.remove('open');
+  $('#player-body').innerHTML = '';
+  body.style.overflow = '';
+  lenis && lenis.start();
+  if (lastFocus && lastFocus.focus) lastFocus.focus();
+}
+[player, codebox].forEach(m => {
+  m.addEventListener('click', e => { if (e.target === m) closeModals(); });
+  $('.m-x', m).addEventListener('click', closeModals);
+});
+function openPlayer(l, url) {
+  $('#player-t').innerHTML = mac(esc(AD.pickLang(l.title, lang) || t('aula.lesson')));
+  const info = AD.embedFor(l.type, url);
+  const d = AD.pickLang(l.description, lang);
+  const foot = d ? '<p class="pm-desc">' + esc(d) + '</p>' : '';
+  const b = $('#player-body');
+  if (info.kind === 'iframe' && info.src) {
+    b.innerHTML = '<div class="player' + (l.type === 'pdf' ? ' pdf' : '') + '"><iframe src="' + esc(info.src) + '" title="' + esc(AD.pickLang(l.title, lang)) + '" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; fullscreen" allowfullscreen></iframe></div>' + foot;
+  } else {
+    b.innerHTML = '<div class="openlink">' + svgUse('i-out') + '<p>' + esc(t('aula.open.desc')) + '</p><a class="btn filled" href="' + esc(info.raw || url) + '" target="_blank" rel="noopener">' + esc(t('aula.open.cta')) + svgUse('i-arrow') + '</a></div>' + foot;
+  }
+  openModal(player);
+}
+function openCode() {
+  const p = premiumCfg();
+  $('#code-t').textContent = t('aula.code.title');
+  $('#code-h').textContent = t('aula.code.h');
+  $('#code-l').textContent = t('aula.code.h');
+  $('#code-hint').textContent = (p && AD.pickLang(p.hint, lang)) || '';
+  const msg = $('#code-msg'); msg.textContent = ''; msg.className = 'c-msg';
+  $('#code-submit').textContent = t('aula.code.submit');
+  $('#code-wa').innerHTML = svgUse('i-wa') + esc(t('aula.code.wa'));
+  const inp = $('#code-input'); inp.value = '';
+  openModal(codebox, inp);
+}
+function submitCode() {
+  const inp = $('#code-input'), msg = $('#code-msg'), btn = $('#code-submit');
+  const code = inp.value.trim();
+  if (!code) { msg.className = 'c-msg err'; msg.textContent = t('aula.code.empty'); return; }
+  btn.disabled = true; msg.className = 'c-msg'; msg.textContent = t('aula.code.checking');
+  unlockWith(code).then(ok => {
+    btn.disabled = false;
+    if (ok) { msg.className = 'c-msg ok'; msg.textContent = t('aula.code.ok'); if (G) G.pulse(); setTimeout(() => { closeModals(); render(); }, 600); }
+    else { msg.className = 'c-msg err'; msg.textContent = t('aula.code.wrong'); inp.select(); }
+  });
+}
+$('#code-submit').addEventListener('click', submitCode);
+$('#code-input').addEventListener('keydown', e => { if (e.key === 'Enter') submitCode(); });
+$('#code-wa').addEventListener('click', () => window.open('https://wa.me/' + WA + '?text=' + encodeURIComponent(t('wa.code.msg')), '_blank', 'noopener'));
+document.addEventListener('keydown', e => {
+  if (e.key === 'Escape') { if (modalOpen()) closeModals(); else if (drawer.classList.contains('open')) { drawerOpen(false); menuBtn.focus(); } }
+  if (e.key === 'Tab') {
+    const box = player.classList.contains('open') ? player : codebox.classList.contains('open') ? codebox : drawer.classList.contains('open') ? drawer : null;
+    if (!box) return;
+    const f = $$('a[href],button:not([disabled]),input,iframe', box).filter(x => x.offsetParent !== null);
+    if (!f.length) return;
+    if (e.shiftKey && document.activeElement === f[0]) { e.preventDefault(); f[f.length - 1].focus(); }
+    else if (!e.shiftKey && document.activeElement === f[f.length - 1]) { e.preventDefault(); f[0].focus(); }
+  }
+});
+
+(function dialTicks() {
+  const g = $('.d-ticks'); if (!g) return;
+  const ns = 'http://www.w3.org/2000/svg';
+  for (let i = 0; i < 72; i++) {
+    const a = i * 5 * Math.PI / 180, r = 136, L = i % 6 ? 5 : 12;
+    const p = document.createElementNS(ns, 'path');
+    p.setAttribute('d', `M${(Math.sin(a) * r).toFixed(2)} ${(-Math.cos(a) * r).toFixed(2)} L${(Math.sin(a) * (r - L)).toFixed(2)} ${(-Math.cos(a) * (r - L)).toFixed(2)}`);
+    g.append(p);
+  }
+})();
+
+function loadContent() {
+  if (qs.get('preview') === '1') {
+    try {
+      const raw = localStorage.getItem('znqg-aula-preview');
+      if (raw) {
+        st.preview = true;
+        const b = document.createElement('div'); b.className = 'pv-banner'; b.setAttribute('role', 'status'); b.textContent = t('aula.preview'); body.append(b);
+        return Promise.resolve(AD.normalize(JSON.parse(raw)));
+      }
+    } catch (e) {}
+  }
+  return AD.loadContent({ bust: true });
+}
+
+let hoverCard = null;
+let G = null;
+addEventListener('pointermove', e => { if (e.pointerType === 'mouse') { M.px = e.clientX; M.py = e.clientY; M.on = true; } }, { passive: true });
+document.addEventListener('pointerleave', () => { M.on = false; });
+let rzT = 0;
+addEventListener('resize', () => { S.W = innerWidth; S.H = innerHeight; S.mob = S.W < 860; if (G) G.resize(); clearTimeout(rzT); rzT = setTimeout(measureKin, 120); });
+if (!RM) { lenis = new Lenis({ lerp: .09, smoothWheel: true }); }
+
+let last = performance.now();
+function frame(now) {
+  const dt = Math.min(.05, (now - last) / 1000); last = now;
+  S.t += dt;
+  if (lenis) lenis.raf(now);
+  const y = scrollY; const vel = (y - S.y) / Math.max(dt, 1e-3); S.y = y;
+  S.velS = lerp(S.velS, clamp(vel / 3000, -1, 1), .08);
+  M.sx = lerp(M.sx, M.on ? M.px / S.W * 2 - 1 : 0, .06); M.sy = lerp(M.sy, M.on ? M.py / S.H * 2 - 1 : 0, .06);
+  const dial = $('.a-dial svg');
+  if (dial) {
+    $('.d-rot', dial).setAttribute('transform', `rotate(${(S.t * 4 + y * .05).toFixed(2)})`);
+    $('.d-rot2', dial).setAttribute('transform', `rotate(${(-S.t * 9 - y * .08 + M.sx * 20).toFixed(2)})`);
+  }
+  kinetic();
+  if (G) G.frame(dt);
+  requestAnimationFrame(frame);
+}
+
+function makeGL(THREE) {
+  THREE.ColorManagement.enabled = false;
+  const canvas = document.createElement('canvas'); canvas.id = 'gl'; canvas.setAttribute('aria-hidden', 'true'); body.prepend(canvas);
+  const renderer = new THREE.WebGLRenderer({ canvas, antialias: true, alpha: false });
+  renderer.outputColorSpace = THREE.LinearSRGBColorSpace; renderer.setClearColor(0x0F121B, 1);
+  const scene = new THREE.Scene(), DIST = 1000;
+  const cam = new THREE.PerspectiveCamera(40, 1, 5, 6000); cam.position.z = DIST;
+  const tint = new THREE.Color(PROF[profile]), tintT = new THREE.Color(PROF[profile]), coral = new THREE.Color('#E2735B');
+  const U = { uT: { value: 0 }, uTint: { value: tint }, uCoral: { value: coral } };
+  const CH = `float h21(vec2 p){p=fract(p*vec2(123.34,456.21));p+=dot(p,p+45.32);return fract(p.x*p.y);}
+  float vn(vec2 p){vec2 i=floor(p),f=fract(p);f=f*f*(3.-2.*f);return mix(mix(h21(i),h21(i+vec2(1,0)),f.x),mix(h21(i+vec2(0,1)),h21(i+vec2(1,1)),f.x),f.y);}
+  float fbm(vec2 p){float v=0.,a=.5;for(int i=0;i<5;i++){v+=a*vn(p);p=p*2.03+vec2(1.7,9.2);a*=.5;}return v;}`;
+  const bgU = { ...U, uRes: { value: new THREE.Vector2(S.W, S.H) }, uMouse: { value: new THREE.Vector2() }, uVel: { value: 0 }, uScroll: { value: 0 } };
+  const bg = new THREE.Mesh(new THREE.PlaneGeometry(2, 2), new THREE.ShaderMaterial({
+    uniforms: bgU, depthTest: false, depthWrite: false,
+    vertexShader: `varying vec2 vUv;void main(){vUv=uv;gl_Position=vec4(position.xy,0.,1.);}`,
+    fragmentShader: `precision highp float;varying vec2 vUv;uniform vec2 uRes,uMouse;uniform float uT,uVel,uScroll;uniform vec3 uTint,uCoral;${CH}
+    void main(){vec2 px=vUv*uRes;vec2 p=(px-.5*uRes)/uRes.y;vec2 m=(uMouse-.5*uRes)/uRes.y;
+      vec2 q=p;q.y*=1.+abs(uVel)*.5;float dm=length(p-m);
+      float f=fbm(q*1.1+vec2(uT*.012,uScroll*.00018+uT*.008))+.16*exp(-dm*dm*7.);
+      float v=f*15.;float l=abs(fract(v)-.5)/max(fwidth(v),1e-4);float line=1.-smoothstep(0.,1.15,l);
+      float major=step(.5,fract(floor(v)*.2+.1));
+      vec3 col=vec3(.059,.071,.106)+vec3(.035,.07,.075)*smoothstep(1.2,0.,length(p-vec2(.45,.25)))+vec3(.06,.025,.03)*smoothstep(1.1,0.,length(p-vec2(-.6,-.45)));
+      col+=line*mix(uTint,uCoral,.35+.25*sin(f*6.+uT*.2))*.075*(.55+.5*major)*(.65+1.1*exp(-dm*dm*5.));
+      col+=(h21(px+fract(uT)*17.)-.5)*.018;gl_FragColor=vec4(col,1.);}`
+  }));
+  bg.frustumCulled = false; bg.renderOrder = -10; scene.add(bg);
+  const DN = S.mob ? 600 : 1300;
+  const dg = new THREE.BufferGeometry(); const seeds = new Float32Array(DN * 3);
+  for (let i = 0; i < DN * 3; i++) seeds[i] = Math.random();
+  dg.setAttribute('position', new THREE.BufferAttribute(new Float32Array(DN * 3), 3));
+  dg.setAttribute('aSeed', new THREE.BufferAttribute(seeds, 3));
+  const dU = { ...U, uRes: bgU.uRes, uMouse: { value: new THREE.Vector2(9e4, 9e4) }, uScroll: bgU.uScroll, uPR: { value: 1 } };
+  const dust = new THREE.Points(dg, new THREE.ShaderMaterial({
+    uniforms: dU, transparent: true, depthWrite: false, depthTest: false, blending: THREE.AdditiveBlending,
+    vertexShader: `attribute vec3 aSeed;uniform vec2 uRes,uMouse;uniform float uScroll,uT,uPR;varying float vA;
+    void main(){float z=mix(-700.,260.,aSeed.z);float k=(1000.-z)/1000.;float span=uRes.y*k*1.25;
+      float y=mod(aSeed.y*span+uScroll*(.1+.35*aSeed.z)*k+uT*(4.+aSeed.x*6.),span)-span*.5;
+      float x=(aSeed.x-.5)*uRes.x*k*1.15+sin(uT*.2+aSeed.y*30.)*12.;vec2 p=vec2(x,y);
+      vec2 dm=uMouse*k-p;float r=length(dm);p+=dm/max(r,1.)*min(r,70.)*exp(-r/240.)*.6;
+      vec4 mv=viewMatrix*vec4(p,z,1.);gl_Position=projectionMatrix*mv;gl_PointSize=(1.+aSeed.z*2.)*uPR*(1000./-mv.z);vA=.18+.42*aSeed.z;}`,
+    fragmentShader: `uniform vec3 uTint;varying float vA;void main(){float d=length(gl_PointCoord-.5);if(d>.5)discard;gl_FragColor=vec4(mix(vec3(.93,.9,.85),uTint,.35)*smoothstep(.5,0.,d)*vA,1.);}`
+  }));
+  dust.frustumCulled = false; dust.renderOrder = -5; scene.add(dust);
+  const coreU = { ...U, uA: { value: 0 }, uBeat: { value: 0 } };
+  const core = new THREE.Mesh(new THREE.PlaneGeometry(1, 1), new THREE.ShaderMaterial({
+    uniforms: coreU, transparent: true, depthWrite: false, depthTest: false, blending: THREE.AdditiveBlending,
+    vertexShader: `varying vec2 vUv;void main(){vUv=uv;gl_Position=projectionMatrix*modelViewMatrix*vec4(position,1.);}`,
+    fragmentShader: `varying vec2 vUv;uniform float uA,uBeat,uT;uniform vec3 uCoral,uTint;
+    void main(){vec2 p=vUv-.5;float r=length(p)*2.;float c=exp(-r*r*70.)*(1.1+uBeat*.8);float h=exp(-r*5.5)*(.32+.45*uBeat)*(1.-smoothstep(.75,1.,r));
+      float ry=pow(max(0.,cos(atan(p.y,p.x)*5.+uT*.25)),18.)*exp(-r*4.)*.14*(1.-smoothstep(.6,1.,r));
+      vec3 col=mix(uCoral,vec3(1.,.9,.78),clamp(c,0.,1.))*(c+h)+mix(uCoral,uTint,.5)*ry;gl_FragColor=vec4(col*uA,1.);}`
+  }));
+  core.renderOrder = 10; scene.add(core);
+  const C = { x: S.W * .75, y: S.H * .45, s: 120, a: 0, ph: 0, boost: 0, bpm: 62 };
+  function resize() {
+    const pr = Math.min(devicePixelRatio || 1, S.mob ? 1.5 : 1.75);
+    renderer.setPixelRatio(pr); renderer.setSize(S.W, S.H, false);
+    cam.aspect = S.W / S.H; cam.fov = 2 * Math.atan(S.H / 2 / DIST) * 180 / Math.PI; cam.updateProjectionMatrix();
+    bgU.uRes.value.set(S.W, S.H); dU.uPR.value = pr;
+  }
+  resize();
+  const dialEl = $('.a-dial'), ringEl = $('.foot .ring');
+  const beatFn = ph => Math.exp(-Math.pow(ph * 13, 2)) + .6 * Math.exp(-Math.pow((ph - .2) * 13, 2)) + Math.exp(-Math.pow((ph - 1) * 13, 2));
+  function frame(dt) {
+    U.uT.value = S.t; tint.lerp(tintT, .04);
+    bgU.uMouse.value.set(M.on ? M.px : S.W * .7, S.H - (M.on ? M.py : S.H * .4));
+    bgU.uVel.value = S.velS; bgU.uScroll.value = S.y;
+    dU.uMouse.value.set(M.on ? M.px - S.W / 2 : 9e4, M.on ? S.H / 2 - M.py : 9e4);
+    C.bpm = lerp(C.bpm, 62 + C.boost * 46, .05); C.boost = Math.max(0, C.boost - dt * .5);
+    C.ph = (C.ph + dt * C.bpm / 60) % 1; const beat = beatFn(C.ph); coreU.uBeat.value = beat;
+    let tx = null, ty = 0, ts = 0, ta = 0;
+    if (hoverCard && document.body.contains(hoverCard)) {
+      const ic = $('.lt-play, .lt-lock svg', hoverCard) || hoverCard;
+      const r = ic.getBoundingClientRect();
+      if (r.bottom > 0 && r.top < S.H) { tx = r.left + r.width / 2; ty = r.top + r.height / 2; ts = 120; ta = .85; C.boost = Math.min(1, C.boost + dt * 2); }
+    }
+    if (tx === null) {
+      const dv = visOf(dialEl), fv = visOf(ringEl);
+      if (fv > dv && fv > 0) { const r = ringEl.getBoundingClientRect(); tx = r.left + r.width / 2; ty = r.top + r.height / 2; ts = 120; ta = .8 * fv; }
+      else if (dv > 0) { const r = dialEl.getBoundingClientRect(); tx = r.left + r.width / 2; ty = r.top + r.height / 2; ts = r.width * .32; ta = .9 * dv; }
+    }
+    if (tx !== null) {
+      if (Math.hypot(tx - C.x, ty - C.y) > S.H * .8) { C.a = lerp(C.a, 0, .3); if (C.a < .05) { C.x = tx; C.y = ty; } }
+      else { C.x = lerp(C.x, tx, .16); C.y = lerp(C.y, ty, .16); C.a = lerp(C.a, ta, .08); }
+      C.s = lerp(C.s, ts, .1);
+    } else C.a = lerp(C.a, 0, .08);
+    core.position.set(C.x - S.W / 2, S.H / 2 - C.y, 0);
+    const cs = C.s * 2.2 * (1 + beat * .05); core.scale.set(cs, cs, 1);
+    coreU.uA.value = C.a * (S.ready ? 1 : 0);
+    renderer.render(scene, cam);
+  }
+  return { frame, resize, profile(hex) { tintT.set(hex); }, pulse() { C.boost = 1; } };
+}
+
+body.dataset.profile = profile;
+setProfile(profile, false);
+applyLang();
+const contentP = loadContent().then(c => { st.content = c; return restoreUnlock(); }).then(() => { render(); requestAnimationFrame(measureKin); });
+const glP = noGL ? Promise.resolve() : import('three').then(THREE => { G = makeGL(THREE); }).catch(() => {
+  noGL = true; root.classList.remove('gl'); root.classList.add('no-gl'); const c = $('#gl'); if (c) c.remove(); $$('.mod').forEach(m => m.classList.add('in'));
+});
+Promise.all([contentP, glP, document.fonts.ready]).then(() => {
+  S.ready = true; body.classList.add('ready'); measureKin();
+  if (AUDIT && qs.get('open') === 'code') openCode();
+  if (AUDIT && qs.get('open') === 'player') { const b = $('.lesson:not(.locked)'); if (b) b.click(); }
+});
+setTimeout(() => { if (!S.ready) { S.ready = true; body.classList.add('ready'); } }, 6000);
+if (AUDIT) window.__audit = { get ready() { return S.ready && st.rendered; }, go(y) { if (lenis) lenis.scrollTo(y, { immediate: true, force: true }); else scrollTo(0, y); } };
+requestAnimationFrame(frame);
+
+</script>
+</body>
+</html>
